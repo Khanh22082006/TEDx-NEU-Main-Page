@@ -845,9 +845,7 @@ export default function LuckyDrawLotteryCage({ state, soundOn = true, isPreview 
         window.innerHeight >= 600
       ) {
         h = Math.floor(window.innerHeight * 0.58);
-        el.style.minHeight = `${h}px`;
-      } else if (el.style.minHeight) {
-        el.style.minHeight = '';
+        if (!el.style.minHeight) el.style.minHeight = `${h}px`;
       }
       h = Math.max(180, h);
       // Smart GPU cap: crisp up to 1.5x DPR while preventing excessive VRAM on 4K displays

@@ -330,6 +330,7 @@ export default function LuckyDrawStandalonePage({ onGoHome }) {
       : null;
     return {
       ...spinState,
+      isSpinning: spinState.phase === 'spinning',
       codeDigits: config.codeDigits,
       maskStudentId: config.maskStudentId,
       currentWinner: winnerForStage,
@@ -822,7 +823,7 @@ export default function LuckyDrawStandalonePage({ onGoHome }) {
                   </div>
 
                   {/* V4 Lottery Cage OR 3D Drum */}
-                  <div className="w-full">
+                  <div className="w-full h-[360px] sm:h-[420px] lg:h-[460px] flex flex-col">
                     {config.reelStyle === 'cage' ? (
                       <LuckyDrawLotteryCage state={stageState} soundOn={config.soundOn} />
                     ) : (
