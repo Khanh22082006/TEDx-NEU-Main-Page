@@ -28,12 +28,14 @@ const OTHER_TABS = {
     { id: 'news', href: '#cap-nhat-fanpage', label: 'Tin tức', hoverClass: 'hover:text-amber-300' },
     { id: 'insights', href: '#phan-tich-fanpage', label: 'Thống kê', hoverClass: 'hover:text-emerald-300' },
     { id: 'tickets', href: '#dang-ky-ve', label: 'Vé & thông tin', hoverClass: 'hover:text-red-400' },
+    { id: 'lucky-draw', href: '#quay-so', label: 'Quay số', hoverClass: 'hover:text-amber-300' },
   ],
   en: [
     { id: 'main-event', href: '#su-kien-chinh', label: 'Main Event', hoverClass: 'hover:text-sky-300' },
     { id: 'news', href: '#cap-nhat-fanpage', label: 'News', hoverClass: 'hover:text-amber-300' },
     { id: 'insights', href: '#phan-tich-fanpage', label: 'Insights', hoverClass: 'hover:text-emerald-300' },
     { id: 'tickets', href: '#dang-ky-ve', label: 'Tickets & Info', hoverClass: 'hover:text-red-400' },
+    { id: 'lucky-draw', href: '#quay-so', label: 'Lucky Draw', hoverClass: 'hover:text-amber-300' },
   ],
 };
 

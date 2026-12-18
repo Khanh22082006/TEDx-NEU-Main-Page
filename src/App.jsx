@@ -23,6 +23,7 @@ const PhilosophySection = lazy(() => import('./components/landing/PhilosophySect
 const FanpageUpdatesSection = lazy(() => import('./components/landing/FanpageUpdatesSection'));
 const FanpageInsightsSection = lazy(() => import('./components/landing/FanpageInsightsSection'));
 const RegistrationSection = lazy(() => import('./components/landing/RegistrationSection'));
+const LuckyDrawStandalonePage = lazy(() => import('./components/lucky-draw/LuckyDrawStandalonePage'));
 
 function PageLoaderFallback() {
   return (
@@ -316,13 +317,7 @@ function AppContent() {
   }, [activeView]);
 
   if (activeView === 'lucky-draw-admin' || activeView === 'lucky-draw-stage') {
-    return (
-      <LuckyDrawArchiveNotice
-        lang={lang}
-        onGoHome={handleGoHome}
-        onOpenNews={() => handleSelectSection('#cap-nhat-fanpage')}
-      />
-    );
+    return <LuckyDrawStandalonePage onGoHome={handleGoHome} />;
   }
 
   return (
@@ -343,11 +338,7 @@ function AppContent() {
       <main className="w-full overflow-x-clip pt-[4.25rem] sm:pt-[4rem] lg:pt-[3.875rem]">
         {activeView === 'lucky-draw' ? (
           <div data-testid="subpage-lucky-draw">
-            <LuckyDrawArchiveNotice
-              lang={lang}
-              onGoHome={handleGoHome}
-              onOpenNews={() => handleSelectSection('#cap-nhat-fanpage')}
-            />
+            <LuckyDrawStandalonePage onGoHome={handleGoHome} />
           </div>
         ) : activeView === 'home' ? (
           <MainHubSection
