@@ -706,7 +706,7 @@ export default function LuckyDrawStandalonePage({ onGoHome }) {
                 {renderTedxSafe('QUAY SỐ MAY MẮN')}
               </h1>
               <p className="text-[11px] text-zinc-400">
-                Chạy trực tiếp trên trình duyệt (0đ) · {config.entries.length} người tham dự ·{' '}
+                Quay trực tiếp tại đây · {config.entries.length} người tham dự ·{' '}
                 {config.winners.length}/{totalPrizeSlots} giải đã quay
               </p>
             </div>
@@ -718,10 +718,10 @@ export default function LuckyDrawStandalonePage({ onGoHome }) {
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 border border-indigo-400/40 text-indigo-200 text-xs font-semibold transition"
-              title="Dùng cho hội trường đông người cần khán giả tự quét mã QR trên điện thoại"
+              title="Mở trang quay số trực tuyến có quét mã QR trên Quizorra"
             >
               <Users className="w-3.5 h-3.5" />
-              <span>Phòng QR 750 người (Quizorra)</span>
+              <span>Quay số trên Quizorra</span>
               <ExternalLink className="w-3 h-3 opacity-80" />
             </a>
 
