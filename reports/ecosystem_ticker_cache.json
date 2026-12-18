@@ -1,0 +1,141 @@
+{
+  "updatedAt": "2026-12-19T00:35:02+07:00",
+  "items": [
+    {
+      "id": "eco-eec-neu",
+      "sourceId": "eec-neu",
+      "tag": "EEC-NEU",
+      "tagEn": "EEC-NEU",
+      "text": "EEC-NEU || 🌀GLITCH 23🌀|| OFFICIAL COLLABORATOR GEN 23 ANNOUNCEMENT — 04/12 • 🫶 Một lần nữa, chào mừng các bạn đến với “Nhà Cú”!",
+      "textEn": "EEC-NEU || 🌀GLITCH 23🌀|| OFFICIAL COLLABORATOR GEN 23 ANNOUNCEMENT — 04/12 • 🫶 Một lần nữa, chào mừng các bạn đến với “Nhà Cú”!",
+      "href": "https://www.facebook.com/NEU.EEC/posts/pfbid02jp7Ey8SLriSvd44qSvutR23BVqfZGHVovrkCJV3AbXbnmKTjwQDCcchY8ykKDdDl",
+      "publishedAt": "2026-12-04",
+      "live": true
+    },
+    {
+      "id": "eco-hsv-neu",
+      "sourceId": "hsv-neu",
+      "tag": "HSV NEU",
+      "tagEn": "HSV NEU",
+      "text": "HSV NEU || [CHÍNH THỨC RA MẮT CÁC ĐỘI BÓNG THAM GIA HỘI SINH VIÊN NEU CUP] [PHẦN 3] — 20/12/2026",
+      "textEn": "HSV NEU || [CHÍNH THỨC RA MẮT CÁC ĐỘI BÓNG THAM GIA HỘI SINH VIÊN NEU CUP] [PHẦN 3] — 20/12/2026",
+      "href": "https://www.facebook.com/HoiSinhVienNeu/posts/pfbid0WyRWBZR5UpeqyH6WxoDF2R6HpW6ZdyuitU478qkChrhaZ5j4UHYKfQRZfCUvzMVml",
+      "publishedAt": "2026-12-18",
+      "live": true
+    },
+    {
+      "id": "eco-tedx-hanoi",
+      "sourceId": "tedx-hanoi",
+      "tag": "TEDx Hanoi",
+      "tagEn": "TEDx Hanoi",
+      "text": "TEDx Hanoi || A true team player, both in-game and on stage. 🎮 — 17/12",
+      "textEn": "TEDx Hanoi || A true team player, both in-game and on stage. 🎮 — 17/12",
+      "href": "https://www.facebook.com/tedxhanoi/posts/pfbid0fBaXmxRMLENpPY4s7Bfm8u3TF29E5y7gitR5Lp49iaKKAqTtfU312g1hMF9fFGTil",
+      "publishedAt": "2026-12-17",
+      "live": true
+    },
+    {
+      "id": "eco-tedx-ftu-hanoi",
+      "sourceId": "tedx-ftu-hanoi",
+      "tag": "TEDx FTU",
+      "tagEn": "TEDx FTU",
+      "text": "[TEDx FTUHanoi 2026] ANH SIXTYUPTOWN — 24/10",
+      "textEn": "[TEDx FTUHanoi 2026] ANH SIXTYUPTOWN — 24/10",
+      "href": "https://www.facebook.com/tedxftuhanoi/posts/pfbid0QWBDRxWMm7KodSCJnW8SaUhgX3fNsZgKRnoo5g21CNKu5KnWBzwmfQcMGXLyW6Xjl",
+      "publishedAt": "2026-10-24",
+      "live": true
+    },
+    {
+      "id": "eco-tedx-global",
+      "sourceId": "tedx-global",
+      "tag": "TEDx GLOBAL",
+      "tagEn": "TEDx GLOBAL",
+      "text": "TEDx Program || Khám phá mạng lưới hơn 3.000 sự kiện TEDx độc lập lan tỏa 'Ideas change everything' toàn cầu.",
+      "textEn": "TEDx Program || Explore the global network of 3,000+ independent TEDx events spreading ideas worldwide.",
+      "href": "https://www.ted.com/about/programs-initiatives/tedx-program",
+      "publishedAt": ""
+    }
+  ],
+  "ecosystemLinks": [
+    {
+      "id": "eec-neu",
+      "name": {
+        "vi": "EEC-NEU (Economic English Club)",
+        "en": "EEC-NEU (Economic English Club)"
+      },
+      "role": {
+        "vi": "CLB Tiếng Anh Kinh tế • NEU",
+        "en": "Academic English Club • NEU"
+      },
+      "tag": {
+        "vi": "EEC-NEU",
+        "en": "EEC-NEU"
+      },
+      "url": "https://www.facebook.com/NEU.EEC"
+    },
+    {
+      "id": "hsv-neu",
+      "name": {
+        "vi": "Hội Sinh viên NEU",
+        "en": "NEU Student Union"
+      },
+      "role": {
+        "vi": "Đơn vị bảo trợ & đồng hành từ 2022",
+        "en": "Host & Companion since 2022"
+      },
+      "tag": {
+        "vi": "HSV NEU",
+        "en": "HSV NEU"
+      },
+      "url": "https://www.facebook.com/HoiSinhVienNeu"
+    },
+    {
+      "id": "tedx-hanoi",
+      "name": {
+        "vi": "TEDx Hanoi",
+        "en": "TEDx Hanoi"
+      },
+      "role": {
+        "vi": "Cộng đồng TEDx tại Hà Nội",
+        "en": "TEDx Chapter in Hanoi"
+      },
+      "tag": {
+        "vi": "TEDx Hanoi",
+        "en": "TEDx Hanoi"
+      },
+      "url": "https://www.facebook.com/tedxhanoi"
+    },
+    {
+      "id": "tedx-ftu-hanoi",
+      "name": {
+        "vi": "TEDx FTU Hanoi",
+        "en": "TEDx FTU Hanoi"
+      },
+      "role": {
+        "vi": "CLB TEDx ĐH Ngoại thương",
+        "en": "TEDx Chapter at FTU Hanoi"
+      },
+      "tag": {
+        "vi": "TEDx FTU",
+        "en": "TEDx FTU"
+      },
+      "url": "https://www.facebook.com/tedxftuhanoi"
+    },
+    {
+      "id": "tedx-global",
+      "name": {
+        "vi": "TEDx Program Global",
+        "en": "TEDx Program Global"
+      },
+      "role": {
+        "vi": "Mạng lưới TEDx toàn cầu",
+        "en": "Global TEDx Network"
+      },
+      "tag": {
+        "vi": "TEDx GLOBAL",
+        "en": "TEDx GLOBAL"
+      },
+      "url": "https://www.ted.com/about/programs-initiatives/tedx-program"
+    }
+  ]
+}

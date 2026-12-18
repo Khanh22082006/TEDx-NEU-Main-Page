@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="TEDx NEU">
+  <defs>
+    <radialGradient id="cosmic-bg" cx="50%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#0E1A3D" />
+      <stop offset="100%" stop-color="#050715" />
+    </radialGradient>
+    <radialGradient id="rift-glow" cx="50%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#EB0028" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#EB0028" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 1:1 Cosmic Rounded-Square Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#cosmic-bg)" stroke="#133058" stroke-width="1.5" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#rift-glow)" />
+
+  <!-- Top Row: TEDx in TEDx Crimson (#EB0028), pure geometric paths -->
+  <g fill="#EB0028">
+    <!-- T -->
+    <path d="M8 15 H19 V18.5 H15.25 V32 H11.75 V18.5 H8 Z" />
+    <!-- E -->
+    <path d="M20.5 15 H30 V18.3 H24 V21.8 H29 V25 H24 V28.7 H30 V32 H20.5 Z" />
+    <!-- D -->
+    <path fill-rule="evenodd" d="M31.5 15 H37.5 C41.2 15 43.2 17.6 43.2 23.5 C43.2 29.4 41.2 32 37.5 32 H31.5 Z M35 18.4 V28.6 H37.2 C39.1 28.6 39.7 27.0 39.7 23.5 C39.7 20.0 39.1 18.4 37.2 18.4 Z" />
+    <!-- Superscript x -->
+    <path d="M44.6 13.5 H48.0 L55.4 24.5 H52.0 Z" />
+    <path d="M52.0 13.5 H55.4 L48.0 24.5 H44.6 Z" />
+  </g>
+
+  <!-- Subtle Horizon Rift Accent -->
+  <line x1="14" y1="35.5" x2="50" y2="35.5" stroke="#EB0028" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round" />
+
+  <!-- Bottom Row: NEU in Pure White (#FFFFFF), centered at x=32 -->
+  <g fill="#FFFFFF">
+    <!-- N -->
+    <path d="M14.75 51 V39 H17.55 L22.45 46.2 V39 H25.25 V51 H22.45 L17.55 43.8 V51 Z" />
+    <!-- E -->
+    <path d="M27.75 39 H36.25 V41.6 H30.55 V43.8 H35.35 V46.2 H30.55 V48.4 H36.25 V51 H27.75 Z" />
+    <!-- U -->
+    <path d="M38.75 39 H41.55 V46.4 C41.55 47.9 42.45 48.6 44.0 48.6 C45.55 48.6 46.45 47.9 46.45 46.4 V39 H49.25 V46.5 C49.25 49.5 47.25 51.2 44.0 51.2 C40.75 51.2 38.75 49.5 38.75 46.5 Z" />
+  </g>
+</svg>

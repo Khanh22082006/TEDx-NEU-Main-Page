@@ -1,0 +1,89 @@
+# TEDx NEU Facebook Fanpage Deep Analysis Report (English)
+
+- **Source**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
+- **Observed Page Metric at Scrape Time (`2026-12-18T14:27:43Z`)**: `14.766 người theo dõi · 2.980 người đang nói về điều này` (~`14,766` followers)
+- **Public Timeline Coverage (`UTC+7`)**: `2023-04-20 19:59:55` → `2026-12-18 21:04:50`
+- **Analyzed Posts**: **373** posts (out of 397 public posts across `116` GraphQL batches, `0` duplicates; excluded `2` disproportionate high-engagement outlier posts)
+- **Access Mechanism & Limitations**: Aggregated 373 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 348 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts. Dataset spans from Oct 24, 2022 (TEDx NEU page from Apr 20, 2023).
+
+## 1. Volume & Engagement Overview
+| Metric | Exact Dataset Value |
+|---|---:|
+| Total Public Posts (`2022-10-24` to `2026-12-18`) | **373** |
+| Total Reactions | **76,307** |
+| Total Comments | **22,223** |
+| Total Shares | **7,674** |
+| **Total Engagement (`Reactions + Comments + Shares`)** | **106,204** |
+| Mean Engagement / Post (`Avg`) | **284.73** |
+| Median Engagement / Post (`Median`) | **215.0** |
+| Total Video / Reel Posts | **51** (`39` Videos + `12` Reels) |
+| Total Video Views (`video_view_count`) | **206,197** |
+| Total Video Plays (`play_count`) | **568,097** |
+
+### Breakdown by Year (2023 – 2026)
+| Year | Posts | Reactions | Comments | Shares | Total Engagement | Avg / Post |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2022 | 25 | 19,352 | 1,663 | 1,392 | **22,407** | 896.28 |
+| 2023 | 70 | 14,827 | 4,423 | 1,675 | **20,925** | 298.93 |
+| 2024 | 110 | 17,336 | 5,446 | 1,717 | **24,499** | 222.72 |
+| 2025 | 94 | 15,116 | 6,284 | 1,776 | **23,176** | 246.55 |
+| 2026 | 74 | 9,676 | 4,407 | 1,114 | **15,197** | 205.36 |
+
+### Breakdown by Media Format (`media_type`)
+| Format | Posts | Share | Total Engagement | Avg / Post | Notes |
+|---|---:|---:|---:|---:|---|
+| Photo | 169 | 45.3% | 57,988 | 343.12 | Static / Multi-photo / Text |
+| Album | 151 | 40.5% | 31,972 | 211.74 | Static / Multi-photo / Text |
+| Video | 39 | 10.5% | 13,441 | 344.64 | 175,909 video views |
+| Reel | 12 | 3.2% | 2,401 | 200.08 | 30,288 video views |
+| Text | 2 | 0.5% | 402 | 201.00 | Static / Multi-photo / Text |
+
+### Reaction Breakdown
+- Love: **39,071** (51.2%)
+- Like: **32,444** (42.5%)
+- Sad: **346** | Care: **2,128** | Haha: **100** | Wow: **2,218** | Angry: **0**
+
+## 2. Key Historical Milestones
+| Historical Phase | Posts | Total Engagement | Avg / Post | Anchor Post |
+|---|---:|---:|---:|---|
+| **Season 1 • 2022 (HSV NEU)** — Season 1: Inaugural Edition 'Dauntless – Ready to take off' | 25 | 22,407 | 896.28 | [`5605206646253497`](https://www.facebook.com/HoiSinhVienNeu/posts/pfbid037yk1DK7oHrGotKGZLRok2H4mxnQmndG829EwMDcfmtTxYExGY66irLZnR6Yso1rLl) (2022-11-06, 694 eng.) |
+| **Apr 20, 2023 – May 09, 2026** — Prior Seasons: Brand Footprint & Community Building (Seasons 2–4) | 280 | 69,034 | 246.55 | [`110300862043517`](https://www.facebook.com/tedxneu/posts/289914776692765:289914776692765) (2023-04-20, 249 eng.) |
+| **May 10, 2026** — First 2026 Season Milestone: Recruitment Theme Reveal 'MetamorphiX' | 2 | 492 | 246.00 | [`924660887274173`](https://www.facebook.com/tedxneu/posts/924660887274173:1507018887570878) (2026-05-10, 393 eng.) |
+| **May 10 – Jun 25, 2026** — Recruitment Identity Phase: MetamorphiX (17 posts incl. kickoff) | 17 | 2,957 | 173.94 | [`964130139993914`](https://www.facebook.com/tedxneu/posts/pfbid02EKM2wf1kyVDXD8L4jZm2a5j5E4PBHdfH14G2VMmpGSeCZmSTY6MNXjcPWTkXNsHBl) (2026-06-25, 393 eng.) |
+| **Jul 26 – Dec 18, 2026** — 2026 Main Identity Phase: From APORIA – Grace Amidst Rift to "RẠN" Exhibition | 51 | 11,806 | 231.49 | [`1012398475167080`](https://www.facebook.com/tedxneu/posts/1012398475167080:2830869250627764) (2026-08-21, 924 eng.) |
+
+- **Season 1 • 2022 (HSV NEU)** (Season 1: Inaugural Edition 'Dauntless – Ready to take off'): TEDx NEU's inaugural 2022 edition was hosted temporarily on the NEU Student Union Fanpage (Oct 24 – Nov 24, 2022), establishing the community foundation with 4 speakers: Phuong Nga, Dr. Bich Ngoc, Minh Beta, and MC Thuy Minh.
+- **Apr 20, 2023 – May 09, 2026** (Prior Seasons: Brand Footprint & Community Building (Seasons 2–4)): The journey of shaping TEDx NEU's identity through distinctive visual branding and lasting impressions across the 2023–2025 seasons, highlighted by "VANG" Exhibition, RESONANCE, Podcast "Zooming In The Z", and Speaker Revealed.
+- **May 10, 2026** (First 2026 Season Milestone: Recruitment Theme Reveal 'MetamorphiX'): Launched the 2026 event year with 2 posts on May 10, 2026 (492 engagements), pivoting from prior-season footprint building into a structured recruitment identity campaign.
+- **May 10 – Jun 25, 2026** (Recruitment Identity Phase: MetamorphiX (17 posts incl. kickoff)): Across May 10 – Jun 25, 2026, 17 posts (2 kickoff + 15 rollout) generated 2,957 non-notice engagements through the Executive Team reveal and First Meeting Recap (Jun 25).
+- **Jul 26 – Dec 18, 2026** (2026 Main Identity Phase: From APORIA – Grace Amidst Rift to "RẠN" Exhibition): Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 51 posts from Jul 26 to Dec 18 generated 11,806 creative engagements (averaging 231.5/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and "RẠN" Exhibition (Nov 23–26).
+
+> **2026 Momentum Shift**: After a 1-month summer hiatus (`2026-06-26 – 2026-07-25`, `0` posts), the **Main Identity Phase (`2026-07-26 – 2026-12-18`)** surged across **51** posts to **231.49 engagements/post** — nearly double the post-kickoff recruitment rollout (`164.33`/post) and clearly above the multi-year historical baseline (`246.55`/post).
+
+## 3. Standout Highlights — Official Phase (`2026-07-26 – Present`, Spotlight 1+4)
+> Curated creative and thematic highlights strictly from the official main-identity phase (`2026-07-26 – present`), excluding administrative notices, recruitment calls, sponsor intros, and memorial tributes.
+
+### 1. Official Theme Reveal: TEDx NEU 2026: APORIA — Grace Amidst Rift (`2026-08-21`) *(Flagship Spotlight)*
+- **Category**: Main Identity Flagship | **ID**: `1012398475167080` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/1012398475167080:2830869250627764)
+- **Verified Metrics**: **924** total engagement (`486` reactions, `291` comments, `147` shares)
+- **Why It Stands Out**: Ranked #1 in the official phase with 924 engagements (486 reactions, 291 comments, 147 shares), anchoring the visual and conceptual world of APORIA and "RẠN" Exhibition.
+
+### 2. Creative Album: Ariadne Thread (TEDx NEU 2026) (`2026-08-29`)
+- **Category**: Creative Album • Official Phase | **ID**: `1019255874481340` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0nKp6kg8WdxTuZfxBkgZJNgTkHKLzEq8iMaLofh7sigGNzDoAx3UwYgh921WevHEhl)
+- **Verified Metrics**: **598** total engagement (`338` reactions, `211` comments, `49` shares)
+- **Why It Stands Out**: Reached 598 engagements (338 reactions, 211 comments), deepening APORIA visual storytelling through mythic thread symbolism.
+
+### 3. [Card Reveal #1] THE EGO — Beginning from Self-Identity (`2026-08-08`)
+- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid027q1bqug6gyGi5hoQBcLr74Wa2EWBDzsaciBjBcaNQ1VWi9dFmdfPbqSTXZ8RXjK8l)
+- **Verified Metrics**: **480** total engagement (`227` reactions, `209` comments, `44` shares)
+- **Why It Stands Out**: Sparked 480 engagements (209 comments), opening the conceptual trilogy THE EGO – THE RIFT – THE GRACE.
+
+### 4. [TEDx Ideabox #4] Conflicting Opinions — From Rift to Connection (`2026-09-09`)
+- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid02Yu2xWEDV15uryUZzbivfDueR7TTLiBoFtwNvFRZ8gcgpf8BVEcDpihRFBvhmKg3bl)
+- **Verified Metrics**: **466** total engagement (`363` reactions, `100` comments, `3` shares)
+- **Why It Stands Out**: Generated 466 engagements (363 reactions, 100 comments), unpacking contrasting viewpoints and empathy.
+
+### 5. TEASER VIDEO: 12 Fragments, 4 Perspectives, 1 Table (`2026-08-05`)
+- **Category**: Reels / Teaser Video • Official Phase | **ID**: `998634309876830` | **Link**: [View Post](https://www.facebook.com/reel/1371194717677470/)
+- **Verified Metrics**: **364** total engagement (`195` reactions, `147` comments, `22` shares) • `3,581` video views / `13,830` plays
+- **Why It Stands Out**: Reached 3,581 video views and 364 engagements (147 comments), unveiling APORIA's first motion story.

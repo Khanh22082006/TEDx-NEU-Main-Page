@@ -1,0 +1,71 @@
+name: Auto-Sync TEDx NEU Fanpage News & Posts
+
+on:
+  schedule:
+    # Runs automatically every 30 minutes (free unlimited on Public GitHub repo)
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tedxneu-fanpage-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cache Playwright Chromium browser
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-v1
+
+      - name: Install Pillow & Playwright
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow playwright
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            playwright install chromium
+          fi
+          playwright install-deps chromium || true
+
+      - name: Run TEDx NEU Fanpage & Extended News Scrapers
+        env:
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || 'tedxneu' }}
+        run: |
+          python scripts/sync_ecosystem_ticker.py || true
+          python scripts/sync_extended_news.py || true
+          python scripts/sync_latest_feed.py
+
+      - name: Sync static /api JSON mirrors for Netlify/Vercel/Render
+        run: |
+          mkdir -p public/api src/data
+          cp -f server/fanpageUpdates.json public/api/fanpage-updates.json
+          cp -f server/fanpageUpdates.json src/data/fanpageUpdates.json
+
+      - name: Commit & push ONLY if posts, images, or caches actually changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add server/fanpageUpdates.json src/data/fanpageUpdates.json public/api/fanpage-updates.json public/assets/images/ reports/
+          if git diff --cached --quiet; then
+            echo "No new Fanpage updates — skipping commit & rebuild."
+            exit 0
+          fi
+          STAMP=$(TZ='Asia/Ho_Chi_Minh' date '+%Y-%m-%d %H:%M UTC+7')
+          git commit -m "chore(feed): auto-sync TEDx NEU Fanpage news ($STAMP)"
+          git push

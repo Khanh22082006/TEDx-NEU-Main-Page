@@ -1,0 +1,43 @@
+[build]
+  command = "VITE_STATIC_ARCHIVE=true npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Serve auto-updated Fanpage news & insights JSON transparently at existing /api/* paths
+[[redirects]]
+  from = "/api/fanpage-updates"
+  to = "/api/fanpage-updates.json"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/fanpage-insights"
+  to = "/api/fanpage-insights.json"
+  status = 200
+  force = true
+
+# SPA client-side routing fallback (/exhibition, /news, /insights, /main-event, /tickets, /lucky-draw)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"

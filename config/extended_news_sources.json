@@ -1,0 +1,94 @@
+{
+  "maxItemsPerSource": 3,
+  "maxAgeDays": 60,
+  "maxExtendedShare": 0.3,
+  "keywords": [
+    "tedx",
+    "ted talk",
+    "ted blog",
+    "ideas worth spreading",
+    "ideas change everything",
+    "ý tưởng đáng lan tỏa",
+    "diễn giả",
+    "diễn thuyết",
+    "đại học kinh tế quốc dân",
+    "kinh tế quốc dân",
+    "neu",
+    "aporia",
+    "sinh viên",
+    "đại học",
+    "học bổng",
+    "sáng kiến sinh viên",
+    "khởi nghiệp",
+    "đổi mới sáng tạo",
+    "sáng tạo",
+    "nghiên cứu khoa học",
+    "trí tuệ nhân tạo",
+    "công nghệ",
+    "kỹ năng",
+    "tư duy",
+    "hội thảo",
+    "triển lãm",
+    "truyền cảm hứng",
+    "lãnh đạo trẻ"
+  ],
+  "sources": [
+    {
+      "sourceId": "ted-blog",
+      "type": "rss",
+      "url": "https://blog.ted.com/feed/",
+      "tag": "TED BLOG",
+      "name": {"vi": "TED Blog", "en": "TED Blog"},
+      "requireKeywords": false
+    },
+    {
+      "sourceId": "ted-talks",
+      "type": "rss",
+      "url": "https://pa.tedcdn.com/feeds/talks.rss",
+      "tag": "TED TALKS",
+      "name": {"vi": "TED Talks", "en": "TED Talks"},
+      "requireKeywords": false,
+      "maxBytes": 12000000
+    },
+    {
+      "sourceId": "vnexpress-edu",
+      "type": "rss",
+      "url": "https://vnexpress.net/rss/giao-duc.rss",
+      "tag": "VNEXPRESS",
+      "name": {"vi": "VnExpress Giáo dục", "en": "VnExpress Education"},
+      "requireKeywords": true
+    },
+    {
+      "sourceId": "tuoitre-edu",
+      "type": "rss",
+      "url": "https://tuoitre.vn/rss/giao-duc.rss",
+      "tag": "TUỔI TRẺ",
+      "name": {"vi": "Tuổi Trẻ Giáo dục", "en": "Tuoi Tre Education"},
+      "requireKeywords": true
+    },
+    {
+      "sourceId": "dantri-edu",
+      "type": "rss",
+      "url": "https://dantri.com.vn/rss/giao-duc.rss",
+      "tag": "DÂN TRÍ",
+      "name": {"vi": "Dân Trí Giáo dục", "en": "Dan Tri Education"},
+      "requireKeywords": true
+    },
+    {
+      "sourceId": "thanhnien-edu",
+      "type": "rss",
+      "url": "https://thanhnien.vn/rss/giao-duc.rss",
+      "tag": "THANH NIÊN",
+      "name": {"vi": "Thanh Niên Giáo dục", "en": "Thanh Nien Education"},
+      "requireKeywords": true
+    },
+    {
+      "sourceId": "tedx-rmit",
+      "type": "facebook",
+      "url": "https://www.facebook.com/TEDxRMIT",
+      "tag": "TEDx RMIT",
+      "name": {"vi": "TEDx RMIT", "en": "TEDx RMIT"},
+      "requireKeywords": false
+    }
+  ]
+}

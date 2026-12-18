@@ -1,0 +1,1739 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'Chakra Petch', 'Manrope', system-ui, sans-serif;
+}
+
+.font-mono,
+.font-numeral {
+  font-family: 'Chakra Petch', 'Manrope', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 0;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Manrope', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+    max-width: 100vw;
+    background-color: #050715;
+    color: #F3F4F6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: 1.38;
+  }
+
+  section[id],
+  div[id] {
+    scroll-margin-top: 165px;
+  }
+}
+
+.font-unbounded {
+  font-family: 'Unbounded', 'Manrope', system-ui, sans-serif;
+}
+
+.font-manrope {
+  font-family: 'Manrope', system-ui, sans-serif;
+}
+
+.font-playfair {
+  font-family: 'Unbounded', 'Manrope', system-ui, sans-serif;
+}
+
+/* ============================================================================
+   PSD Artboard Desktop Aspect Ratios & Full-Bleed Frame (>= 1024px)
+   ========================================================================== */
+.psd-slide-frame {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .psd-slide-16-9 {
+    aspect-ratio: 1920 / 1080;
+    min-height: 0 !important;
+  }
+
+  .psd-slide-8-9 {
+    aspect-ratio: 1920 / 2160;
+    min-height: 0 !important;
+  }
+
+  .psd-slide-1920-1325 {
+    aspect-ratio: 1920 / 1325;
+    min-height: 0 !important;
+  }
+
+  .psd-slide-1920-2700 {
+    aspect-ratio: 1920 / 2700;
+    min-height: 0 !important;
+  }
+}
+
+html.panoramic-pc-mode .psd-slide-16-9 {
+  aspect-ratio: 1920 / 1080;
+  min-height: 0 !important;
+}
+
+html.panoramic-pc-mode .psd-slide-8-9 {
+  aspect-ratio: 1920 / 2160;
+  min-height: 0 !important;
+}
+
+html.panoramic-pc-mode .psd-slide-1920-1325 {
+  aspect-ratio: 1920 / 1325;
+  min-height: 0 !important;
+}
+
+html.panoramic-pc-mode .psd-slide-1920-2700 {
+  aspect-ratio: 1920 / 2700;
+  min-height: 0 !important;
+}
+
+/* ============================================================================
+   PSD 3D Display Typography Gradients — Zero Vietnamese Diacritic Clipping
+   ========================================================================== */
+.text-3d-red {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFD6D6 32%, #FF8A8A 58%, #E01111 84%, #A80000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.38 !important;
+  padding-top: 0.18em;
+  padding-bottom: 0.22em;
+  filter: drop-shadow(0 4px 14px rgba(196, 0, 0, 0.38)) drop-shadow(0 2px 4px rgba(0, 45, 110, 0.45));
+}
+
+/* Dedicated Hero Slide 01 "RẠN" 3D Bevel + White-to-Crimson Gradient + Rim Glow */
+.hero-ran-3d {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  line-height: 1.18 !important;
+  padding: 0.08em 0.06em 0.22em;
+  color: #B50B16;
+  -webkit-text-fill-color: #B50B16;
+  -webkit-text-stroke: clamp(2.5px, 0.22cqw, 4px) rgba(255, 232, 232, 0.9);
+  paint-order: stroke fill;
+  text-shadow:
+    0 3px 0 rgba(135, 8, 22, 0.95),
+    0 6px 0 rgba(90, 4, 18, 0.65),
+    0 12px 24px rgba(15, 2, 20, 0.85),
+    0 0 36px rgba(235, 0, 40, 0.58);
+}
+
+.hero-ran-3d::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  padding: inherit;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+  background: linear-gradient(
+    180deg,
+    #FFFFFF 0%,
+    #FFFFFF 33%,
+    #FFC2BE 46%,
+    #FF5A52 59%,
+    #E2131B 70%,
+    #F52222 77%,
+    #BD0511 90%,
+    #96000A 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-3d-ruby,
+.text-3d-ran {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFA8A8 18%, #EE3D2E 48%, #C41616 78%, #780808 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.38 !important;
+  padding-top: 0.18em;
+  padding-bottom: 0.22em;
+  filter: drop-shadow(0 6px 18px rgba(196, 22, 22, 0.6)) drop-shadow(0 2px 8px rgba(0, 20, 60, 0.75));
+}
+
+.text-3d-coral {
+  background: linear-gradient(180deg, #FFFDF9 0%, #FFC4B2 36%, #F26552 68%, #C81E1E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.38 !important;
+  padding-top: 0.18em;
+  padding-bottom: 0.22em;
+  filter: drop-shadow(0 5px 14px rgba(120, 20, 20, 0.42));
+}
+
+.text-3d-giao-ranh {
+  background: linear-gradient(180deg, #FF7E6B 0%, #F04B3D 30%, #DC2922 68%, #B21716 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.04 !important;
+  padding-top: 0.04em;
+  padding-bottom: 0.06em;
+  filter: drop-shadow(0 1px 1.5px rgba(160, 28, 24, 0.18));
+}
+
+.text-3d-gold {
+  background: linear-gradient(90deg, #F9F7CD 0%, #EFCD97 50%, #F9F7CD 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.38 !important;
+  padding-top: 0.12em;
+  padding-bottom: 0.15em;
+  filter: drop-shadow(0 2px 10px rgba(239, 205, 151, 0.35));
+}
+
+/* ============================================================================
+   Authentic PSD Translucent Glass Panel ("Tấm kính" — 0% Fill + 5-10% White Overlay + Bevel Rim)
+   ========================================================================== */
+@layer components {
+  .glass-psd-panel {
+    position: relative;
+    overflow: hidden;
+  }
+}
+
+.glass-psd-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.06) 55%,
+    rgba(255, 255, 255, 0.10) 100%
+  );
+  background-color: rgba(255, 255, 255, 0.07);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 37px;
+  box-shadow:
+    inset 0 2px 3px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -2px 3px 0 rgba(255, 255, 255, 0.22),
+    inset 0 0 20px 0 rgba(255, 255, 255, 0.14),
+    0 12px 32px 0 rgba(0, 0, 0, 0.28);
+}
+
+.glass-psd-panel::before {
+  content: '';
+  position: absolute;
+  inset: -35%;
+  z-index: 0;
+  background: radial-gradient(
+    ellipse 44% 40% at 32% 34%,
+    rgba(255, 255, 255, 0.13) 0%,
+    rgba(186, 230, 253, 0.06) 36%,
+    transparent 62%
+  );
+  pointer-events: none;
+  animation: glass-reflection-sweep 28s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.glass-psd-panel::after {
+  content: '';
+  position: absolute;
+  inset: -35%;
+  z-index: 0;
+  background: radial-gradient(
+    ellipse 46% 38% at 68% 66%,
+    rgba(255, 236, 214, 0.11) 0%,
+    rgba(244, 185, 174, 0.05) 38%,
+    transparent 62%
+  );
+  pointer-events: none;
+  animation: glass-angle-glint 34s ease-in-out -12s infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes glass-reflection-sweep {
+  0%,
+  100% {
+    transform: translate3d(-14%, -10%, 0) scale(0.96);
+    opacity: 0.45;
+  }
+  33% {
+    transform: translate3d(16%, -4%, 0) scale(1.06);
+    opacity: 0.82;
+  }
+  66% {
+    transform: translate3d(6%, 12%, 0) scale(1.02);
+    opacity: 0.62;
+  }
+}
+
+@keyframes glass-angle-glint {
+  0%,
+  100% {
+    transform: translate3d(14%, 10%, 0) scale(1.02);
+    opacity: 0.42;
+  }
+  38% {
+    transform: translate3d(-15%, 4%, 0) scale(0.95);
+    opacity: 0.78;
+  }
+  72% {
+    transform: translate3d(-4%, -12%, 0) scale(1.05);
+    opacity: 0.58;
+  }
+}
+
+@keyframes vtv-slide-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 100%, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes vtv-marquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(200%, 0, 0);
+  }
+}
+
+.glass-psd-panel-lg {
+  border-radius: 44px;
+}
+
+@media (min-width: 1024px) {
+  .glass-psd-panel-lg {
+    border-radius: 56px;
+  }
+}
+
+/* Slide 09 SOI CHỮ Decoder Card (#080507 fill + 32px radius + glossy metallic silver bevel) */
+.anaglyph-decoder-card {
+  background-color: #080507;
+  border-radius: 28px;
+  border: 3px solid rgba(235, 235, 242, 0.88);
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.45),
+    inset 0 -2px 4px rgba(160, 160, 175, 0.35),
+    0 10px 24px rgba(0, 0, 0, 0.55);
+}
+
+/* Slide 09 Dashed White Frame (Rectangle 4) */
+.psd-dashed-frame {
+  background: rgba(255, 255, 255, 0.02);
+  border: 2px dashed rgba(255, 255, 255, 0.65);
+  border-radius: 36px;
+}
+
+/* Optical Screen Blending for PSD Light Flares & Ghost Badges */
+.glow-flare {
+  mix-blend-mode: screen;
+  pointer-events: none;
+  animation: pulseGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes pulseGlow {
+  0% { transform: scale(0.97); opacity: 0.88; }
+  100% { transform: scale(1.04); opacity: 1; }
+}
+
+@keyframes subtle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-subtle {
+  animation: subtle-float 5s ease-in-out infinite;
+}
+
+@keyframes gentle-shimmer {
+  0%, 100% {
+    opacity: 0.90;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+.animate-shimmer-ran {
+  filter: drop-shadow(0 0 18px rgba(255, 185, 195, 0.58)) drop-shadow(0 10px 20px rgba(15, 0, 4, 0.78));
+  animation: gentle-shimmer 4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes wave-sway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+  25% {
+    transform: translate3d(-6px, -5px, 0) scaleY(1.03) scaleX(1.008);
+  }
+  50% {
+    transform: translate3d(4px, -8px, 0) scaleY(1.045) scaleX(0.995);
+  }
+  75% {
+    transform: translate3d(-3px, 3px, 0) scaleY(0.985) scaleX(1.005);
+  }
+}
+
+.animate-wave-crest {
+  /* Wave crest is kept completely static as in Photoshop */
+  pointer-events: none;
+}
+
+.floating-badge {
+  mix-blend-mode: screen;
+  opacity: 0.25;
+  pointer-events: none;
+  animation: floatAmbient 6s ease-in-out infinite alternate;
+}
+
+@keyframes floatAmbient {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2.5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes nebulaOrbit {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(3deg) scale(1.03); }
+  100% { transform: rotate(-2deg) scale(0.99); }
+}
+
+.nebula-living-pulse {
+  animation: nebulaOrbit 7s ease-in-out infinite alternate;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050715;
+}
+::-webkit-scrollbar-thumb {
+  background: #133058;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #EB0028;
+}
+
+/* Glow & Ambient utilities */
+.glow-gold {
+  box-shadow: 0 0 35px -5px rgba(240, 220, 192, 0.35);
+}
+
+.glow-red {
+  box-shadow: 0 0 30px -5px rgba(235, 0, 40, 0.45);
+}
+
+.glow-blue {
+  box-shadow: 0 0 35px -5px rgba(56, 189, 248, 0.35);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 20px rgba(240, 220, 192, 0.6);
+}
+
+.text-glow-red {
+  text-shadow: 0 0 24px rgba(235, 0, 40, 0.75);
+}
+
+.bg-cosmic-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Nebula Eye Optical Bloom & Cosmic Pulse Animations (Strict GPU transform & opacity, zero animated filter) */
+@keyframes cosmic-eye-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.065);
+    opacity: 1;
+  }
+}
+
+@keyframes flare-shimmer {
+  0%, 100% {
+    opacity: 0.75;
+    transform: scale(0.96) rotate(0deg);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.16) rotate(4deg);
+  }
+  70% {
+    opacity: 0.86;
+    transform: scale(1.02) rotate(-3deg);
+  }
+}
+
+@keyframes nebula-aura-bloom {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.88;
+    transform: scale(1.15);
+  }
+}
+
+.animate-cosmic-pulse {
+  animation: cosmic-eye-pulse 6.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-flare-shimmer {
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 32px rgba(56, 189, 248, 0.5));
+  animation: flare-shimmer 4.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-nebula-aura {
+  animation: nebula-aura-bloom 7s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* ============================================================================
+   Slide 06: Water-Wave Emergence (Desktop) & Subtle Shift (Mobile) — R2
+   ========================================================================== */
+@keyframes slide06-wave-emerge-desktop {
+  0% {
+    transform: translate3d(0, 16px, 0);
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide06-wave-shift-mobile {
+  0% {
+    transform: translate3d(0, -10px, 0);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.slide06-text-emerge-desktop {
+  animation: slide06-wave-emerge-desktop 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.slide06-text-shift-mobile {
+  animation: slide06-wave-shift-mobile 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* ============================================================================
+   LIVING DYNAMIC EXHIBITION ANIMATIONS (All Slides)
+   ========================================================================== */
+
+/* 1. Core Light Star Breathing Pulse (GPU-composited transform & opacity only) */
+@keyframes core-breath {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.68;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.96;
+  }
+}
+
+.animate-core-breath {
+  animation: core-breath 4.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes hand-light-wrap {
+  0%, 100% {
+    filter: drop-shadow(0 0 4px rgba(255, 240, 200, 0.25));
+  }
+  50% {
+    filter: drop-shadow(0 0 11px rgba(255, 244, 212, 0.52)) drop-shadow(0 0 4px rgba(255, 216, 152, 0.35));
+  }
+}
+
+.animate-hand-light-wrap {
+  animation: hand-light-wrap 4.5s ease-in-out infinite;
+  will-change: filter;
+}
+
+/* 3. Cosmic Portal Vortex Rings (Phase 01, 02, 03 Portals) */
+@keyframes portal-spin-slow {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.04);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes portal-spin-reverse {
+  0% {
+    transform: rotate(360deg) scale(1.02);
+  }
+  50% {
+    transform: rotate(180deg) scale(0.98);
+  }
+  100% {
+    transform: rotate(0deg) scale(1.02);
+  }
+}
+
+.animate-portal-spin {
+  animation: portal-spin-slow 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-portal-spin-reverse {
+  animation: portal-spin-reverse 24s linear infinite;
+  will-change: transform;
+}
+
+/* 4. Energy Dash Flow Animation (Slide 02 Architectural Floor Plan — Exact Dash Period Loops) */
+@keyframes flow-dash-forward {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-flow-dash {
+  animation: flow-dash-forward 1.9s linear infinite;
+}
+
+@keyframes flow-route-forward {
+  0% {
+    stroke-dashoffset: 32;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-route-dash {
+  animation: flow-route-forward 1.5s linear infinite;
+}
+
+@keyframes boundary-dash-loop {
+  0% {
+    stroke-dashoffset: 22;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-boundary-dash {
+  animation: boundary-dash-loop 2.4s linear infinite;
+}
+
+/* 5. Radar Beacon Ring Pulse (Stations in Slide 02) */
+@keyframes radar-beacon-pulse {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.8;
+  }
+  70% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.animate-beacon-ring {
+  animation: radar-beacon-pulse 2.8s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+  transform-origin: center;
+}
+
+/* 6. Fish Swim & Drift (Slide 06 Giao Ranh) */
+@keyframes fish-swim-undulate {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-8px) rotate(-1.5deg);
+  }
+  66% {
+    transform: translateY(5px) rotate(1.2deg);
+  }
+}
+
+.animate-fish-drift {
+  animation: fish-swim-undulate 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes fish-swim-alt {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  40% {
+    transform: translateY(7px) rotate(1.8deg);
+  }
+  80% {
+    transform: translateY(-6px) rotate(-1.2deg);
+  }
+}
+
+.animate-fish-drift-alt {
+  animation: fish-swim-alt 7.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* 7. Sunset Corona Breathing Glow (Slide 06 Sun — GPU transform & opacity only) */
+@keyframes sun-corona-glow {
+  0%, 100% {
+    transform: scale(0.97);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.09);
+    opacity: 0.88;
+  }
+}
+
+.animate-sun-corona {
+  animation: sun-corona-glow 6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 8. Water Caustic Shimmer & Ripple Rings (Slide 05 & 06 — GPU transform & opacity only) */
+@keyframes water-caustic-shimmer {
+  0%, 100% {
+    opacity: 0.25;
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+  50% {
+    opacity: 0.58;
+    transform: translate3d(0, -3px, 0) scaleY(1.08);
+  }
+}
+
+.animate-water-caustic {
+  animation: water-caustic-shimmer 3.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 8a. Self-Created Sunlit Water Reflection Column & Surface Wavelets (Slide 06) */
+@keyframes sun-water-shimmer {
+  0%, 100% {
+    transform: translate3d(-1.5%, 0, 0) scaleX(0.96);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translate3d(1.5%, -2px, 0) scaleX(1.06);
+    opacity: 0.78;
+  }
+}
+.animate-sun-water-shimmer {
+  animation: sun-water-shimmer 5.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes water-wavelet-glide {
+  0%, 100% {
+    transform: translate3d(-2%, 1px, 0) scaleX(0.98);
+    opacity: 0.30;
+  }
+  50% {
+    transform: translate3d(2%, -2px, 0) scaleX(1.04);
+    opacity: 0.62;
+  }
+}
+.animate-water-wavelet {
+  animation: water-wavelet-glide 6.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 8b. Ethereal Water Mist / Haze (Slide 06) — Soft gentle breathing across the horizon */
+@keyframes ethereal-mist-breathe {
+  0%, 100% {
+    opacity: 0.18;
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+  50% {
+    opacity: 0.32;
+    transform: translate3d(0, -4px, 0) scaleY(1.04);
+  }
+}
+
+.animate-ethereal-mist {
+  animation: ethereal-mist-breathe 8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 8c. Luminous Caustic Streams — Virtual water flow gliding smoothly across the ocean plane */
+@keyframes caustic-stream-flow-1 {
+  0% {
+    transform: translate3d(-2.5%, 0, 0) scaleX(1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate3d(2.5%, -2px, 0) scaleX(1.02);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(-2.5%, 0, 0) scaleX(1);
+    opacity: 0.22;
+  }
+}
+
+@keyframes caustic-stream-flow-2 {
+  0% {
+    transform: translate3d(2%, 0, 0) scaleX(1.02);
+    opacity: 0.28;
+  }
+  50% {
+    transform: translate3d(-2%, 2px, 0) scaleX(0.98);
+    opacity: 0.18;
+  }
+  100% {
+    transform: translate3d(2%, 0, 0) scaleX(1.02);
+    opacity: 0.28;
+  }
+}
+
+.animate-caustic-stream-1 {
+  animation: caustic-stream-flow-1 9.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-caustic-stream-2 {
+  animation: caustic-stream-flow-2 12s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 8d. Specular Water Glimmer Pulse (GPU transform & opacity only) */
+@keyframes water-glimmer-pulse {
+  0%, 100% {
+    opacity: 0.15;
+    transform: translate3d(0, 0, 0) scale(0.98);
+  }
+  50% {
+    opacity: 0.38;
+    transform: translate3d(0, -2px, 0) scale(1.02);
+  }
+}
+
+.animate-water-glimmer {
+  animation: water-glimmer-pulse 4.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes water-ripple-ring {
+  0% {
+    transform: scale3d(0.84, 0.72, 1);
+    opacity: 0;
+  }
+  28% {
+    opacity: 0.42;
+  }
+  100% {
+    transform: scale3d(1.18, 1.06, 1);
+    opacity: 0;
+  }
+}
+
+.animate-water-ripple {
+  animation: water-ripple-ring 5.4s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 9. Cosmic Spheres 3D Floating (Slide 07 Rạn Sinh — GPU transform & opacity only) */
+@keyframes sphere-stellar-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(1.5deg);
+    opacity: 1;
+  }
+}
+
+.animate-sphere-float {
+  animation: sphere-stellar-float 6.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 10. Varied Staggered Floating for Badges in Slide 09 */
+@keyframes badge-float-delay-1 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+@keyframes badge-float-delay-2 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(-2.5deg);
+  }
+}
+
+@keyframes badge-float-delay-3 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+.animate-badge-float-1 {
+  animation: badge-float-delay-1 4.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-badge-float-2 {
+  animation: badge-float-delay-2 5.5s ease-in-out 0.8s infinite;
+  will-change: transform;
+}
+
+.animate-badge-float-3 {
+  animation: badge-float-delay-3 5.1s ease-in-out 1.6s infinite;
+  will-change: transform;
+}
+
+/* 11. Button Shimmer Sweep (Call To Action & Ticket Buttons) */
+@keyframes cta-shimmer-sweep {
+  0% {
+    transform: translateX(-150%) skewX(-20deg);
+  }
+  30%, 100% {
+    transform: translateX(250%) skewX(-20deg);
+  }
+}
+
+.btn-shimmer-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer-effect::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+  animation: cta-shimmer-sweep 4.5s ease-in-out infinite;
+}
+
+/* 12. Audio Equalizer Jumping Bars (GPU scaleY only, zero layout height shifts) */
+@keyframes eq-bar-1 {
+  0%, 100% { transform: scaleY(0.25); }
+  50% { transform: scaleY(0.875); }
+}
+@keyframes eq-bar-2 {
+  0%, 100% { transform: scaleY(0.75); }
+  50% { transform: scaleY(0.375); }
+}
+@keyframes eq-bar-3 {
+  0%, 100% { transform: scaleY(0.375); }
+  50% { transform: scaleY(1); }
+}
+
+.animate-eq-1 {
+  transform-origin: bottom;
+  animation: eq-bar-1 1s ease-in-out infinite;
+  will-change: transform;
+}
+.animate-eq-2 {
+  transform-origin: bottom;
+  animation: eq-bar-2 0.8s ease-in-out infinite;
+  will-change: transform;
+}
+.animate-eq-3 {
+  transform-origin: bottom;
+  animation: eq-bar-3 1.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* 13. Wing Gliding for Crane (Slide 06) */
+@keyframes wing-gliding {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  28% {
+    transform: translate3d(-10px, -12px, 0) rotate(-2.8deg) scale(1.025);
+  }
+  55% {
+    transform: translate3d(8px, -18px, 0) rotate(2.2deg) scale(0.99);
+  }
+  80% {
+    transform: translate3d(2px, -6px, 0) rotate(-1deg) scale(1.01);
+  }
+}
+.animate-crane-glide {
+  animation: wing-gliding 6.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* 14. Biological Fin & Tail Undulation for Flying Fish (Slide 06) */
+@keyframes fish-fin-sway-front {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translate3d(-10px, -14px, 0) rotate(-2.5deg) scale(1.02);
+  }
+  50% {
+    transform: translate3d(8px, -8px, 0) rotate(2deg) scale(1);
+  }
+  75% {
+    transform: translate3d(-5px, 10px, 0) rotate(-1.2deg) scale(0.985);
+  }
+}
+
+@keyframes fish-fin-sway-back {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  30% {
+    transform: translate3d(8px, -12px, 0) rotate(2.8deg) scale(1.025);
+  }
+  65% {
+    transform: translate3d(-7px, 8px, 0) rotate(-2deg) scale(0.99);
+  }
+}
+
+.animate-fish-swim-front {
+  animation: fish-fin-sway-front 5.6s ease-in-out infinite;
+  will-change: transform;
+}
+.animate-fish-swim-back {
+  animation: fish-fin-sway-back 6.4s ease-in-out 1.2s infinite;
+  will-change: transform;
+}
+
+/* 15. Water Foam & Contact Ripples at GIAO RANH Baseline (GPU transform & opacity only) */
+@keyframes water-foam-ripples {
+  0%, 100% {
+    opacity: 0.65;
+    transform: translate3d(0, 0, 0) scaleX(1);
+  }
+  50% {
+    opacity: 0.96;
+    transform: translate3d(0, -2px, 0) scaleX(1.02);
+  }
+}
+.animate-water-foam {
+  animation: water-foam-ripples 3.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 16. Cinematic Slow Bloom Entrance (GPU transform & opacity only) */
+@keyframes cinematic-slow-bloom {
+  0% {
+    opacity: 0;
+    transform: scale(0.97) translate3d(0, 12px, 0);
+  }
+  60% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+.animate-entrance-bloom {
+  animation: cinematic-slow-bloom 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* 17. Continuous Multi-Layer Prism Refraction Lighting (Slide 07 — 100% active cycle, zero dead-time) */
+@keyframes prism-refraction-scan {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.97) rotate(0deg);
+  }
+  50% {
+    opacity: 0.94;
+    transform: scale(1.06) rotate(8deg);
+  }
+}
+.animate-prism-scan {
+  animation: prism-refraction-scan 7.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes prism-continuous-sweep {
+  0% {
+    transform: translate3d(-75%, 0, 0) scale(0.95);
+    opacity: 0.28;
+  }
+  25% {
+    opacity: 0.72;
+  }
+  50% {
+    transform: translate3d(35%, -3%, 0) scale(1.06);
+    opacity: 0.85;
+  }
+  75% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(145%, 0, 0) scale(0.95);
+    opacity: 0.28;
+  }
+}
+.animate-prism-continuous {
+  animation: prism-continuous-sweep 13s linear infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes prism-aurora-drift {
+  0%, 100% {
+    transform: translate3d(-3%, 2%, 0) scale(0.98);
+    opacity: 0.52;
+  }
+  50% {
+    transform: translate3d(3%, -2%, 0) scale(1.05);
+    opacity: 0.84;
+  }
+}
+.animate-prism-aurora {
+  animation: prism-aurora-drift 8.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 18. Iris Slow Dilation & Pure Radial Fill Waves (Slide 03 & 04 — No Dashed/Hard Borders) */
+@keyframes iris-slow-dilate {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.07);
+    opacity: 1;
+  }
+}
+.animate-iris-dilate {
+  animation: iris-slow-dilate 6.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 19. Living Cosmic Iris — Centered Pupil Fill & Outward Spreading Radial Fill (Slide 03 & 04) */
+@keyframes iris-pupil-breathe {
+  0%, 100% {
+    transform: scale(0.90);
+    opacity: 0.74;
+  }
+  45% {
+    transform: scale(1.12);
+    opacity: 0.98;
+  }
+  75% {
+    transform: scale(0.97);
+    opacity: 0.84;
+  }
+}
+.animate-pupil-breathe {
+  animation: iris-pupil-breathe 5.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes iris-fill-spread {
+  0% {
+    transform: scale(0.42);
+    opacity: 0.15;
+  }
+  28% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+}
+.animate-iris-fill-spread {
+  animation: iris-fill-spread 6.8s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes iris-fiber-spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg) scale(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translate(-50%, -50%) rotate(180deg) scale(1.04);
+    opacity: 0.68;
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg) scale(1);
+    opacity: 0.42;
+  }
+}
+.animate-iris-fibers {
+  animation: iris-fiber-spin 36s linear infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes stardust-mote-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(8px, -10px, 0) scale(1.25);
+    opacity: 0.9;
+  }
+}
+.animate-stardust-mote {
+  animation: stardust-mote-float 5.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 20. Flying Cranes & Flying Fish Ambient Motion (Slide 05 & 06 — GPU transform & opacity only) */
+@keyframes crane-soar-1 {
+  0% {
+    transform: translate3d(18%, 10%, 0) rotate(-4deg) scale(0.92);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.68;
+  }
+  50% {
+    transform: translate3d(-12%, -8%, 0) rotate(2deg) scale(1.02);
+    opacity: 0.82;
+  }
+  85% {
+    opacity: 0.58;
+  }
+  100% {
+    transform: translate3d(-44%, -22%, 0) rotate(-3deg) scale(0.88);
+    opacity: 0;
+  }
+}
+.animate-crane-soar-1 {
+  animation: crane-soar-1 16s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes crane-soar-2 {
+  0% {
+    transform: translate3d(24%, 14%, 0) rotate(-6deg) scale(0.84);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.55;
+  }
+  55% {
+    transform: translate3d(-8%, -6%, 0) rotate(1deg) scale(0.95);
+    opacity: 0.72;
+  }
+  88% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(-38%, -18%, 0) rotate(-4deg) scale(0.8);
+    opacity: 0;
+  }
+}
+.animate-crane-soar-2 {
+  animation: crane-soar-2 21s ease-in-out 5s infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes crane-wing-flap {
+  0%, 100% {
+    transform: scaleY(1) rotate(0deg);
+  }
+  42% {
+    transform: scaleY(0.42) rotate(-6deg);
+  }
+  65% {
+    transform: scaleY(1.12) rotate(3deg);
+  }
+}
+.animate-wing-flap {
+  transform-box: fill-box;
+  transform-origin: 50% 65%;
+  animation: crane-wing-flap 2.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes wind-stream-glide {
+  0% {
+    transform: translate3d(12%, 4%, 0) scaleX(0.92);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.55;
+  }
+  70% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(-18%, -6%, 0) scaleX(1.06);
+    opacity: 0;
+  }
+}
+.animate-wind-stream {
+  animation: wind-stream-glide 8.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 20b. Individual In-Place Organic Hover Loops for Slide 06 Separated Cranes & Flying Fish (GPU transform only) */
+@keyframes crane-hover-top {
+  0%, 100% {
+    transform: translate3d(0%, 0cqw, 0) rotate(0deg) scale(1);
+  }
+  30% {
+    transform: translate3d(-1.5%, -0.469cqw, 0) rotate(-1.8deg) scale(1.015);
+  }
+  65% {
+    transform: translate3d(1.5%, -0.208cqw, 0) rotate(1.4deg) scale(0.992);
+  }
+}
+.animate-crane-hover-1 {
+  animation: crane-hover-top 6.8s ease-in-out infinite;
+  transform-origin: 96% 55%;
+  will-change: transform;
+}
+
+@keyframes crane-hover-bottom {
+  0%, 100% {
+    transform: translate3d(0%, 0cqw, 0) rotate(0deg) scale(1);
+  }
+  35% {
+    transform: translate3d(-1.5%, 0.417cqw, 0) rotate(2deg) scale(1.012);
+  }
+  70% {
+    transform: translate3d(2%, -0.365cqw, 0) rotate(-1.6deg) scale(0.99);
+  }
+}
+.animate-crane-hover-2 {
+  animation: crane-hover-bottom 7.9s ease-in-out 1.5s infinite;
+  transform-origin: 96% 50%;
+  will-change: transform;
+}
+
+@keyframes fish-hover-top {
+  0%, 100% {
+    transform: translate3d(0%, 0cqw, 0) rotate(0deg);
+  }
+  38% {
+    transform: translate3d(1.4%, -0.313cqw, 0) rotate(-1.5deg);
+  }
+  74% {
+    transform: translate3d(-0.6%, 0.260cqw, 0) rotate(1.2deg);
+  }
+}
+.animate-fish-hover-1 {
+  animation: fish-hover-top 5.8s ease-in-out infinite;
+  transform-origin: 6% 68%;
+  will-change: transform;
+}
+
+@keyframes fish-hover-mid {
+  0%, 100% {
+    transform: translate3d(0cqw, 0cqw, 0) rotate(0deg);
+  }
+  32% {
+    transform: translate3d(-0.417cqw, -0.573cqw, 0) rotate(2.3deg);
+  }
+  68% {
+    transform: translate3d(0.365cqw, 0.313cqw, 0) rotate(-1.8deg);
+  }
+}
+.animate-fish-hover-2 {
+  animation: fish-hover-mid 6.6s ease-in-out 1.1s infinite;
+  transform-origin: 50% 55%;
+  will-change: transform;
+}
+
+@keyframes fish-hover-bottom {
+  0%, 100% {
+    transform: translate3d(0%, 0cqw, 0) rotate(0deg);
+  }
+  35% {
+    transform: translate3d(1.0%, -0.417cqw, 0) rotate(-1.3deg);
+  }
+  72% {
+    transform: translate3d(-0.6%, 0.313cqw, 0) rotate(1.1deg);
+  }
+}
+.animate-fish-hover-3 {
+  animation: fish-hover-bottom 7.4s ease-in-out 2.2s infinite;
+  transform-origin: 6% 58%;
+  will-change: transform;
+}
+
+@keyframes crane-shadow-top {
+  0%, 100% {
+    transform: translate3d(0cqw, 0cqw, 0) rotate(0deg) scale3d(1, 1, 1);
+    opacity: 0.92;
+  }
+  30% {
+    transform: translate3d(-0.42cqw, 0.22cqw, 0) rotate(1.5deg) scale3d(0.96, 0.90, 1);
+    opacity: 0.72;
+  }
+  65% {
+    transform: translate3d(0.40cqw, -0.10cqw, 0) rotate(-1.2deg) scale3d(1.03, 1.05, 1);
+    opacity: 1;
+  }
+}
+.animate-crane-shadow-1 {
+  animation: crane-shadow-top 6.8s ease-in-out infinite;
+  transform-origin: 85% 50%;
+  will-change: transform, opacity;
+}
+
+@keyframes crane-shadow-bottom {
+  0%, 100% {
+    transform: translate3d(0cqw, 0cqw, 0) rotate(0deg) scale3d(1, 1, 1);
+    opacity: 0.92;
+  }
+  35% {
+    transform: translate3d(0.10cqw, -0.22cqw, 0) rotate(-1.2deg) scale3d(1.055, 1.05, 1);
+    opacity: 1;
+  }
+  70% {
+    transform: translate3d(0.18cqw, 0.20cqw, 0) rotate(1.2deg) scale3d(0.955, 0.92, 1);
+    opacity: 0.72;
+  }
+}
+.animate-crane-shadow-2 {
+  animation: crane-shadow-bottom 7.9s ease-in-out 1.5s infinite;
+  transform-origin: 100% 50%;
+  will-change: transform, opacity;
+}
+
+@keyframes fish-shadow-mid {
+  0%, 100% {
+    transform: translate3d(0cqw, 0cqw, 0) rotate(0deg) scale3d(1, 1, 1);
+    opacity: 0.94;
+  }
+  32% {
+    transform: translate3d(-0.417cqw, 0.12cqw, 0) rotate(1.4deg) scale3d(0.95, 0.94, 1);
+    opacity: 0.74;
+  }
+  68% {
+    transform: translate3d(0.365cqw, -0.08cqw, 0) rotate(-1.1deg) scale3d(1.025, 1.035, 1);
+    opacity: 1;
+  }
+}
+.animate-fish-shadow-mid {
+  animation: fish-shadow-mid 6.6s ease-in-out 1.1s infinite;
+  transform-origin: 50% 45%;
+  will-change: transform, opacity;
+}
+
+@keyframes fish-shadow-bottom {
+  0%, 100% {
+    transform: translate3d(0cqw, 0cqw, 0) scale3d(1, 1, 1);
+    opacity: 0.94;
+  }
+  35% {
+    transform: translate3d(0cqw, 0.06cqw, 0) scale3d(1.022, 0.945, 1);
+    opacity: 0.76;
+  }
+  72% {
+    transform: translate3d(-0.26cqw, 0cqw, 0) scale3d(0.995, 1.032, 1);
+    opacity: 1;
+  }
+}
+.animate-fish-shadow-bottom {
+  animation: fish-shadow-bottom 7.4s ease-in-out 2.2s infinite;
+  transform-origin: 0% 100%;
+  will-change: transform, opacity;
+}
+
+@keyframes fish-wake-sparkle {
+  0% {
+    transform: translate3d(0, 6px, 0) scale(0.86);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.65;
+  }
+  75% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(-16px, -10px, 0) scale(1.14);
+    opacity: 0;
+  }
+}
+.animate-fish-wake {
+  animation: fish-wake-sparkle 4.8s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes fish-skim-glide {
+  0% {
+    transform: translate3d(-16%, 12%, 0) rotate(-8deg) scale(0.82);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.52;
+  }
+  52% {
+    transform: translate3d(8%, -10%, 0) rotate(4deg) scale(0.96);
+    opacity: 0.65;
+  }
+  85% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(30%, 6%, 0) rotate(12deg) scale(0.78);
+    opacity: 0;
+  }
+}
+.animate-fish-skim {
+  animation: fish-skim-glide 13.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* 21. Glass Light Angle Shift, Anaglyph Lens Sweep & Phase 3 Multi-Element Effects */
+@keyframes anaglyph-lens-sweep {
+  0%, 15% {
+    transform: translate3d(-115%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+  32% {
+    opacity: 0.72;
+  }
+  65% {
+    transform: translate3d(135%, 0, 0) skewX(-18deg);
+    opacity: 0.68;
+  }
+  80%, 100% {
+    transform: translate3d(135%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+}
+.anaglyph-lens-sheen {
+  animation: anaglyph-lens-sweep 8.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes projector-angle-shift {
+  0%, 100% {
+    transform: translate3d(-6%, -2%, 0) rotate(-4deg) scale(0.96);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(6%, 2%, 0) rotate(4deg) scale(1.06);
+    opacity: 0.82;
+  }
+}
+.animate-projector-beam {
+  animation: projector-angle-shift 7.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes cassette-reel-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-cassette-reel {
+  animation: cassette-reel-spin 14s linear infinite;
+  will-change: transform;
+}
+
+/* 22. Choreographed Slow Entrance Bloom (Reveal-Once safe floor, zero vanish/flicker) */
+@keyframes slide-bloom-up {
+  0% {
+    opacity: 0.72;
+    transform: translate3d(0, 14px, 0) scale(0.992);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes slide-bloom-scale {
+  0% {
+    opacity: 0.78;
+    transform: scale(0.97) translate3d(0, 10px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slide-rule-draw {
+  0% {
+    opacity: 0.6;
+    transform: scaleX(0.35);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.slide-reveal-idle {
+  opacity: 0.94;
+  transform: translate3d(0, 6px, 0);
+  transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+}
+
+.slide-reveal-up {
+  animation: slide-bloom-up 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.slide-reveal-scale {
+  animation: slide-bloom-scale 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.slide-reveal-rule {
+  transform-origin: center;
+  animation: slide-rule-draw 0.95s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal-delay-1 { animation-delay: 0.08s; }
+.reveal-delay-2 { animation-delay: 0.16s; }
+.reveal-delay-3 { animation-delay: 0.24s; }
+.reveal-delay-4 { animation-delay: 0.32s; }
+.reveal-delay-5 { animation-delay: 0.40s; }
+
+/* ============================================================================
+   MOBILE DISPLAY MODES & GPU COMPOSITOR BUDGET OPTIMIZATION
+   ========================================================================== */
+
+/* 1. Panoramic PC Mode for Mobile (Simulates 1280px Desktop Experience cleanly when selected) */
+html.panoramic-pc-mode,
+body.panoramic-pc-mode {
+  min-width: 1280px !important;
+  width: 1280px !important;
+  max-width: none !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+
+html.panoramic-pc-mode #root,
+html.panoramic-pc-mode #root > div,
+html.panoramic-pc-mode main,
+html.panoramic-pc-mode header {
+  min-width: 1280px !important;
+  width: 1280px !important;
+  max-width: none !important;
+}
+
+/* 2. Immersive Responsive Card Mode (Default Mobile: zero scroll-snap jitter) */
+html.immersive-card-mode {
+  scroll-snap-type: none;
+}
+
+/* 3. Mobile GPU Texture & Compositor Relief (Prevent iOS/Android VRAM layer/image eviction) */
+@media (max-width: 1023px), (pointer: coarse) {
+  html:not(.panoramic-pc-mode) .glass-psd-panel {
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  html:not(.panoramic-pc-mode) .glass-psd-panel::before,
+  html:not(.panoramic-pc-mode) .glass-psd-panel::after {
+    will-change: auto;
+  }
+
+  html:not(.panoramic-pc-mode) [class*="animate-"],
+  html:not(.panoramic-pc-mode) .floating-badge,
+  html:not(.panoramic-pc-mode) .anaglyph-lens-sheen {
+    will-change: auto !important;
+  }
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .slide06-text-emerge-desktop,
+  .slide06-text-shift-mobile,
+  .slide-reveal-idle,
+  .slide-reveal-up,
+  .slide-reveal-scale,
+  .slide-reveal-rule {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .glass-psd-panel::before,
+  .glass-psd-panel::after,
+  .animate-water-ripple,
+  .btn-shimmer-effect::after {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}

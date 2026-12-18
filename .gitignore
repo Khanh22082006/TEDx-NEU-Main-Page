@@ -1,0 +1,43 @@
+# Dependencies & builds
+node_modules/
+dist/
+dist_next/
+.vite/
+
+# Sensitive runtime data, secrets, student lists & admin credentials (NEVER push to Public GitHub!)
+.env
+.env.*
+data/
+**/.seed-token
+*.pem
+*.key
+*.p12
+
+# Strict allowlist inside scripts/ so legacy VPS SSH scripts & debug PNGs are NEVER committed
+scripts/*
+!scripts/sync_latest_feed.py
+!scripts/sync_extended_news.py
+!scripts/sync_ecosystem_ticker.py
+!scripts/refresh_insights_vps.py
+!scripts/collage_utils.py
+!scripts/fb_page_plugin_parser.py
+!scripts/scrape_tedxneu_fb.py
+!scripts/text_spellfix.py
+!scripts/analyze_tedxneu_fb.py
+
+# Test, visual-diff & debug artifacts
+playwright-report/
+test-results/
+tests/e2e/screenshots/
+tests/fixtures/references/
+pixel_diff_output/
+pixel_diff_history.json
+coverage/
+*.log
+
+# Python & OS caches
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

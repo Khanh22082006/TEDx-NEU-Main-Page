@@ -1,0 +1,260 @@
+{
+  "updatedAt": "2026-12-19T00:35:58+07:00",
+  "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
+      "titleEn": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
+      "summary": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
+      "summaryEn": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
+      "href": "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "titleEn": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
+      "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
+      "href": "http://go.ted.com/emmanuellagarrigue",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Lý do hơn 1.800 sinh viên sư phạm phải trả lại hơn 80 tỷ đồng",
+      "titleEn": "Lý do hơn 1.800 sinh viên sư phạm phải trả lại hơn 80 tỷ đồng",
+      "summary": "(Dân trí) - Theo báo cáo của các cơ sở đào tạo giáo viên, có 1.808 sinh viên sư phạm thuộc diện phải bồi hoàn với số kinh phí phải thu hồi khoảng 80,7 tỷ đồng, mới thu hồi được",
+      "summaryEn": "(Dân trí) - Theo báo cáo của các cơ sở đào tạo giáo viên, có 1.808 sinh viên sư phạm thuộc diện phải bồi hoàn với số kinh phí phải thu hồi khoảng 80,7 tỷ đồng, mới thu hồi được",
+      "href": "https://dantri.com.vn/giao-duc/ly-do-hon-1800-sinh-vien-su-pham-phai-tra-lai-hon-80-ty-dong-20261218151205126.htm",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
+      "titleEn": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
+      "summary": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
+      "summaryEn": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
+      "href": "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-ted-blog-1",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
+      "titleEn": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
+      "summary": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
+      "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
+      "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Hơn 1.800 sinh viên sư phạm phải trả lại 80,7 tỷ đồng",
+      "titleEn": "Hơn 1.800 sinh viên sư phạm phải trả lại 80,7 tỷ đồng",
+      "summary": "Do không thực hiện được cam kết công tác trong ngành giáo dục sau tốt nghiệp, hơn 1.800 sinh viên sư phạm phải bồi hoàn tiền học phí, chi phí sinh hoạt, tổng cộng",
+      "summaryEn": "Do không thực hiện được cam kết công tác trong ngành giáo dục sau tốt nghiệp, hơn 1.800 sinh viên sư phạm phải bồi hoàn tiền học phí, chi phí sinh hoạt, tổng cộng",
+      "href": "https://vnexpress.net/hon-1-800-sinh-vien-su-pham-phai-tra-lai-80-7-ty-dong-5157739.html",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+      "titleEn": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+      "summary": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
+      "summaryEn": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
+      "href": "http://go.ted.com/janelleanpersaud",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "TPHCM đặt mục tiêu 100% học sinh, sinh viên tham gia bảo hiểm y tế",
+      "titleEn": "TPHCM đặt mục tiêu 100% học sinh, sinh viên tham gia bảo hiểm y tế",
+      "summary": "(Dân trí) - TPHCM phấn đấu đạt tỷ lệ 100% học sinh, sinh viên tham gia bảo hiểm y tế, đồng thời yêu cầu người đứng đầu các cơ sở giáo dục chịu trách nhiệm về kết quả thực hiện tại",
+      "summaryEn": "(Dân trí) - TPHCM phấn đấu đạt tỷ lệ 100% học sinh, sinh viên tham gia bảo hiểm y tế, đồng thời yêu cầu người đứng đầu các cơ sở giáo dục chịu trách nhiệm về kết quả thực hiện tại",
+      "href": "https://dantri.com.vn/giao-duc/tphcm-dat-muc-tieu-100-hoc-sinh-sinh-vien-tham-gia-bao-hiem-y-te-20261218144409148.htm",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Học sinh Cần Thơ chế tạo robot ứng dụng AI gom rác trên sông, biết 'chừa' cá",
+      "titleEn": "Học sinh Cần Thơ chế tạo robot ứng dụng AI gom rác trên sông, biết 'chừa' cá",
+      "summary": "Từ ý tưởng làm máy chỉ vớt rác, không cuốn nhầm cá, hai học sinh Cần Thơ dành một năm chế tạo ra AquaRobot ứng dụng trí tuệ nhân tạo (AI). Đề tài vừa đoạt giải nhất cuộc thi khoa",
+      "summaryEn": "Từ ý tưởng làm máy chỉ vớt rác, không cuốn nhầm cá, hai học sinh Cần Thơ dành một năm chế tạo ra AquaRobot ứng dụng trí tuệ nhân tạo (AI). Đề tài vừa đoạt giải nhất cuộc thi khoa",
+      "href": "https://thanhnien.vn/hoc-sinh-can-tho-che-tao-robot-ung-dung-ai-gom-rac-tren-song-biet-chua-ca-185261218132944165.htm",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-ted-blog-2",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
+      "titleEn": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
+      "summary": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
+      "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
+      "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Chuyên gia đề nghị nhìn lại cách đưa AI vào trường phổ thông",
+      "titleEn": "Chuyên gia đề nghị nhìn lại cách đưa AI vào trường phổ thông",
+      "summary": "GS Hồ Tú Bảo cho rằng cần xem xét lại các khuyến cáo về đưa trí tuệ nhân tạo vào trường phổ thông, tránh để công nghệ thay thế quá trình hình thành và phát triển tư duy của học",
+      "summaryEn": "GS Hồ Tú Bảo cho rằng cần xem xét lại các khuyến cáo về đưa trí tuệ nhân tạo vào trường phổ thông, tránh để công nghệ thay thế quá trình hình thành và phát triển tư duy của học",
+      "href": "https://vnexpress.net/chuyen-gia-de-nghi-nhin-lai-cach-dua-ai-vao-truong-pho-thong-5157635.html",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Meet the chemists saving endangered animals | Tim Cernak",
+      "titleEn": "Meet the chemists saving endangered animals | Tim Cernak",
+      "summary": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces",
+      "summaryEn": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces",
+      "href": "http://go.ted.com/timcernak",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Bộ GD&ĐT đề xuất loạt thay đổi trong chính sách hỗ trợ sinh viên sư phạm",
+      "titleEn": "Bộ GD&ĐT đề xuất loạt thay đổi trong chính sách hỗ trợ sinh viên sư phạm",
+      "summary": "(Dân trí) - Theo báo cáo từ Bộ GD&ĐT, tỷ lệ sinh viên sư phạm nhập học theo phương thức đặt hàng ở mức rất thấp, chỉ 0% đến 1,63%. Việc này khiến tình trạng thừa, thiếu giáo viên",
+      "summaryEn": "(Dân trí) - Theo báo cáo từ Bộ GD&ĐT, tỷ lệ sinh viên sư phạm nhập học theo phương thức đặt hàng ở mức rất thấp, chỉ 0% đến 1,63%. Việc này khiến tình trạng thừa, thiếu giáo viên",
+      "href": "https://dantri.com.vn/giao-duc/bo-gddt-de-xuat-loat-thay-doi-trong-chinh-sach-ho-tro-sinh-vien-su-pham-20261218143250184.htm",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Đề án nguồn nhân lực biển chất lượng cao dự kiến cần khoảng 7.800 tỉ đồng",
+      "titleEn": "Đề án nguồn nhân lực biển chất lượng cao dự kiến cần khoảng 7.800 tỉ đồng",
+      "summary": "Bộ GD-ĐT đang lấy ý kiến các trường đại học về dự thảo đề án đào tạo nguồn nhân lực biển chất lượng cao, với cơ chế đặt hàng gắn đầu ra, nhằm phục vụ mục tiêu đưa Việt Nam trở",
+      "summaryEn": "Bộ GD-ĐT đang lấy ý kiến các trường đại học về dự thảo đề án đào tạo nguồn nhân lực biển chất lượng cao, với cơ chế đặt hàng gắn đầu ra, nhằm phục vụ mục tiêu đưa Việt Nam trở",
+      "href": "https://thanhnien.vn/de-an-nguon-nhan-luc-bien-chat-luong-cao-du-kien-can-khoang-7800-ti-dong-185261218122256502.htm",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "ext-ted-blog-3",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "Inside Play@TED: Talks, toys and big ideas about play",
+      "titleEn": "Inside Play@TED: Talks, toys and big ideas about play",
+      "summary": "On May 14, 2026, more than 100 policymakers, educators, creators and leaders filled the TED World Theater in New York City to test one question: What if play isn’t a break from",
+      "summaryEn": "On May 14, 2026, more than 100 policymakers, educators, creators and leaders filled the TED World Theater in New York City to test one question: What if play isn’t a break from",
+      "href": "https://www.ted.com/blog/inside-playted-talks-toys-and-big-ideas-about-play/",
+      "publishedAt": "2026-11-11"
+    }
+  ]
+}
