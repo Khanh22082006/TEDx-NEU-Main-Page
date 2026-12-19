@@ -1,7 +1,7 @@
 # TEDx NEU Facebook Fanpage Deep Analysis Report (English)
 
 - **Source**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Observed Page Metric at Scrape Time (`2026-12-19T01:29:19Z`)**: `15.015 người theo dõi · 3.972 người đang nói về điều này` (~`15,015` followers)
+- **Observed Page Metric at Scrape Time (`2026-12-19T12:37:40Z`)**: `15.019 người theo dõi · 3.616 người đang nói về điều này` (~`15,019` followers)
 - **Public Timeline Coverage (`UTC+7`)**: `2023-04-20 19:59:55` → `2026-12-18 21:46:01`
 - **Analyzed Posts**: **374** posts (out of 398 public posts across `116` GraphQL batches, `0` duplicates; excluded `2` disproportionate high-engagement outlier posts)
 - **Access Mechanism & Limitations**: Aggregated 374 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 349 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts. Dataset spans from Oct 24, 2022 (TEDx NEU page from Apr 20, 2023).
@@ -10,11 +10,11 @@
 | Metric | Exact Dataset Value |
 |---|---:|
 | Total Public Posts (`2022-10-24` to `2026-12-18`) | **374** |
-| Total Reactions | **76,337** |
-| Total Comments | **22,233** |
-| Total Shares | **7,672** |
-| **Total Engagement (`Reactions + Comments + Shares`)** | **106,242** |
-| Mean Engagement / Post (`Avg`) | **284.07** |
+| Total Reactions | **76,350** |
+| Total Comments | **22,237** |
+| Total Shares | **7,674** |
+| **Total Engagement (`Reactions + Comments + Shares`)** | **106,261** |
+| Mean Engagement / Post (`Avg`) | **284.12** |
 | Median Engagement / Post (`Median`) | **215.0** |
 | Total Video / Reel Posts | **51** (`39` Videos + `12` Reels) |
 | Total Video Views (`video_view_count`) | **206,197** |
@@ -27,21 +27,21 @@
 | 2023 | 70 | 14,827 | 4,423 | 1,675 | **20,925** | 298.93 |
 | 2024 | 110 | 17,336 | 5,446 | 1,717 | **24,499** | 222.72 |
 | 2025 | 94 | 15,116 | 6,284 | 1,776 | **23,176** | 246.55 |
-| 2026 | 75 | 9,706 | 4,417 | 1,112 | **15,235** | 203.13 |
+| 2026 | 75 | 9,719 | 4,421 | 1,114 | **15,254** | 203.39 |
 
 ### Breakdown by Media Format (`media_type`)
 | Format | Posts | Share | Total Engagement | Avg / Post | Notes |
 |---|---:|---:|---:|---:|---|
-| Photo | 170 | 45.5% | 58,005 | 341.21 | Static / Multi-photo / Text |
-| Album | 151 | 40.4% | 31,993 | 211.87 | Static / Multi-photo / Text |
+| Photo | 170 | 45.5% | 58,019 | 341.29 | Static / Multi-photo / Text |
+| Album | 151 | 40.4% | 31,998 | 211.91 | Static / Multi-photo / Text |
 | Video | 39 | 10.4% | 13,441 | 344.64 | 175,909 video views |
 | Reel | 12 | 3.2% | 2,401 | 200.08 | 30,288 video views |
 | Text | 2 | 0.5% | 402 | 201.00 | Static / Multi-photo / Text |
 
 ### Reaction Breakdown
-- Love: **39,094** (51.2%)
+- Love: **39,105** (51.2%)
 - Like: **32,450** (42.5%)
-- Sad: **346** | Care: **2,129** | Haha: **100** | Wow: **2,218** | Angry: **0**
+- Sad: **346** | Care: **2,131** | Haha: **100** | Wow: **2,218** | Angry: **0**
 
 ## 2. Key Historical Milestones
 | Historical Phase | Posts | Total Engagement | Avg / Post | Anchor Post |
@@ -50,15 +50,15 @@
 | **Apr 20, 2023 – May 09, 2026** — Prior Seasons: Brand Footprint & Community Building (Seasons 2–4) | 280 | 69,034 | 246.55 | [`110300862043517`](https://www.facebook.com/tedxneu/posts/289914776692765:289914776692765) (2023-04-20, 249 eng.) |
 | **May 10, 2026** — First 2026 Season Milestone: Recruitment Theme Reveal 'MetamorphiX' | 2 | 492 | 246.00 | [`924660887274173`](https://www.facebook.com/tedxneu/posts/924660887274173:1507018887570878) (2026-05-10, 393 eng.) |
 | **May 10 – Jun 25, 2026** — Recruitment Identity Phase: MetamorphiX (17 posts incl. kickoff) | 17 | 2,957 | 173.94 | [`964130139993914`](https://www.facebook.com/tedxneu/posts/pfbid02EKM2wf1kyVDXD8L4jZm2a5j5E4PBHdfH14G2VMmpGSeCZmSTY6MNXjcPWTkXNsHBl) (2026-06-25, 393 eng.) |
-| **Jul 26 – Dec 18, 2026** — 2026 Main Identity Phase: From APORIA – Grace Amidst Rift to "RẠN" Exhibition | 52 | 11,844 | 227.77 | [`1012398475167080`](https://www.facebook.com/tedxneu/posts/1012398475167080:2830869250627764) (2026-08-21, 924 eng.) |
+| **Jul 26 – Dec 18, 2026** — 2026 Main Identity Phase: From APORIA – Grace Amidst Rift to "RẠN" Exhibition | 52 | 11,863 | 228.13 | [`1012398475167080`](https://www.facebook.com/tedxneu/posts/1012398475167080:2830869250627764) (2026-08-21, 924 eng.) |
 
 - **Season 1 • 2022 (HSV NEU)** (Season 1: Inaugural Edition 'Dauntless – Ready to take off'): TEDx NEU's inaugural 2022 edition was hosted temporarily on the NEU Student Union Fanpage (Oct 24 – Nov 24, 2022), establishing the community foundation with 4 speakers: Phuong Nga, Dr. Bich Ngoc, Minh Beta, and MC Thuy Minh.
 - **Apr 20, 2023 – May 09, 2026** (Prior Seasons: Brand Footprint & Community Building (Seasons 2–4)): The journey of shaping TEDx NEU's identity through distinctive visual branding and lasting impressions across the 2023–2025 seasons, highlighted by "VANG" Exhibition, RESONANCE, Podcast "Zooming In The Z", and Speaker Revealed.
 - **May 10, 2026** (First 2026 Season Milestone: Recruitment Theme Reveal 'MetamorphiX'): Launched the 2026 event year with 2 posts on May 10, 2026 (492 engagements), pivoting from prior-season footprint building into a structured recruitment identity campaign.
 - **May 10 – Jun 25, 2026** (Recruitment Identity Phase: MetamorphiX (17 posts incl. kickoff)): Across May 10 – Jun 25, 2026, 17 posts (2 kickoff + 15 rollout) generated 2,957 non-notice engagements through the Executive Team reveal and First Meeting Recap (Jun 25).
-- **Jul 26 – Dec 18, 2026** (2026 Main Identity Phase: From APORIA – Grace Amidst Rift to "RẠN" Exhibition): Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 52 posts from Jul 26 to Dec 18 generated 11,844 creative engagements (averaging 227.8/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and "RẠN" Exhibition (Nov 23–26).
+- **Jul 26 – Dec 18, 2026** (2026 Main Identity Phase: From APORIA – Grace Amidst Rift to "RẠN" Exhibition): Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 52 posts from Jul 26 to Dec 18 generated 11,863 creative engagements (averaging 228.1/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and "RẠN" Exhibition (Nov 23–26).
 
-> **2026 Momentum Shift**: After a 1-month summer hiatus (`2026-06-26 – 2026-07-25`, `0` posts), the **Main Identity Phase (`2026-07-26 – 2026-12-18`)** surged across **52** posts to **227.77 engagements/post** — nearly double the post-kickoff recruitment rollout (`164.33`/post) and clearly above the multi-year historical baseline (`246.55`/post).
+> **2026 Momentum Shift**: After a 1-month summer hiatus (`2026-06-26 – 2026-07-25`, `0` posts), the **Main Identity Phase (`2026-07-26 – 2026-12-18`)** surged across **52** posts to **228.13 engagements/post** — nearly double the post-kickoff recruitment rollout (`164.33`/post) and clearly above the multi-year historical baseline (`246.55`/post).
 
 ## 3. Standout Highlights — Official Phase (`2026-07-26 – Present`, Spotlight 1+4)
 > Curated creative and thematic highlights strictly from the official main-identity phase (`2026-07-26 – present`), excluding administrative notices, recruitment calls, sponsor intros, and memorial tributes.
@@ -74,7 +74,7 @@
 - **Why It Stands Out**: Reached 598 engagements (338 reactions, 211 comments), deepening APORIA visual storytelling through mythic thread symbolism.
 
 ### 3. [Card Reveal #1] THE EGO — Beginning from Self-Identity (`2026-08-08`)
-- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid027q1bqug6gyGi5hoQBcLr74Wa2EWBDzsaciBjBcaNQ1VWi9dFmdfPbqSTXZ8RXjK8l)
+- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid04HNQvk3jqmN7pVR2LNCQ22DjNYAPBJdiYDxaakcW16pnjfkQSKGBXfEKQhqMKpdhl)
 - **Verified Metrics**: **480** total engagement (`227` reactions, `209` comments, `44` shares)
 - **Why It Stands Out**: Sparked 480 engagements (209 comments), opening the conceptual trilogy THE EGO – THE RIFT – THE GRACE.
 
