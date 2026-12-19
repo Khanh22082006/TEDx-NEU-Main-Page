@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:56:37+07:00",
+  "updatedAt": "2026-12-19T14:37:23+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "titleEn": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
-      "summaryEn": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
-      "href": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
+      "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
+      "titleEn": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
+      "summary": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
+      "summaryEn": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
+      "href": "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
+      "titleEn": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
+      "summary": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
+      "summaryEn": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
+      "href": "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm",
       "publishedAt": "2026-12-19"
     },
     {
@@ -33,23 +50,6 @@
       "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
       "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
       "href": "http://go.ted.com/emmanuellagarrigue",
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Lý do hơn 1.800 sinh viên sư phạm phải trả lại hơn 80 tỷ đồng",
-      "titleEn": "Lý do hơn 1.800 sinh viên sư phạm phải trả lại hơn 80 tỷ đồng",
-      "summary": "(Dân trí) - Theo báo cáo của các cơ sở đào tạo giáo viên, có 1.808 sinh viên sư phạm thuộc diện phải bồi hoàn với số kinh phí phải thu hồi khoảng 80,7 tỷ đồng, mới thu hồi được",
-      "summaryEn": "(Dân trí) - Theo báo cáo của các cơ sở đào tạo giáo viên, có 1.808 sinh viên sư phạm thuộc diện phải bồi hoàn với số kinh phí phải thu hồi khoảng 80,7 tỷ đồng, mới thu hồi được",
-      "href": "https://dantri.com.vn/giao-duc/ly-do-hon-1800-sinh-vien-su-pham-phai-tra-lai-hon-80-ty-dong-20261218151205126.htm",
       "publishedAt": "2026-12-18"
     },
     {
@@ -96,11 +96,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
-      "titleEn": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
-      "summary": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
-      "summaryEn": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
-      "href": "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html",
+      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "titleEn": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
+      "summaryEn": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
+      "href": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
+      "titleEn": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
+      "summary": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
+      "summaryEn": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
+      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-siet-luat-choi-ielts-sat-di-ve-dau-20261219072926583.htm",
       "publishedAt": "2026-12-19"
     },
     {
@@ -119,23 +136,6 @@
       "summaryEn": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
       "href": "http://go.ted.com/janelleanpersaud",
       "publishedAt": "2026-12-17"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "TPHCM đặt mục tiêu 100% học sinh, sinh viên tham gia bảo hiểm y tế",
-      "titleEn": "TPHCM đặt mục tiêu 100% học sinh, sinh viên tham gia bảo hiểm y tế",
-      "summary": "(Dân trí) - TPHCM phấn đấu đạt tỷ lệ 100% học sinh, sinh viên tham gia bảo hiểm y tế, đồng thời yêu cầu người đứng đầu các cơ sở giáo dục chịu trách nhiệm về kết quả thực hiện tại",
-      "summaryEn": "(Dân trí) - TPHCM phấn đấu đạt tỷ lệ 100% học sinh, sinh viên tham gia bảo hiểm y tế, đồng thời yêu cầu người đứng đầu các cơ sở giáo dục chịu trách nhiệm về kết quả thực hiện tại",
-      "href": "https://dantri.com.vn/giao-duc/tphcm-dat-muc-tieu-100-hoc-sinh-sinh-vien-tham-gia-bao-hiem-y-te-20261218144409148.htm",
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-thanhnien-edu-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Hơn 1.800 sinh viên sư phạm phải trả lại 80,7 tỷ đồng",
-      "titleEn": "Hơn 1.800 sinh viên sư phạm phải trả lại 80,7 tỷ đồng",
-      "summary": "Do không thực hiện được cam kết công tác trong ngành giáo dục sau tốt nghiệp, hơn 1.800 sinh viên sư phạm phải bồi hoàn tiền học phí, chi phí sinh hoạt, tổng cộng",
-      "summaryEn": "Do không thực hiện được cam kết công tác trong ngành giáo dục sau tốt nghiệp, hơn 1.800 sinh viên sư phạm phải bồi hoàn tiền học phí, chi phí sinh hoạt, tổng cộng",
-      "href": "https://vnexpress.net/hon-1-800-sinh-vien-su-pham-phai-tra-lai-80-7-ty-dong-5157739.html",
-      "publishedAt": "2026-12-18"
+      "title": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
+      "titleEn": "Từ học sinh 'bét bảng' thành thủ khoa đại học",
+      "summary": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
+      "summaryEn": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
+      "href": "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Sinh viên sư phạm “ôm nợ” vì địa phương đặt hàng nhưng không tuyển dụng?",
+      "titleEn": "Sinh viên sư phạm “ôm nợ” vì địa phương đặt hàng nhưng không tuyển dụng?",
+      "summary": "(Dân trí) - Những sinh viên diện đào tạo theo đặt hàng đã thực hiện cam kết nhưng không được địa phương bố trí công tác sẽ có nguy cơ phải bồi hoàn học phí và sinh hoạt phí",
+      "summaryEn": "(Dân trí) - Những sinh viên diện đào tạo theo đặt hàng đã thực hiện cam kết nhưng không được địa phương bố trí công tác sẽ có nguy cơ phải bồi hoàn học phí và sinh hoạt phí",
+      "href": "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm",
+      "publishedAt": "2026-12-19"
     },
     {
       "id": "ext-ted-talks-3",
@@ -204,23 +221,6 @@
       "summaryEn": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces",
       "href": "http://go.ted.com/timcernak",
       "publishedAt": "2026-12-16"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Bộ GD&ĐT đề xuất loạt thay đổi trong chính sách hỗ trợ sinh viên sư phạm",
-      "titleEn": "Bộ GD&ĐT đề xuất loạt thay đổi trong chính sách hỗ trợ sinh viên sư phạm",
-      "summary": "(Dân trí) - Theo báo cáo từ Bộ GD&ĐT, tỷ lệ sinh viên sư phạm nhập học theo phương thức đặt hàng ở mức rất thấp, chỉ 0% đến 1,63%. Việc này khiến tình trạng thừa, thiếu giáo viên",
-      "summaryEn": "(Dân trí) - Theo báo cáo từ Bộ GD&ĐT, tỷ lệ sinh viên sư phạm nhập học theo phương thức đặt hàng ở mức rất thấp, chỉ 0% đến 1,63%. Việc này khiến tình trạng thừa, thiếu giáo viên",
-      "href": "https://dantri.com.vn/giao-duc/bo-gddt-de-xuat-loat-thay-doi-trong-chinh-sach-ho-tro-sinh-vien-su-pham-20261218143250184.htm",
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-thanhnien-edu-3",
