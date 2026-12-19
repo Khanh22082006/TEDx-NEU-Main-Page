@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:37:23+07:00",
+  "updatedAt": "2026-12-19T20:54:50+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
-      "titleEn": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
-      "summary": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
-      "summaryEn": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
-      "href": "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html",
+      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "titleEn": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
+      "summaryEn": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
+      "href": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
       "publishedAt": "2026-12-19"
     },
     {
@@ -28,11 +28,28 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
-      "titleEn": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
-      "summary": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
-      "summaryEn": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
-      "href": "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm",
+      "title": "Ít nhất 35% chỉ tiêu đào tạo ngành công nghệ cao sẽ theo đơn đặt hàng",
+      "titleEn": "Ít nhất 35% chỉ tiêu đào tạo ngành công nghệ cao sẽ theo đơn đặt hàng",
+      "summary": "(Dân trí) - Các mục tiêu đưa ra nhằm thúc đẩy mối quan hệ hợp tác giữa Nhà nước - Nhà trường - Doanh nghiệp đi vào thực chất, gắn đào tạo đại học và giáo dục nghề nghiệp với nhu",
+      "summaryEn": "(Dân trí) - Các mục tiêu đưa ra nhằm thúc đẩy mối quan hệ hợp tác giữa Nhà nước - Nhà trường - Doanh nghiệp đi vào thực chất, gắn đào tạo đại học và giáo dục nghề nghiệp với nhu",
+      "href": "https://dantri.com.vn/giao-duc/it-nhat-35-chi-tieu-dao-tao-nganh-cong-nghe-cao-se-theo-don-dat-hang-20261219113039503.htm",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
+      "titleEn": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
+      "summary": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
+      "summaryEn": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
+      "href": "https://thanhnien.vn/thu-khoa-nganh-hoc-kho-tuyen-la-dong-tac-gia-bai-bao-q1-185261219182602604.htm",
       "publishedAt": "2026-12-19"
     },
     {
@@ -50,23 +67,6 @@
       "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
       "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
       "href": "http://go.ted.com/emmanuellagarrigue",
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
-      "titleEn": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
-      "summary": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
-      "summaryEn": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
-      "href": "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm",
       "publishedAt": "2026-12-18"
     },
     {
@@ -96,11 +96,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "titleEn": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
-      "summaryEn": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
-      "href": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
+      "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
+      "titleEn": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
+      "summary": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
+      "summaryEn": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
+      "href": "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html",
       "publishedAt": "2026-12-19"
     },
     {
@@ -113,11 +113,28 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
-      "titleEn": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
-      "summary": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
-      "summaryEn": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
-      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-siet-luat-choi-ielts-sat-di-ve-dau-20261219072926583.htm",
+      "title": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
+      "titleEn": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
+      "summary": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
+      "summaryEn": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
+      "href": "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Chủ tịch Hội đồng Giáo sư ngành giáo dục: Khi nào người học rời bỏ chúng ta?",
+      "titleEn": "Chủ tịch Hội đồng Giáo sư ngành giáo dục: Khi nào người học rời bỏ chúng ta?",
+      "summary": "'Đến khi nào thì người học rời bỏ chúng ta?' là câu hỏi được GS-TS Phạm Hồng Quang, Chủ tịch Hội đồng Giáo sư ngành khoa học giáo dục, nhắc lại nhiều lần tại hội thảo khoa học",
+      "summaryEn": "'Đến khi nào thì người học rời bỏ chúng ta?' là câu hỏi được GS-TS Phạm Hồng Quang, Chủ tịch Hội đồng Giáo sư ngành khoa học giáo dục, nhắc lại nhiều lần tại hội thảo khoa học",
+      "href": "https://thanhnien.vn/giao-duc-thoi-chuyen-doi-so-den-khi-nao-thi-nguoi-hoc-roi-bo-chung-ta-185261219171909271.htm",
       "publishedAt": "2026-12-19"
     },
     {
@@ -136,23 +153,6 @@
       "summaryEn": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
       "href": "http://go.ted.com/janelleanpersaud",
       "publishedAt": "2026-12-17"
-    },
-    {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Học sinh Cần Thơ chế tạo robot ứng dụng AI gom rác trên sông, biết 'chừa' cá",
-      "titleEn": "Học sinh Cần Thơ chế tạo robot ứng dụng AI gom rác trên sông, biết 'chừa' cá",
-      "summary": "Từ ý tưởng làm máy chỉ vớt rác, không cuốn nhầm cá, hai học sinh Cần Thơ dành một năm chế tạo ra AquaRobot ứng dụng trí tuệ nhân tạo (AI). Đề tài vừa đoạt giải nhất cuộc thi khoa",
-      "summaryEn": "Từ ý tưởng làm máy chỉ vớt rác, không cuốn nhầm cá, hai học sinh Cần Thơ dành một năm chế tạo ra AquaRobot ứng dụng trí tuệ nhân tạo (AI). Đề tài vừa đoạt giải nhất cuộc thi khoa",
-      "href": "https://thanhnien.vn/hoc-sinh-can-tho-che-tao-robot-ung-dung-ai-gom-rac-tren-song-biet-chua-ca-185261218132944165.htm",
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-ted-blog-2",
@@ -198,12 +198,29 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Sinh viên sư phạm “ôm nợ” vì địa phương đặt hàng nhưng không tuyển dụng?",
-      "titleEn": "Sinh viên sư phạm “ôm nợ” vì địa phương đặt hàng nhưng không tuyển dụng?",
-      "summary": "(Dân trí) - Những sinh viên diện đào tạo theo đặt hàng đã thực hiện cam kết nhưng không được địa phương bố trí công tác sẽ có nguy cơ phải bồi hoàn học phí và sinh hoạt phí",
-      "summaryEn": "(Dân trí) - Những sinh viên diện đào tạo theo đặt hàng đã thực hiện cam kết nhưng không được địa phương bố trí công tác sẽ có nguy cơ phải bồi hoàn học phí và sinh hoạt phí",
-      "href": "https://dantri.com.vn/giao-duc/sinh-vien-su-pham-om-no-vi-dia-phuong-dat-hang-nhung-khong-tuyen-dung-20261218233233212.htm",
+      "title": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
+      "titleEn": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
+      "summary": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
+      "summaryEn": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
+      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-siet-luat-choi-ielts-sat-di-ve-dau-20261219072926583.htm",
       "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
+      "titleEn": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
+      "summary": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
+      "summaryEn": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
+      "href": "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm",
+      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-ted-talks-3",
@@ -221,23 +238,6 @@
       "summaryEn": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces",
       "href": "http://go.ted.com/timcernak",
       "publishedAt": "2026-12-16"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Đề án nguồn nhân lực biển chất lượng cao dự kiến cần khoảng 7.800 tỉ đồng",
-      "titleEn": "Đề án nguồn nhân lực biển chất lượng cao dự kiến cần khoảng 7.800 tỉ đồng",
-      "summary": "Bộ GD-ĐT đang lấy ý kiến các trường đại học về dự thảo đề án đào tạo nguồn nhân lực biển chất lượng cao, với cơ chế đặt hàng gắn đầu ra, nhằm phục vụ mục tiêu đưa Việt Nam trở",
-      "summaryEn": "Bộ GD-ĐT đang lấy ý kiến các trường đại học về dự thảo đề án đào tạo nguồn nhân lực biển chất lượng cao, với cơ chế đặt hàng gắn đầu ra, nhằm phục vụ mục tiêu đưa Việt Nam trở",
-      "href": "https://thanhnien.vn/de-an-nguon-nhan-luc-bien-chat-luong-cao-du-kien-can-khoang-7800-ti-dong-185261218122256502.htm",
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-ted-blog-3",
