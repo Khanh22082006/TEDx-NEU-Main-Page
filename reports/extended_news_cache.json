@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-19T20:54:50+07:00",
+  "updatedAt": "2026-12-20T01:09:59+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "titleEn": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
+      "summaryEn": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
+      "href": "http://go.ted.com/charlesduhigg",
+      "publishedAt": "2026-12-19"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "titleEn": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
-      "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
-      "href": "http://go.ted.com/emmanuellagarrigue",
-      "publishedAt": "2026-12-18"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -85,6 +85,23 @@
       "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
       "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "titleEn": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
+      "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
+      "href": "http://go.ted.com/emmanuellagarrigue",
+      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-vnexpress-edu-2",
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
-      "titleEn": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
-      "summary": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
-      "summaryEn": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
-      "href": "http://go.ted.com/janelleanpersaud",
-      "publishedAt": "2026-12-17"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -170,6 +170,23 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+      "titleEn": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+      "summary": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
+      "summaryEn": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
+      "href": "http://go.ted.com/janelleanpersaud",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "ext-vnexpress-edu-3",
@@ -221,23 +238,6 @@
       "summaryEn": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
       "href": "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm",
       "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Meet the chemists saving endangered animals | Tim Cernak",
-      "titleEn": "Meet the chemists saving endangered animals | Tim Cernak",
-      "summary": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces",
-      "summaryEn": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces",
-      "href": "http://go.ted.com/timcernak",
-      "publishedAt": "2026-12-16"
     },
     {
       "id": "ext-ted-blog-3",
