@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-20T12:57:09+07:00",
+  "updatedAt": "2026-12-20T18:53:02+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from",
+      "titleEn": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from",
+      "summary": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
+      "summaryEn": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
+      "href": "https://www.ted.com/podcasts",
+      "publishedAt": "2026-12-20"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -11,11 +28,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử vì AI",
-      "titleEn": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử vì AI",
+      "title": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử",
+      "titleEn": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử",
       "summary": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị",
       "summaryEn": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị",
-      "href": "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-vi-ai-5151401.html",
+      "href": "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-5151401.html",
       "publishedAt": "2026-12-20"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
-      "titleEn": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
-      "summary": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
-      "summaryEn": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
-      "href": "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm",
+      "title": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
+      "titleEn": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
+      "summary": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
+      "summaryEn": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
+      "href": "https://dantri.com.vn/giao-duc/hoc-sinh-cap-1-ha-noi-duoc-nghi-hoc-neu-duoi-10-do-c-20261220163247799.htm",
       "publishedAt": "2026-12-20"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
-      "titleEn": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
-      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
-      "summaryEn": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
-      "href": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
+      "title": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
+      "titleEn": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
+      "summary": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
+      "summaryEn": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
+      "href": "https://thanhnien.vn/bat-ngo-ly-do-sinh-vien-chon-lam-trai-nganh-sau-tot-nghiep-185261220113911585.htm",
       "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "titleEn": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
-      "summaryEn": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
-      "href": "http://go.ted.com/charlesduhigg",
-      "publishedAt": "2026-12-19"
     },
     {
       "id": "ext-ted-blog-1",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "titleEn": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
+      "summaryEn": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
+      "href": "http://go.ted.com/charlesduhigg",
+      "publishedAt": "2026-12-19"
+    },
+    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "titleEn": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
-      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
-      "summaryEn": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
-      "href": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
+      "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
+      "titleEn": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
+      "summary": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
+      "summaryEn": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
+      "href": "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html",
       "publishedAt": "2026-12-19"
     },
     {
@@ -113,12 +130,12 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Ít nhất 35% chỉ tiêu đào tạo ngành công nghệ cao sẽ theo đơn đặt hàng",
-      "titleEn": "Ít nhất 35% chỉ tiêu đào tạo ngành công nghệ cao sẽ theo đơn đặt hàng",
-      "summary": "(Dân trí) - Các mục tiêu đưa ra nhằm thúc đẩy mối quan hệ hợp tác giữa Nhà nước - Nhà trường - Doanh nghiệp đi vào thực chất, gắn đào tạo đại học và giáo dục nghề nghiệp với nhu",
-      "summaryEn": "(Dân trí) - Các mục tiêu đưa ra nhằm thúc đẩy mối quan hệ hợp tác giữa Nhà nước - Nhà trường - Doanh nghiệp đi vào thực chất, gắn đào tạo đại học và giáo dục nghề nghiệp với nhu",
-      "href": "https://dantri.com.vn/giao-duc/it-nhat-35-chi-tieu-dao-tao-nganh-cong-nghe-cao-se-theo-don-dat-hang-20261219113039503.htm",
-      "publishedAt": "2026-12-19"
+      "title": "Trường nào có doanh thu cao nhất Đại học Quốc gia TPHCM?",
+      "titleEn": "Trường nào có doanh thu cao nhất Đại học Quốc gia TPHCM?",
+      "summary": "(Dân trí) - Trường đại học có tổng nguồn thu dẫn đầu trong 8 trường thành viên của Đại học Quốc gia TPHCM đạt gần 1.500 tỷ đồng/năm và là trường duy nhất trong hệ thống có tổng",
+      "summaryEn": "(Dân trí) - Trường đại học có tổng nguồn thu dẫn đầu trong 8 trường thành viên của Đại học Quốc gia TPHCM đạt gần 1.500 tỷ đồng/năm và là trường duy nhất trong hệ thống có tổng",
+      "href": "https://dantri.com.vn/giao-duc/truong-nao-co-doanh-thu-cao-nhat-dai-hoc-quoc-gia-tphcm-20261220095637265.htm",
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-thanhnien-edu-2",
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
-      "titleEn": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
-      "summary": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
-      "summaryEn": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
-      "href": "https://thanhnien.vn/thu-khoa-nganh-hoc-kho-tuyen-la-dong-tac-gia-bai-bao-q1-185261219182602604.htm",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "titleEn": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
-      "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
-      "href": "http://go.ted.com/emmanuellagarrigue",
-      "publishedAt": "2026-12-18"
+      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "titleEn": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
+      "summaryEn": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
+      "href": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "titleEn": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
+      "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
+      "href": "http://go.ted.com/emmanuellagarrigue",
+      "publishedAt": "2026-12-18"
+    },
+    {
       "id": "ext-vnexpress-edu-3",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -181,11 +198,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
-      "titleEn": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
-      "summary": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
-      "summaryEn": "E ngại gánh nặng ngân sách và không thể cam kết việc làm 100%, nhiều địa phương không đặt hàng đào tạo sinh viên sư phạm",
-      "href": "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html",
+      "title": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "titleEn": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+      "summary": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
+      "summaryEn": "Tốt nghiệp Đại học Y Dược TP HCM rồi lập gia đình, sinh con, Ý Thơ vẫn quay lại giảng đường, là thủ khoa cả đầu vào và đầu ra trường Đại học Khoa học Sức khỏe",
+      "href": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
       "publishedAt": "2026-12-19"
     },
     {
@@ -198,12 +215,12 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
-      "titleEn": "12 nhóm ngành ở đại học có nhiều thí sinh nhập học nhất năm 2026",
-      "summary": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
-      "summaryEn": "(Dân trí) - Theo số liệu Bộ GD&ĐT công bố, Kinh doanh, Công nghệ kỹ thuật và Quản lý, tài chính là 3 nhóm ngành có số lượng thí sinh nhập học đại học đợt 1 năm 2026 cao nhất",
-      "href": "https://dantri.com.vn/giao-duc/12-nhom-nganh-o-dai-hoc-co-nhieu-thi-sinh-nhap-hoc-nhat-nam-2026-20261219084040761.htm",
-      "publishedAt": "2026-12-19"
+      "title": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
+      "titleEn": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
+      "summary": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
+      "summaryEn": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
+      "href": "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm",
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Chủ tịch Hội đồng Giáo sư ngành giáo dục: Khi nào người học rời bỏ chúng ta?",
-      "titleEn": "Chủ tịch Hội đồng Giáo sư ngành giáo dục: Khi nào người học rời bỏ chúng ta?",
-      "summary": "'Đến khi nào thì người học rời bỏ chúng ta?' là câu hỏi được GS-TS Phạm Hồng Quang, Chủ tịch Hội đồng Giáo sư ngành khoa học giáo dục, nhắc lại nhiều lần tại hội thảo khoa học",
-      "summaryEn": "'Đến khi nào thì người học rời bỏ chúng ta?' là câu hỏi được GS-TS Phạm Hồng Quang, Chủ tịch Hội đồng Giáo sư ngành khoa học giáo dục, nhắc lại nhiều lần tại hội thảo khoa học",
-      "href": "https://thanhnien.vn/giao-duc-thoi-chuyen-doi-so-den-khi-nao-thi-nguoi-hoc-roi-bo-chung-ta-185261219171909271.htm",
+      "title": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
+      "titleEn": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
+      "summary": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
+      "summaryEn": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
+      "href": "https://thanhnien.vn/thu-khoa-nganh-hoc-kho-tuyen-la-dong-tac-gia-bai-bao-q1-185261219182602604.htm",
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
-      "titleEn": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
-      "summary": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
-      "summaryEn": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen",
-      "href": "http://go.ted.com/janelleanpersaud",
-      "publishedAt": "2026-12-17"
     },
     {
       "id": "ext-ted-blog-3",
