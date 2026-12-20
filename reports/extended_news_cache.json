@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-20T04:37:16+07:00",
+  "updatedAt": "2026-12-20T07:34:38+07:00",
   "items": [
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
+      "titleEn": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
+      "summary": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
+      "summaryEn": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
+      "href": "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "titleEn": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
+      "summaryEn": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
+      "href": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
+      "publishedAt": "2026-12-20"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -36,7 +70,24 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-dantri-edu-1",
+      "id": "ext-ted-blog-1",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
+      "titleEn": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
+      "summary": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
+      "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
+      "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-dantri-edu-2",
       "sourceId": "dantri-edu",
       "kind": "extended",
       "tag": "DÂN TRÍ",
@@ -53,7 +104,7 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-thanhnien-edu-1",
+      "id": "ext-thanhnien-edu-2",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
       "tag": "THANH NIÊN",
@@ -68,23 +119,6 @@
       "summaryEn": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
       "href": "https://thanhnien.vn/thu-khoa-nganh-hoc-kho-tuyen-la-dong-tac-gia-bai-bao-q1-185261219182602604.htm",
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-ted-blog-1",
-      "sourceId": "ted-blog",
-      "kind": "extended",
-      "tag": "TED BLOG",
-      "tagEn": "TED BLOG",
-      "sourceName": {
-        "vi": "TED Blog",
-        "en": "TED Blog"
-      },
-      "title": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
-      "titleEn": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
-      "summary": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
-      "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
-      "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
-      "publishedAt": "2026-12-17"
     },
     {
       "id": "ext-ted-talks-2",
@@ -121,7 +155,24 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-dantri-edu-2",
+      "id": "ext-ted-blog-2",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
+      "titleEn": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
+      "summary": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
+      "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
+      "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-dantri-edu-3",
       "sourceId": "dantri-edu",
       "kind": "extended",
       "tag": "DÂN TRÍ",
@@ -138,7 +189,7 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-thanhnien-edu-2",
+      "id": "ext-thanhnien-edu-3",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
       "tag": "THANH NIÊN",
@@ -153,23 +204,6 @@
       "summaryEn": "'Đến khi nào thì người học rời bỏ chúng ta?' là câu hỏi được GS-TS Phạm Hồng Quang, Chủ tịch Hội đồng Giáo sư ngành khoa học giáo dục, nhắc lại nhiều lần tại hội thảo khoa học",
       "href": "https://thanhnien.vn/giao-duc-thoi-chuyen-doi-so-den-khi-nao-thi-nguoi-hoc-roi-bo-chung-ta-185261219171909271.htm",
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-ted-blog-2",
-      "sourceId": "ted-blog",
-      "kind": "extended",
-      "tag": "TED BLOG",
-      "tagEn": "TED BLOG",
-      "sourceName": {
-        "vi": "TED Blog",
-        "en": "TED Blog"
-      },
-      "title": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
-      "titleEn": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
-      "summary": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
-      "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
-      "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
-      "publishedAt": "2026-12-11"
     },
     {
       "id": "ext-ted-talks-3",
@@ -204,40 +238,6 @@
       "summaryEn": "Từng đứng ở nhóm \"bét\" lớp, chỉ la cà hàng quán, Choi Min-seo vực dậy bản thân vì một câu nói của bạn, đỗ đại học với điểm tuyệt đối",
       "href": "https://vnexpress.net/tu-hoc-sinh-bet-bang-thanh-thu-khoa-dai-hoc-5157636.html",
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
-      "titleEn": "Tuyển sinh đại học 2027 siết \"luật chơi\": IELTS, SAT đi về đâu?",
-      "summary": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
-      "summaryEn": "(Dân trí) - Hàng loạt đại học lớn đồng loạt tinh gọn phương thức, cắt bỏ xét tuyển chứng chỉ quốc tế như IELTS, SAT. Thí sinh cần hiểu đúng giá trị của từng chứng chỉ để tránh đầu",
-      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-siet-luat-choi-ielts-sat-di-ve-dau-20261219072926583.htm",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
-      "titleEn": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
-      "summary": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
-      "summaryEn": "Đó là chia sẻ của PGS-TS Lưu Văn Quyết, Phó hiệu trưởng Trường ĐH Khoa học xã hội và nhân văn, ĐH Quốc gia TP.HCM về ý nghĩa của tọa đàm khoa học 'Từ toàn quốc kháng chiến đến xây",
-      "href": "https://thanhnien.vn/hoc-lich-su-de-biet-minh-can-lam-gi-cho-dat-nuoc-hom-nay-va-mai-sau-185261218204730316.htm",
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-ted-blog-3",
