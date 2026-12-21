@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-21T22:58:20+07:00",
+  "updatedAt": "2026-12-22T05:56:13+07:00",
   "items": [
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Sử dụng AI học tập sao cho hiệu quả?: Tăng cường năng lực đặt câu hỏi",
+      "titleEn": "Sử dụng AI học tập sao cho hiệu quả?: Tăng cường năng lực đặt câu hỏi",
+      "summary": "Một đứa trẻ tập đi có thể mất rất nhiều thời gian để bước từ đầu đến cuối phòng. Người lớn chỉ cần bế lên là có thể giúp trẻ đến đích trong vài giây. Nhưng nếu lần nào cũng được",
+      "summaryEn": "Một đứa trẻ tập đi có thể mất rất nhiều thời gian để bước từ đầu đến cuối phòng. Người lớn chỉ cần bế lên là có thể giúp trẻ đến đích trong vài giây. Nhưng nếu lần nào cũng được",
+      "href": "https://thanhnien.vn/su-dung-ai-hoc-tap-sao-cho-hieu-qua-tang-cuong-nang-luc-dat-cau-hoi-185261221190931591.htm",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
+      "titleEn": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
+      "summary": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
+      "summaryEn": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
+      "href": "http://go.ted.com/ericquintane",
+      "publishedAt": "2026-12-21"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -36,7 +70,24 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-thanhnien-edu-1",
+      "id": "ext-ted-blog-1",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
+      "titleEn": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
+      "summary": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
+      "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
+      "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
       "tag": "THANH NIÊN",
@@ -53,7 +104,7 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-ted-talks-1",
+      "id": "ext-ted-talks-2",
       "sourceId": "ted-talks",
       "kind": "extended",
       "tag": "TED TALKS",
@@ -68,23 +119,6 @@
       "summaryEn": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
       "href": "https://www.ted.com/podcasts",
       "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-ted-blog-1",
-      "sourceId": "ted-blog",
-      "kind": "extended",
-      "tag": "TED BLOG",
-      "tagEn": "TED BLOG",
-      "sourceName": {
-        "vi": "TED Blog",
-        "en": "TED Blog"
-      },
-      "title": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
-      "titleEn": "NPR and TED announce Dan Harris and Emily Kwong as cohosts for TED Radio Hour",
-      "summary": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
-      "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
-      "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
-      "publishedAt": "2026-12-17"
     },
     {
       "id": "ext-vnexpress-edu-2",
@@ -121,7 +155,24 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-thanhnien-edu-2",
+      "id": "ext-ted-blog-2",
+      "sourceId": "ted-blog",
+      "kind": "extended",
+      "tag": "TED BLOG",
+      "tagEn": "TED BLOG",
+      "sourceName": {
+        "vi": "TED Blog",
+        "en": "TED Blog"
+      },
+      "title": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
+      "titleEn": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
+      "summary": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
+      "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
+      "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
       "tag": "THANH NIÊN",
@@ -138,7 +189,7 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-ted-talks-2",
+      "id": "ext-ted-talks-3",
       "sourceId": "ted-talks",
       "kind": "extended",
       "tag": "TED TALKS",
@@ -153,23 +204,6 @@
       "summaryEn": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
       "href": "http://go.ted.com/charlesduhigg",
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-ted-blog-2",
-      "sourceId": "ted-blog",
-      "kind": "extended",
-      "tag": "TED BLOG",
-      "tagEn": "TED BLOG",
-      "sourceName": {
-        "vi": "TED Blog",
-        "en": "TED Blog"
-      },
-      "title": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
-      "titleEn": "New season. New Fellows. Same unstoppable energy: Season 3 of TED Fellows Films now",
-      "summary": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
-      "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
-      "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
-      "publishedAt": "2026-12-11"
     },
     {
       "id": "ext-vnexpress-edu-3",
@@ -204,40 +238,6 @@
       "summaryEn": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
       "href": "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm",
       "publishedAt": "2026-12-21"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Nam thanh nữ tú sinh viên ngân hàng tìm lời giải trước áp lực bị AI thay thế",
-      "titleEn": "Nam thanh nữ tú sinh viên ngân hàng tìm lời giải trước áp lực bị AI thay thế",
-      "summary": "Tại cuộc thi Nét đẹp sinh viên Ngân hàng tối 20.12, nhiều thí sinh đã đưa ra những góc nhìn về tương lai, trong đó nhấn mạnh yêu cầu làm chủ công nghệ, phát huy tư duy độc lập và",
-      "summaryEn": "Tại cuộc thi Nét đẹp sinh viên Ngân hàng tối 20.12, nhiều thí sinh đã đưa ra những góc nhìn về tương lai, trong đó nhấn mạnh yêu cầu làm chủ công nghệ, phát huy tư duy độc lập và",
-      "href": "https://thanhnien.vn/nam-thanh-nu-tu-sinh-vien-ngan-hang-tim-loi-giai-truoc-ap-luc-bi-ai-thay-the-185261220231635151.htm",
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "titleEn": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
-      "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
-      "href": "http://go.ted.com/emmanuellagarrigue",
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "ext-ted-blog-3",
