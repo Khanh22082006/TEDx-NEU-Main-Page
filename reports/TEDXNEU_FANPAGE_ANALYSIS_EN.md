@@ -1,7 +1,7 @@
 # TEDx NEU Facebook Fanpage Deep Analysis Report (English)
 
 - **Source**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Observed Page Metric at Scrape Time (`2026-12-20T18:42:49Z`)**: `15.025 người theo dõi · 2.876 người đang nói về điều này` (~`15,025` followers)
+- **Observed Page Metric at Scrape Time (`2026-12-21T01:26:50Z`)**: `15.026 người theo dõi · 2.880 người đang nói về điều này` (~`15,026` followers)
 - **Public Timeline Coverage (`UTC+7`)**: `2023-04-20 19:59:55` → `2026-12-18 21:46:01`
 - **Analyzed Posts**: **374** posts (out of 398 public posts across `116` GraphQL batches, `0` duplicates; excluded `2` disproportionate high-engagement outlier posts)
 - **Access Mechanism & Limitations**: Aggregated 374 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 349 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts. Dataset spans from Oct 24, 2022 (TEDx NEU page from Apr 20, 2023).
@@ -74,12 +74,12 @@
 - **Why It Stands Out**: Reached 598 engagements (338 reactions, 211 comments), deepening APORIA visual storytelling through mythic thread symbolism.
 
 ### 3. [Card Reveal #1] THE EGO — Beginning from Self-Identity (`2026-08-08`)
-- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid027erbYmQMsSMzYSscDnQf3DtQqf8BjDxjt2rj1PN1MjMGQsaRqY3YqY1YzHqUmRgil)
+- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid047DQdbn127Ha1gy99fFgN5PF6UG5JnsHvmw1ULk6SgGL5AJKmYPizmftuRiRWC2il)
 - **Verified Metrics**: **480** total engagement (`227` reactions, `209` comments, `44` shares)
 - **Why It Stands Out**: Sparked 480 engagements (209 comments), opening the conceptual trilogy THE EGO – THE RIFT – THE GRACE.
 
 ### 4. [TEDx Ideabox #4] Conflicting Opinions — From Rift to Connection (`2026-09-09`)
-- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid02YisxD5wkBYV2MAGPRXAreXwm1wmAVFn2xbTDVSGLgf7cb4XRMbuzJ2ZeUnRNUXm8l)
+- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0VBEmHvKPLQgdYx2HmBLaXY3qrsE7cnqm6skWerNS89EGK5mHq6riEVG1FdJWqE6il)
 - **Verified Metrics**: **466** total engagement (`363` reactions, `100` comments, `3` shares)
 - **Why It Stands Out**: Generated 466 engagements (363 reactions, 100 comments), unpacking contrasting viewpoints and empathy.
 
