@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-21T13:04:13+07:00",
+  "updatedAt": "2026-12-21T22:58:20+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
+      "titleEn": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
+      "summary": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
+      "summaryEn": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
+      "href": "https://vnexpress.net/dung-chuong-trinh-bac-si-viet-duc-79-sinh-vien-con-co-hoi-cuoi-5158552.html",
+      "publishedAt": "2026-12-21"
+    },
     {
       "id": "ext-dantri-edu-1",
       "sourceId": "dantri-edu",
@@ -11,11 +28,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
-      "titleEn": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
-      "summary": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
-      "summaryEn": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
-      "href": "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm",
+      "title": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
+      "titleEn": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
+      "summary": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
+      "summaryEn": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
+      "href": "https://dantri.com.vn/giao-duc/ly-do-79-sinh-vien-truong-dh-y-khoa-pham-ngoc-thach-chua-the-sang-duc-20261221134957781.htm",
       "publishedAt": "2026-12-21"
     },
     {
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
-      "titleEn": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
-      "summary": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt",
-      "summaryEn": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt",
-      "href": "https://vnexpress.net/dai-hoc-trung-quoc-mo-loi-vao-google-scholar-wikipedia-5158203.html",
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
+      "titleEn": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
+      "summary": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt",
+      "summaryEn": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt",
+      "href": "https://vnexpress.net/dai-hoc-trung-quoc-mo-loi-vao-google-scholar-wikipedia-5158203.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
       "id": "ext-dantri-edu-2",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
-      "titleEn": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
-      "summary": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
-      "summaryEn": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
-      "href": "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm",
+      "title": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
+      "titleEn": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
+      "summary": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
+      "summaryEn": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
+      "href": "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm",
       "publishedAt": "2026-12-21"
     },
     {
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đề xuất chi 7.800 tỷ đồng đào tạo nhân lực công nghệ, kinh tế biển",
-      "titleEn": "Đề xuất chi 7.800 tỷ đồng đào tạo nhân lực công nghệ, kinh tế biển",
-      "summary": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
-      "summaryEn": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
-      "href": "https://vnexpress.net/de-xuat-chi-7-800-ty-dong-dao-tao-nhan-luc-cong-nghe-kinh-te-bien-5157891.html",
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Đề xuất chi 7.800 tỷ đồng đào tạo nhân lực công nghệ, kinh tế biển",
+      "titleEn": "Đề xuất chi 7.800 tỷ đồng đào tạo nhân lực công nghệ, kinh tế biển",
+      "summary": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
+      "summaryEn": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
+      "href": "https://vnexpress.net/de-xuat-chi-7-800-ty-dong-dao-tao-nhan-luc-cong-nghe-kinh-te-bien-5157891.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
       "id": "ext-dantri-edu-3",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
-      "titleEn": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
-      "summary": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
-      "summaryEn": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
-      "href": "https://dantri.com.vn/giao-duc/hoc-sinh-cap-1-ha-noi-duoc-nghi-hoc-neu-duoi-10-do-c-20261220163247799.htm",
-      "publishedAt": "2026-12-20"
+      "title": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
+      "titleEn": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
+      "summary": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
+      "summaryEn": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
+      "href": "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm",
+      "publishedAt": "2026-12-21"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -221,23 +238,6 @@
       "summaryEn": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund",
       "href": "http://go.ted.com/emmanuellagarrigue",
       "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử",
-      "titleEn": "Loạt đại học danh tiếng siết đầu ra, phá lệ thi cử",
-      "summary": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị",
-      "summaryEn": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị",
-      "href": "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-5151401.html",
-      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-ted-blog-3",
