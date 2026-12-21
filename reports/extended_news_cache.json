@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-21T07:16:31+07:00",
+  "updatedAt": "2026-12-21T13:04:13+07:00",
   "items": [
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
+      "titleEn": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
+      "summary": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
+      "summaryEn": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
+      "href": "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm",
+      "publishedAt": "2026-12-21"
+    },
     {
       "id": "ext-thanhnien-edu-1",
       "sourceId": "thanhnien-edu",
@@ -11,11 +28,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Sử dụng AI học tập sao cho hiệu quả?",
-      "titleEn": "Sử dụng AI học tập sao cho hiệu quả?",
-      "summary": "Việc ứng dụng trí tuệ nhân tạo (AI) trong học tập ngày càng phổ biến. Vấn đề quan trọng là học sinh biết cách sử dụng công cụ này một cách hữu ích, không để bị giảm khả năng tư",
-      "summaryEn": "Việc ứng dụng trí tuệ nhân tạo (AI) trong học tập ngày càng phổ biến. Vấn đề quan trọng là học sinh biết cách sử dụng công cụ này một cách hữu ích, không để bị giảm khả năng tư",
-      "href": "https://thanhnien.vn/su-dung-ai-hoc-tap-sao-cho-hieu-qua-185261220160432201.htm",
+      "title": "Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được khen hay, khơi gợi sáng tạo",
+      "titleEn": "Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được khen hay, khơi gợi sáng tạo",
+      "summary": "Học sinh lớp 5 TP.HCM đã hoàn thành bài kiểm tra cuối kỳ 1 môn tiếng Việt với đề chung của Sở GD-ĐT TP.HCM vào sáng nay (21.12). Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được",
+      "summaryEn": "Học sinh lớp 5 TP.HCM đã hoàn thành bài kiểm tra cuối kỳ 1 môn tiếng Việt với đề chung của Sở GD-ĐT TP.HCM vào sáng nay (21.12). Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được",
+      "href": "https://thanhnien.vn/de-kiem-tra-cuoi-ky-tieng-viet-lop-5-tphcm-duoc-khen-hay-khoi-goi-sang-tao-185261221105007671.htm",
       "publishedAt": "2026-12-21"
     },
     {
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
-      "titleEn": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
-      "summary": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
-      "summaryEn": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
-      "href": "https://dantri.com.vn/giao-duc/hoc-sinh-cap-1-ha-noi-duoc-nghi-hoc-neu-duoi-10-do-c-20261220163247799.htm",
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
+      "titleEn": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
+      "summary": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
+      "summaryEn": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
+      "href": "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm",
+      "publishedAt": "2026-12-21"
+    },
+    {
       "id": "ext-thanhnien-edu-2",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
@@ -96,12 +113,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
-      "titleEn": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
-      "summary": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
-      "summaryEn": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
-      "href": "https://thanhnien.vn/bat-ngo-ly-do-sinh-vien-chon-lam-trai-nganh-sau-tot-nghiep-185261220113911585.htm",
-      "publishedAt": "2026-12-20"
+      "title": "Sinh viên tốt nghiệp gửi hơn 100 hồ sơ để tìm chỗ thực tập thời AI",
+      "titleEn": "Sinh viên tốt nghiệp gửi hơn 100 hồ sơ để tìm chỗ thực tập thời AI",
+      "summary": "Từ gửi cả trăm hồ sơ mới tìm được nơi thực tập đến những lúng túng khi lần đầu làm việc thực tế, người trẻ đối mặt với không ít rào cản khi bước chân vào thị trường lao động kỷ",
+      "summaryEn": "Từ gửi cả trăm hồ sơ mới tìm được nơi thực tập đến những lúng túng khi lần đầu làm việc thực tế, người trẻ đối mặt với không ít rào cản khi bước chân vào thị trường lao động kỷ",
+      "href": "https://thanhnien.vn/sinh-vien-tot-nghiep-gui-hon-100-ho-so-de-tim-cho-thuc-tap-thoi-ai-185261221095739771.htm",
+      "publishedAt": "2026-12-21"
     },
     {
       "id": "ext-ted-talks-2",
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Trường nào có doanh thu cao nhất Đại học Quốc gia TPHCM?",
-      "titleEn": "Trường nào có doanh thu cao nhất Đại học Quốc gia TPHCM?",
-      "summary": "(Dân trí) - Trường đại học có tổng nguồn thu dẫn đầu trong 8 trường thành viên của Đại học Quốc gia TPHCM đạt gần 1.500 tỷ đồng/năm và là trường duy nhất trong hệ thống có tổng",
-      "summaryEn": "(Dân trí) - Trường đại học có tổng nguồn thu dẫn đầu trong 8 trường thành viên của Đại học Quốc gia TPHCM đạt gần 1.500 tỷ đồng/năm và là trường duy nhất trong hệ thống có tổng",
-      "href": "https://dantri.com.vn/giao-duc/truong-nao-co-doanh-thu-cao-nhat-dai-hoc-quoc-gia-tphcm-20261220095637265.htm",
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
+      "titleEn": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C",
+      "summary": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
+      "summaryEn": "(Dân trí) - Việc học sinh Hà Nội có đến trường vào ngày mai (21/12) hay không sẽ phụ thuộc vào mức nhiệt dự báo và quyết định của từng cơ sở giáo dục, không áp dụng một phương án",
+      "href": "https://dantri.com.vn/giao-duc/hoc-sinh-cap-1-ha-noi-duoc-nghi-hoc-neu-duoi-10-do-c-20261220163247799.htm",
+      "publishedAt": "2026-12-20"
+    },
+    {
       "id": "ext-thanhnien-edu-3",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
-      "titleEn": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
-      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
-      "summaryEn": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
-      "href": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
-      "publishedAt": "2026-12-20"
+      "title": "Nam thanh nữ tú sinh viên ngân hàng tìm lời giải trước áp lực bị AI thay thế",
+      "titleEn": "Nam thanh nữ tú sinh viên ngân hàng tìm lời giải trước áp lực bị AI thay thế",
+      "summary": "Tại cuộc thi Nét đẹp sinh viên Ngân hàng tối 20.12, nhiều thí sinh đã đưa ra những góc nhìn về tương lai, trong đó nhấn mạnh yêu cầu làm chủ công nghệ, phát huy tư duy độc lập và",
+      "summaryEn": "Tại cuộc thi Nét đẹp sinh viên Ngân hàng tối 20.12, nhiều thí sinh đã đưa ra những góc nhìn về tương lai, trong đó nhấn mạnh yêu cầu làm chủ công nghệ, phát huy tư duy độc lập và",
+      "href": "https://thanhnien.vn/nam-thanh-nu-tu-sinh-vien-ngan-hang-tim-loi-giai-truoc-ap-luc-bi-ai-thay-the-185261220231635151.htm",
+      "publishedAt": "2026-12-21"
     },
     {
       "id": "ext-ted-talks-3",
@@ -220,23 +237,6 @@
       "summary": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị",
       "summaryEn": "Khi AI bủa vây giảng đường, nhiều trường ở Australia và Mỹ kết hợp vấn đáp với tiểu luận, mở lớp viết \"không AI\" hoặc tái lập phòng thi có giám thị",
       "href": "https://vnexpress.net/loat-dai-hoc-danh-tieng-siet-dau-ra-pha-le-thi-cu-5151401.html",
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
-      "titleEn": "\"Mẹ bỉm sữa\" 4 lần đạt thủ khoa ngành ở 2 trường y danh tiếng",
-      "summary": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
-      "summaryEn": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
-      "href": "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm",
       "publishedAt": "2026-12-20"
     },
     {
