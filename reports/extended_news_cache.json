@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-21T03:31:46+07:00",
+  "updatedAt": "2026-12-21T07:16:31+07:00",
   "items": [
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Sử dụng AI học tập sao cho hiệu quả?",
+      "titleEn": "Sử dụng AI học tập sao cho hiệu quả?",
+      "summary": "Việc ứng dụng trí tuệ nhân tạo (AI) trong học tập ngày càng phổ biến. Vấn đề quan trọng là học sinh biết cách sử dụng công cụ này một cách hữu ích, không để bị giảm khả năng tư",
+      "summaryEn": "Việc ứng dụng trí tuệ nhân tạo (AI) trong học tập ngày càng phổ biến. Vấn đề quan trọng là học sinh biết cách sử dụng công cụ này một cách hữu ích, không để bị giảm khả năng tư",
+      "href": "https://thanhnien.vn/su-dung-ai-hoc-tap-sao-cho-hieu-qua-185261220160432201.htm",
+      "publishedAt": "2026-12-21"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
-      "titleEn": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
-      "summary": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
-      "summaryEn": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
-      "href": "https://thanhnien.vn/bat-ngo-ly-do-sinh-vien-chon-lam-trai-nganh-sau-tot-nghiep-185261220113911585.htm",
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -85,6 +85,23 @@
       "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
       "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
+      "titleEn": "Bất ngờ lý do sinh viên chọn làm trái ngành sau tốt nghiệp",
+      "summary": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
+      "summaryEn": "Sinh viên tốt nghiệp ra trường chọn làm những việc trái ngành ngày càng phổ biến giữa bối cảnh thị trường lao động chuyển đổi không ngừng",
+      "href": "https://thanhnien.vn/bat-ngo-ly-do-sinh-vien-chon-lam-trai-nganh-sau-tot-nghiep-185261220113911585.htm",
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-ted-talks-2",
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
-      "titleEn": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
-      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
-      "summaryEn": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
-      "href": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -170,6 +170,23 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "titleEn": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
+      "summaryEn": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến",
+      "href": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-ted-talks-3",
@@ -221,23 +238,6 @@
       "summaryEn": "(Dân trí) - Ý Thơ là thủ khoa đầu vào, đầu ra ngành Xét nghiệm tại Đại học Y Dược TPHCM và khi đang nuôi con nhỏ cô tiếp tục đạt thủ khoa kép ngành Răng Hàm Mặt Trường Đại học",
       "href": "https://dantri.com.vn/giao-duc/me-bim-sua-4-lan-dat-thu-khoa-nganh-o-2-truong-y-danh-tieng-20261218151601610.htm",
       "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
-      "titleEn": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
-      "summary": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
-      "summaryEn": "Đạt điểm trung bình tích lũy 9,5/10 cùng chuỗi 8 học kỳ liên tiếp nhận học bổng khuyến khích học tập, Nguyễn Hải Đăng là tân thủ khoa đầu ra ngành vật lý học (chương trình tài",
-      "href": "https://thanhnien.vn/thu-khoa-nganh-hoc-kho-tuyen-la-dong-tac-gia-bai-bao-q1-185261219182602604.htm",
-      "publishedAt": "2026-12-19"
     },
     {
       "id": "ext-ted-blog-3",
