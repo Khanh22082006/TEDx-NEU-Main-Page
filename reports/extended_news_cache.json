@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-22T05:56:13+07:00",
+  "updatedAt": "2026-12-22T10:44:32+07:00",
   "items": [
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
+      "titleEn": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
+      "summary": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
+      "summaryEn": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
+      "href": "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm",
+      "publishedAt": "2026-12-22"
+    },
     {
       "id": "ext-thanhnien-edu-1",
       "sourceId": "thanhnien-edu",
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
-      "titleEn": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
-      "summary": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
-      "summaryEn": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
-      "href": "https://dantri.com.vn/giao-duc/ly-do-79-sinh-vien-truong-dh-y-khoa-pham-ngoc-thach-chua-the-sang-duc-20261221134957781.htm",
-      "publishedAt": "2026-12-21"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -85,6 +85,23 @@
       "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
       "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
+      "titleEn": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
+      "summary": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
+      "summaryEn": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
+      "href": "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm",
+      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-thanhnien-edu-2",
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
-      "titleEn": "Một trường đại học ở TPHCM cho sinh viên về quê đón Tết 44 ngày",
-      "summary": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
-      "summaryEn": "(Dân trí) - Nếu tính cả hai ngày cuối tuần, sinh viên các chương trình đào tạo được về quê đón tết Nguyên Đán Đinh Mùi 2027 liên tục từ ngày 16/1 đến hết ngày 28/2, dài nhất trong",
-      "href": "https://dantri.com.vn/giao-duc/mot-truong-dai-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-44-ngay-20261221103728791.htm",
-      "publishedAt": "2026-12-21"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -170,6 +170,23 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
+      "titleEn": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
+      "summary": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
+      "summaryEn": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
+      "href": "https://dantri.com.vn/giao-duc/ly-do-79-sinh-vien-truong-dh-y-khoa-pham-ngoc-thach-chua-the-sang-duc-20261221134957781.htm",
+      "publishedAt": "2026-12-21"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -221,23 +238,6 @@
       "summaryEn": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
       "href": "https://vnexpress.net/de-xuat-chi-7-800-ty-dong-dao-tao-nhan-luc-cong-nghe-kinh-te-bien-5157891.html",
       "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
-      "titleEn": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
-      "summary": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
-      "summaryEn": "(Dân trí) - Giáo viên mầm non làm việc tại các cơ sở dân lập, tư thục nêu đáp ứng một số điều kiện, sẽ được nhận khoản hỗ trợ bằng tiền hàng tháng",
-      "href": "https://dantri.com.vn/giao-duc/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dongthang-20261220201546528.htm",
-      "publishedAt": "2026-12-21"
     },
     {
       "id": "ext-ted-blog-3",
