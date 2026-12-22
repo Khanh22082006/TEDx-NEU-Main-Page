@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-22T18:05:48+07:00",
+  "updatedAt": "2026-12-23T01:13:22+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "My $60 million science experiment | Mark Rober (re-release)",
+      "titleEn": "My $60 million science experiment | Mark Rober (re-release)",
+      "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
+      "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
+      "href": "http://go.ted.com/markrober",
+      "publishedAt": "2026-12-22"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -11,11 +28,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Băn khoăn học bổng STEM không xét môn Tin",
-      "titleEn": "Băn khoăn học bổng STEM không xét môn Tin",
-      "summary": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
-      "summaryEn": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
-      "href": "https://vnexpress.net/ban-khoan-hoc-bong-stem-khong-xet-mon-tin-5158729.html",
+      "title": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
+      "titleEn": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
+      "summary": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
+      "summaryEn": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
+      "href": "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html",
       "publishedAt": "2026-12-22"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
-      "titleEn": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
-      "summary": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
-      "summaryEn": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
-      "href": "https://thanhnien.vn/day-manh-nghien-cuu-ngon-ngu-hoc-ung-dung-gan-voi-tri-tue-nhan-tao-185261222170555333.htm",
+      "title": "Đại học Trung Quốc muốn tước bằng nếu cựu sinh viên dính án hình sự",
+      "titleEn": "Đại học Trung Quốc muốn tước bằng nếu cựu sinh viên dính án hình sự",
+      "summary": "Đề xuất mới của Đại học Trung văn Hồng Kông (Trung Quốc) đang dấy lên nhiều tranh cãi về thẩm quyền của trường với các hành vi sai phạm xảy ra sau khi người học đã tốt nghiệp",
+      "summaryEn": "Đề xuất mới của Đại học Trung văn Hồng Kông (Trung Quốc) đang dấy lên nhiều tranh cãi về thẩm quyền của trường với các hành vi sai phạm xảy ra sau khi người học đã tốt nghiệp",
+      "href": "https://thanhnien.vn/dai-hoc-trung-quoc-muon-tuoc-bang-neu-cuu-sinh-vien-dinh-an-hinh-su-185261222182705017.htm",
       "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
-      "titleEn": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
-      "summary": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
-      "summaryEn": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
-      "href": "http://go.ted.com/ericquintane",
-      "publishedAt": "2026-12-21"
     },
     {
       "id": "ext-ted-blog-1",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
+      "titleEn": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
+      "summary": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
+      "summaryEn": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
+      "href": "http://go.ted.com/ericquintane",
+      "publishedAt": "2026-12-21"
+    },
+    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Lãnh đạo đại học top 5 thế giới vướng lùm xùm vì hôn sinh viên",
-      "titleEn": "Lãnh đạo đại học top 5 thế giới vướng lùm xùm vì hôn sinh viên",
-      "summary": "Sau rắc rối vì một nụ hôn với sinh viên 9 năm trước, lãnh đạo 75 tuổi của Đại học Cambridge bị tố thêm",
-      "summaryEn": "Sau rắc rối vì một nụ hôn với sinh viên 9 năm trước, lãnh đạo 75 tuổi của Đại học Cambridge bị tố thêm",
-      "href": "https://vnexpress.net/lanh-dao-dai-hoc-top-5-the-gioi-vuong-lum-xum-vi-hon-sinh-vien-5158797.html",
+      "title": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
+      "titleEn": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
+      "summary": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
+      "summaryEn": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
+      "href": "https://vnexpress.net/pgs-dai-hoc-quoc-gia-singapore-tieng-anh-va-ban-gioi-giup-doi-doi-5158933.html",
       "publishedAt": "2026-12-22"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Nhiều cơ hội học bổng, đồng hành dài hạn cho sinh viên vượt khó học giỏi",
-      "titleEn": "Nhiều cơ hội học bổng, đồng hành dài hạn cho sinh viên vượt khó học giỏi",
-      "summary": "30 sinh viên Gia Lai đến từ các cơ sở giáo dục tại TP.HCM vừa được trao học bổng Quang Trung",
-      "summaryEn": "30 sinh viên Gia Lai đến từ các cơ sở giáo dục tại TP.HCM vừa được trao học bổng Quang Trung",
-      "href": "https://thanhnien.vn/nhieu-co-hoi-hoc-bong-dong-hanh-dai-han-cho-sinh-vien-vuot-kho-hoc-gioi-185261222140754836.htm",
+      "title": "Lịch nghỉ Tết Nguyên đán 2027: Sinh viên 1 trường được về nhà đón tết 44 ngày",
+      "titleEn": "Lịch nghỉ Tết Nguyên đán 2027: Sinh viên 1 trường được về nhà đón tết 44 ngày",
+      "summary": "Sinh viên một trường đại học được về nhà đón Tết Nguyên đán 2027 tới 44 ngày, nhiều nhất trong số các trường đến thời điểm hiện nay",
+      "summaryEn": "Sinh viên một trường đại học được về nhà đón Tết Nguyên đán 2027 tới 44 ngày, nhiều nhất trong số các trường đến thời điểm hiện nay",
+      "href": "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-sinh-vien-1-truong-duoc-ve-nha-don-tet-44-ngay-185261222191926849.htm",
       "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from",
-      "titleEn": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from",
-      "summary": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
-      "summaryEn": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
-      "href": "https://www.ted.com/podcasts",
-      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from",
+      "titleEn": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from",
+      "summary": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
+      "summaryEn": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
+      "href": "https://www.ted.com/podcasts",
+      "publishedAt": "2026-12-20"
+    },
+    {
       "id": "ext-vnexpress-edu-3",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
-      "titleEn": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
-      "summary": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
-      "summaryEn": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
-      "href": "https://vnexpress.net/dung-chuong-trinh-bac-si-viet-duc-79-sinh-vien-con-co-hoi-cuoi-5158552.html",
-      "publishedAt": "2026-12-21"
+      "title": "Băn khoăn học bổng STEM không xét môn Tin",
+      "titleEn": "Băn khoăn học bổng STEM không xét môn Tin",
+      "summary": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
+      "summaryEn": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
+      "href": "https://vnexpress.net/ban-khoan-hoc-bong-stem-khong-xet-mon-tin-5158729.html",
+      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Giáo viên nói gì về đề kiểm tra học kỳ môn toán lớp 9, 12 của TP.HCM?",
-      "titleEn": "Giáo viên nói gì về đề kiểm tra học kỳ môn toán lớp 9, 12 của TP.HCM?",
-      "summary": "Nhận xét về đề kiểm tra môn toán lớp 9 và lớp 12 của Sở GD-ĐT TP.HCM, các giáo viên cho rằng đề kiểm tra có cấu trúc phù hợp, có khả năng phân loại học sinh. Tuy nhiên, nếu không",
-      "summaryEn": "Nhận xét về đề kiểm tra môn toán lớp 9 và lớp 12 của Sở GD-ĐT TP.HCM, các giáo viên cho rằng đề kiểm tra có cấu trúc phù hợp, có khả năng phân loại học sinh. Tuy nhiên, nếu không",
-      "href": "https://thanhnien.vn/giao-vien-noi-gi-ve-de-kiem-tra-hoc-ky-mon-toan-lop-9-12-cua-tphcm-185261222120500593.htm",
+      "title": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
+      "titleEn": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
+      "summary": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
+      "summaryEn": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
+      "href": "https://thanhnien.vn/day-manh-nghien-cuu-ngon-ngu-hoc-ung-dung-gan-voi-tri-tue-nhan-tao-185261222170555333.htm",
       "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "titleEn": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
-      "summaryEn": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
-      "href": "http://go.ted.com/charlesduhigg",
-      "publishedAt": "2026-12-19"
     },
     {
       "id": "ext-ted-blog-3",
