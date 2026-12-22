@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-22T10:44:32+07:00",
+  "updatedAt": "2026-12-22T18:05:48+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Băn khoăn học bổng STEM không xét môn Tin",
+      "titleEn": "Băn khoăn học bổng STEM không xét môn Tin",
+      "summary": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
+      "summaryEn": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
+      "href": "https://vnexpress.net/ban-khoan-hoc-bong-stem-khong-xet-mon-tin-5158729.html",
+      "publishedAt": "2026-12-22"
+    },
     {
       "id": "ext-dantri-edu-1",
       "sourceId": "dantri-edu",
@@ -11,11 +28,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
-      "titleEn": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
-      "summary": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
-      "summaryEn": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
-      "href": "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm",
+      "title": "Hiệu trưởng ở TPHCM đặt vấn đề: AI bùng nổ, còn cần học đại học?",
+      "titleEn": "Hiệu trưởng ở TPHCM đặt vấn đề: AI bùng nổ, còn cần học đại học?",
+      "summary": "(Dân trí) - Trước tốc độ phát triển như vũ bão của trí tuệ nhân tạo (AI), Hiệu trưởng Trường Đại học Tài chính - Marketing đặt câu hỏi lớn về vai trò giảng đường trong 5 năm tới",
+      "summaryEn": "(Dân trí) - Trước tốc độ phát triển như vũ bão của trí tuệ nhân tạo (AI), Hiệu trưởng Trường Đại học Tài chính - Marketing đặt câu hỏi lớn về vai trò giảng đường trong 5 năm tới",
+      "href": "https://dantri.com.vn/giao-duc/hieu-truong-o-tphcm-dat-van-de-ai-bung-no-con-can-hoc-dai-hoc-20261222112210331.htm",
       "publishedAt": "2026-12-22"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Sử dụng AI học tập sao cho hiệu quả?: Tăng cường năng lực đặt câu hỏi",
-      "titleEn": "Sử dụng AI học tập sao cho hiệu quả?: Tăng cường năng lực đặt câu hỏi",
-      "summary": "Một đứa trẻ tập đi có thể mất rất nhiều thời gian để bước từ đầu đến cuối phòng. Người lớn chỉ cần bế lên là có thể giúp trẻ đến đích trong vài giây. Nhưng nếu lần nào cũng được",
-      "summaryEn": "Một đứa trẻ tập đi có thể mất rất nhiều thời gian để bước từ đầu đến cuối phòng. Người lớn chỉ cần bế lên là có thể giúp trẻ đến đích trong vài giây. Nhưng nếu lần nào cũng được",
-      "href": "https://thanhnien.vn/su-dung-ai-hoc-tap-sao-cho-hieu-qua-tang-cuong-nang-luc-dat-cau-hoi-185261221190931591.htm",
+      "title": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
+      "titleEn": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
+      "summary": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
+      "summaryEn": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
+      "href": "https://thanhnien.vn/day-manh-nghien-cuu-ngon-ngu-hoc-ung-dung-gan-voi-tri-tue-nhan-tao-185261222170555333.htm",
       "publishedAt": "2026-12-22"
     },
     {
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
-      "titleEn": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
-      "summary": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
-      "summaryEn": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
-      "href": "https://vnexpress.net/dung-chuong-trinh-bac-si-viet-duc-79-sinh-vien-con-co-hoi-cuoi-5158552.html",
-      "publishedAt": "2026-12-21"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Lãnh đạo đại học top 5 thế giới vướng lùm xùm vì hôn sinh viên",
+      "titleEn": "Lãnh đạo đại học top 5 thế giới vướng lùm xùm vì hôn sinh viên",
+      "summary": "Sau rắc rối vì một nụ hôn với sinh viên 9 năm trước, lãnh đạo 75 tuổi của Đại học Cambridge bị tố thêm",
+      "summaryEn": "Sau rắc rối vì một nụ hôn với sinh viên 9 năm trước, lãnh đạo 75 tuổi của Đại học Cambridge bị tố thêm",
+      "href": "https://vnexpress.net/lanh-dao-dai-hoc-top-5-the-gioi-vuong-lum-xum-vi-hon-sinh-vien-5158797.html",
+      "publishedAt": "2026-12-22"
+    },
+    {
       "id": "ext-dantri-edu-2",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
-      "titleEn": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
-      "summary": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
-      "summaryEn": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
-      "href": "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm",
+      "title": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
+      "titleEn": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
+      "summary": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
+      "summaryEn": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
+      "href": "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm",
       "publishedAt": "2026-12-22"
     },
     {
@@ -113,12 +130,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được khen hay, khơi gợi sáng tạo",
-      "titleEn": "Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được khen hay, khơi gợi sáng tạo",
-      "summary": "Học sinh lớp 5 TP.HCM đã hoàn thành bài kiểm tra cuối kỳ 1 môn tiếng Việt với đề chung của Sở GD-ĐT TP.HCM vào sáng nay (21.12). Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được",
-      "summaryEn": "Học sinh lớp 5 TP.HCM đã hoàn thành bài kiểm tra cuối kỳ 1 môn tiếng Việt với đề chung của Sở GD-ĐT TP.HCM vào sáng nay (21.12). Đề kiểm tra cuối kỳ tiếng Việt lớp 5 TP.HCM được",
-      "href": "https://thanhnien.vn/de-kiem-tra-cuoi-ky-tieng-viet-lop-5-tphcm-duoc-khen-hay-khoi-goi-sang-tao-185261221105007671.htm",
-      "publishedAt": "2026-12-21"
+      "title": "Nhiều cơ hội học bổng, đồng hành dài hạn cho sinh viên vượt khó học giỏi",
+      "titleEn": "Nhiều cơ hội học bổng, đồng hành dài hạn cho sinh viên vượt khó học giỏi",
+      "summary": "30 sinh viên Gia Lai đến từ các cơ sở giáo dục tại TP.HCM vừa được trao học bổng Quang Trung",
+      "summaryEn": "30 sinh viên Gia Lai đến từ các cơ sở giáo dục tại TP.HCM vừa được trao học bổng Quang Trung",
+      "href": "https://thanhnien.vn/nhieu-co-hoi-hoc-bong-dong-hanh-dai-han-cho-sinh-vien-vuot-kho-hoc-gioi-185261222140754836.htm",
+      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-ted-talks-2",
@@ -135,23 +152,6 @@
       "summary": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
       "summaryEn": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
       "href": "https://www.ted.com/podcasts",
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
-      "titleEn": "Đại học Trung Quốc mở 'lối vào' Google Scholar, Wikipedia",
-      "summary": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt",
-      "summaryEn": "Sinh viên, giảng viên một số trường được phép tìm tài liệu nước ngoài trên Google Scholar, Wikipedia... qua một cổng truy cập đặc biệt",
-      "href": "https://vnexpress.net/dai-hoc-trung-quoc-mo-loi-vao-google-scholar-wikipedia-5158203.html",
       "publishedAt": "2026-12-20"
     },
     {
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
+      "titleEn": "Dừng chương trình bác sĩ Việt-Đức, 79 sinh viên còn cơ hội cuối",
+      "summary": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
+      "summaryEn": "79 sinh viên chương trình y khoa Việt-Đức của trường Đại học Y khoa Phạm Ngọc Thạch chưa đủ điều kiện sang Đức thực hành, trong khi chỉ còn một cơ hội cuối",
+      "href": "https://vnexpress.net/dung-chuong-trinh-bac-si-viet-duc-79-sinh-vien-con-co-hoi-cuoi-5158552.html",
+      "publishedAt": "2026-12-21"
+    },
+    {
       "id": "ext-dantri-edu-3",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
-      "titleEn": "Lý do 79 sinh viên Trường ĐH Y khoa Phạm Ngọc Thạch chưa thể sang Đức",
-      "summary": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
-      "summaryEn": "(Dân trí) - Còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng điều kiện sang Đức thực hành năm cuối khi chương trình liên kết đột ngột chấm dứt",
-      "href": "https://dantri.com.vn/giao-duc/ly-do-79-sinh-vien-truong-dh-y-khoa-pham-ngoc-thach-chua-the-sang-duc-20261221134957781.htm",
-      "publishedAt": "2026-12-21"
+      "title": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
+      "titleEn": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
+      "summary": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
+      "summaryEn": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
+      "href": "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm",
+      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -198,12 +215,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Sinh viên tốt nghiệp gửi hơn 100 hồ sơ để tìm chỗ thực tập thời AI",
-      "titleEn": "Sinh viên tốt nghiệp gửi hơn 100 hồ sơ để tìm chỗ thực tập thời AI",
-      "summary": "Từ gửi cả trăm hồ sơ mới tìm được nơi thực tập đến những lúng túng khi lần đầu làm việc thực tế, người trẻ đối mặt với không ít rào cản khi bước chân vào thị trường lao động kỷ",
-      "summaryEn": "Từ gửi cả trăm hồ sơ mới tìm được nơi thực tập đến những lúng túng khi lần đầu làm việc thực tế, người trẻ đối mặt với không ít rào cản khi bước chân vào thị trường lao động kỷ",
-      "href": "https://thanhnien.vn/sinh-vien-tot-nghiep-gui-hon-100-ho-so-de-tim-cho-thuc-tap-thoi-ai-185261221095739771.htm",
-      "publishedAt": "2026-12-21"
+      "title": "Giáo viên nói gì về đề kiểm tra học kỳ môn toán lớp 9, 12 của TP.HCM?",
+      "titleEn": "Giáo viên nói gì về đề kiểm tra học kỳ môn toán lớp 9, 12 của TP.HCM?",
+      "summary": "Nhận xét về đề kiểm tra môn toán lớp 9 và lớp 12 của Sở GD-ĐT TP.HCM, các giáo viên cho rằng đề kiểm tra có cấu trúc phù hợp, có khả năng phân loại học sinh. Tuy nhiên, nếu không",
+      "summaryEn": "Nhận xét về đề kiểm tra môn toán lớp 9 và lớp 12 của Sở GD-ĐT TP.HCM, các giáo viên cho rằng đề kiểm tra có cấu trúc phù hợp, có khả năng phân loại học sinh. Tuy nhiên, nếu không",
+      "href": "https://thanhnien.vn/giao-vien-noi-gi-ve-de-kiem-tra-hoc-ky-mon-toan-lop-9-12-cua-tphcm-185261222120500593.htm",
+      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-ted-talks-3",
@@ -221,23 +238,6 @@
       "summaryEn": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores",
       "href": "http://go.ted.com/charlesduhigg",
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đề xuất chi 7.800 tỷ đồng đào tạo nhân lực công nghệ, kinh tế biển",
-      "titleEn": "Đề xuất chi 7.800 tỷ đồng đào tạo nhân lực công nghệ, kinh tế biển",
-      "summary": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
-      "summaryEn": "Đặt mục tiêu đào tạo 55.000 cử nhân, kỹ sư và khoảng 15.000 thạc sĩ, tiến sĩ về công nghệ, kỹ thuật, kinh tế biển, Bộ Giáo dục và Đào tạo tính toán cần 7.800 tỷ đồng",
-      "href": "https://vnexpress.net/de-xuat-chi-7-800-ty-dong-dao-tao-nhan-luc-cong-nghe-kinh-te-bien-5157891.html",
-      "publishedAt": "2026-12-20"
     },
     {
       "id": "ext-ted-blog-3",
