@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-23T01:13:22+07:00",
+  "updatedAt": "2026-12-23T06:29:07+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
+      "titleEn": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
+      "summary": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không",
+      "summaryEn": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không",
+      "href": "https://vnexpress.net/giao-su-viet-nhan-giai-thuong-danh-gia-nganh-vien-thong-5158468.html",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "AI thay đổi diện mạo lớp học Việt Nam ra sao?",
+      "titleEn": "AI thay đổi diện mạo lớp học Việt Nam ra sao?",
+      "summary": "Ra mắt từ cuối năm 2021, ChatGPT đã mở đường cho xu hướng ứng dụng trí tuệ nhân tạo (AI) trong mọi mặt của đời sống giáo dục VN, nhất là ở bậc phổ thông",
+      "summaryEn": "Ra mắt từ cuối năm 2021, ChatGPT đã mở đường cho xu hướng ứng dụng trí tuệ nhân tạo (AI) trong mọi mặt của đời sống giáo dục VN, nhất là ở bậc phổ thông",
+      "href": "https://thanhnien.vn/ai-thay-doi-dien-mao-lop-hoc-viet-nam-ra-sao-18526122222041783.htm",
+      "publishedAt": "2026-12-23"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -16,23 +50,6 @@
       "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
       "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
       "href": "http://go.ted.com/markrober",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
-      "titleEn": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
-      "summary": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
-      "summaryEn": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
-      "href": "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html",
       "publishedAt": "2026-12-22"
     },
     {
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Đại học Trung Quốc muốn tước bằng nếu cựu sinh viên dính án hình sự",
-      "titleEn": "Đại học Trung Quốc muốn tước bằng nếu cựu sinh viên dính án hình sự",
-      "summary": "Đề xuất mới của Đại học Trung văn Hồng Kông (Trung Quốc) đang dấy lên nhiều tranh cãi về thẩm quyền của trường với các hành vi sai phạm xảy ra sau khi người học đã tốt nghiệp",
-      "summaryEn": "Đề xuất mới của Đại học Trung văn Hồng Kông (Trung Quốc) đang dấy lên nhiều tranh cãi về thẩm quyền của trường với các hành vi sai phạm xảy ra sau khi người học đã tốt nghiệp",
-      "href": "https://thanhnien.vn/dai-hoc-trung-quoc-muon-tuoc-bang-neu-cuu-sinh-vien-dinh-an-hinh-su-185261222182705017.htm",
-      "publishedAt": "2026-12-22"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -85,6 +85,40 @@
       "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
       "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
+      "titleEn": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
+      "summary": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
+      "summaryEn": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
+      "href": "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
+      "titleEn": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
+      "summary": "Dù có những mặt tích cực nhưng theo đại diện các trường ĐH, Nghị định 116 quy định chính sách hỗ trợ tiền đóng học phí, sinh hoạt phí với sinh viên sư phạm còn nhiều vấn đề cần",
+      "summaryEn": "Dù có những mặt tích cực nhưng theo đại diện các trường ĐH, Nghị định 116 quy định chính sách hỗ trợ tiền đóng học phí, sinh hoạt phí với sinh viên sư phạm còn nhiều vấn đề cần",
+      "href": "https://thanhnien.vn/can-co-che-giam-sat-sinh-vien-su-pham-sau-tot-nghiep-185261222220038811.htm",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-ted-talks-2",
@@ -104,23 +138,6 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
-      "titleEn": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
-      "summary": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
-      "summaryEn": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
-      "href": "https://vnexpress.net/pgs-dai-hoc-quoc-gia-singapore-tieng-anh-va-ban-gioi-giup-doi-doi-5158933.html",
-      "publishedAt": "2026-12-22"
-    },
-    {
       "id": "ext-dantri-edu-2",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -135,23 +152,6 @@
       "summary": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
       "summaryEn": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
       "href": "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Lịch nghỉ Tết Nguyên đán 2027: Sinh viên 1 trường được về nhà đón tết 44 ngày",
-      "titleEn": "Lịch nghỉ Tết Nguyên đán 2027: Sinh viên 1 trường được về nhà đón tết 44 ngày",
-      "summary": "Sinh viên một trường đại học được về nhà đón Tết Nguyên đán 2027 tới 44 ngày, nhiều nhất trong số các trường đến thời điểm hiện nay",
-      "summaryEn": "Sinh viên một trường đại học được về nhà đón Tết Nguyên đán 2027 tới 44 ngày, nhiều nhất trong số các trường đến thời điểm hiện nay",
-      "href": "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-sinh-vien-1-truong-duoc-ve-nha-don-tet-44-ngay-185261222191926849.htm",
       "publishedAt": "2026-12-22"
     },
     {
@@ -172,6 +172,40 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
+      "titleEn": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
+      "summary": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
+      "summaryEn": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
+      "href": "https://vnexpress.net/pgs-dai-hoc-quoc-gia-singapore-tieng-anh-va-ban-gioi-giup-doi-doi-5158933.html",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Bất cập chính sách hỗ trợ sinh viên sư phạm",
+      "titleEn": "Bất cập chính sách hỗ trợ sinh viên sư phạm",
+      "summary": "Sau hơn 6 năm triển khai chính sách hỗ trợ học phí và chi phí sinh hoạt cho sinh viên sư phạm (Nghị định 116/2020), báo cáo của Bộ GD-ĐT cho thấy hơn 268.800 lượt sinh viên sư",
+      "summaryEn": "Sau hơn 6 năm triển khai chính sách hỗ trợ học phí và chi phí sinh hoạt cho sinh viên sư phạm (Nghị định 116/2020), báo cáo của Bộ GD-ĐT cho thấy hơn 268.800 lượt sinh viên sư",
+      "href": "https://thanhnien.vn/bat-cap-chinh-sach-ho-tro-sinh-vien-su-pham-185261222214121251.htm",
+      "publishedAt": "2026-12-23"
+    },
+    {
       "id": "ext-ted-talks-3",
       "sourceId": "ted-talks",
       "kind": "extended",
@@ -189,23 +223,6 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Băn khoăn học bổng STEM không xét môn Tin",
-      "titleEn": "Băn khoăn học bổng STEM không xét môn Tin",
-      "summary": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
-      "summaryEn": "Học bổng theo Nghị định 179 dành cho sinh viên công nghệ, kỹ thuật nhưng không xét điểm môn Tin học gây băn khoăn, Bộ Giáo dục và Đào tạo cho biết sẽ nghiên cứu",
-      "href": "https://vnexpress.net/ban-khoan-hoc-bong-stem-khong-xet-mon-tin-5158729.html",
-      "publishedAt": "2026-12-22"
-    },
-    {
       "id": "ext-dantri-edu-3",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -220,23 +237,6 @@
       "summary": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
       "summaryEn": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
       "href": "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
-      "titleEn": "Đẩy mạnh nghiên cứu ngôn ngữ học ứng dụng gắn với trí tuệ nhân tạo",
-      "summary": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
-      "summaryEn": "Sáng 22.12, Hội Ngôn ngữ học TP.HCM tổ chức Đại hội đại biểu lần thứ I nhiệm kỳ 2026-2031. Đại hội xác định các nhiệm vụ trọng tâm gồm phát triển nguồn ngữ liệu tiếng Việt, ứng",
-      "href": "https://thanhnien.vn/day-manh-nghien-cuu-ngon-ngu-hoc-ung-dung-gan-voi-tri-tue-nhan-tao-185261222170555333.htm",
       "publishedAt": "2026-12-22"
     },
     {
