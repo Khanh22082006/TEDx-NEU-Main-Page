@@ -3,22 +3,22 @@
     "pageUrl": "https://www.facebook.com/tedxneu",
     "pageId": "100091908103987",
     "pageName": "TEDx NEU",
-    "followersText": "15.024 người theo dõi · 2.646 người đang nói về điều này",
-    "followersCount": 15024,
-    "scrapedAtUtc": "2026-12-22T03:27:14Z",
+    "followersText": "15.028 người theo dõi · 2.610 người đang nói về điều này",
+    "followersCount": 15028,
+    "scrapedAtUtc": "2026-12-22T14:27:43Z",
     "dateRange": {
       "earliestDate": "2022-10-24",
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-22",
       "earliestVn": "2023-04-20 19:59:55",
-      "latestVn": "2026-12-21 20:00:13"
+      "latestVn": "2026-12-22 20:38:33"
     },
-    "totalPosts": 375,
-    "rawTotalPosts": 399,
+    "totalPosts": 376,
+    "rawTotalPosts": 400,
     "excludedHtttCount": 22,
     "excludedOutlierCount": 2,
     "accessSummary": {
-      "vi": "Tổng hợp 375 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 350 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến.",
-      "en": "Aggregated 375 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 350 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts."
+      "vi": "Tổng hợp 376 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 351 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến.",
+      "en": "Aggregated 376 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 351 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts."
     },
     "accessLimits": {
       "vi": "Mốc bắt đầu toàn trang từ 24/10/2022 (riêng Fanpage TEDx NEU từ 20/04/2023).",
@@ -26,21 +26,21 @@
     }
   },
   "overviewStats": {
-    "totalPosts": 375,
-    "totalReactions": 76489,
-    "totalComments": 22276,
+    "totalPosts": 376,
+    "totalReactions": 76531,
+    "totalComments": 22289,
     "totalShares": 7677,
-    "totalEngagement": 106442,
-    "avgEngagementPerPost": 283.85,
-    "medianEngagement": 215.0,
+    "totalEngagement": 106497,
+    "avgEngagementPerPost": 283.24,
+    "medianEngagement": 214.0,
     "videoPostCount": 51,
     "totalVideoViews": 206197,
     "totalPlayCount": 568097,
     "reactionBreakdown": {
-      "love": 39206,
-      "like": 32479,
+      "love": 39230,
+      "like": 32492,
       "wow": 2219,
-      "care": 2139,
+      "care": 2144,
       "sad": 346,
       "haha": 100
     },
@@ -83,12 +83,12 @@
       },
       {
         "year": 2026,
-        "posts": 76,
-        "reactions": 9858,
-        "comments": 4461,
+        "posts": 77,
+        "reactions": 9900,
+        "comments": 4474,
         "shares": 1117,
-        "engagement": 15436,
-        "avgEngagement": 203.11
+        "engagement": 15491,
+        "avgEngagement": 201.18
       }
     ],
     "byEventYear": [
@@ -170,12 +170,12 @@
           "vi": "05/26–nay",
           "en": "05/26–Now"
         },
-        "posts": 70,
-        "reactions": 9470,
-        "comments": 4429,
+        "posts": 71,
+        "reactions": 9512,
+        "comments": 4442,
         "shares": 1103,
-        "engagement": 15002,
-        "avgEngagement": 214.31
+        "engagement": 15057,
+        "avgEngagement": 212.07
       }
     ],
     "byPhase": [
@@ -237,29 +237,29 @@
           "vi": "26/7/2026 – nay (Bộ nhận diện chính APORIA & RẠN)",
           "en": "26 Jul 2026 – Present (Main Identity: APORIA & RẠN)"
         },
-        "posts": 53,
-        "reactions": 7476,
-        "comments": 3732,
+        "posts": 54,
+        "reactions": 7518,
+        "comments": 3745,
         "shares": 837,
-        "engagement": 12045,
-        "avgEngagement": 227.26
+        "engagement": 12100,
+        "avgEngagement": 224.07
       }
     ],
     "byMediaType": [
       {
         "mediaType": "Photo",
         "posts": 171,
-        "sharePct": 45.6,
-        "engagement": 58186,
-        "avgEngagement": 340.27,
+        "sharePct": 45.5,
+        "engagement": 58215,
+        "avgEngagement": 340.44,
         "videoViews": null
       },
       {
         "mediaType": "Album",
-        "posts": 151,
-        "sharePct": 40.3,
-        "engagement": 32012,
-        "avgEngagement": 212.0,
+        "posts": 152,
+        "sharePct": 40.4,
+        "engagement": 32038,
+        "avgEngagement": 210.78,
         "videoViews": null
       },
       {
@@ -339,14 +339,14 @@
       {
         "month": "2026-11",
         "posts": 10,
-        "engagement": 2386,
-        "avgEngagement": 238.6
+        "engagement": 2388,
+        "avgEngagement": 238.8
       },
       {
         "month": "2026-12",
-        "posts": 26,
-        "engagement": 3447,
-        "avgEngagement": 132.58
+        "posts": 27,
+        "engagement": 3500,
+        "avgEngagement": 129.63
       }
     ],
     "monthlySeason5": [
@@ -389,14 +389,14 @@
       {
         "month": "2026-11",
         "posts": 10,
-        "engagement": 2386,
-        "avgEngagement": 238.6
+        "engagement": 2388,
+        "avgEngagement": 238.8
       },
       {
         "month": "2026-12",
-        "posts": 26,
-        "engagement": 3447,
-        "avgEngagement": 132.58
+        "posts": 27,
+        "engagement": 3500,
+        "avgEngagement": 129.63
       }
     ],
     "recruitmentCombined2026": {
@@ -419,32 +419,32 @@
         "en": "Normalized (Excl. HTTT & Outliers)"
       },
       "scopeSummary": {
-        "vi": "Tổng hợp 375 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 350 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến.",
-        "en": "Aggregated 375 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 350 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts."
+        "vi": "Tổng hợp 376 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 351 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến.",
+        "en": "Aggregated 376 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 351 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts."
       },
       "counts": {
-        "totalPosts": 375,
+        "totalPosts": 376,
         "year1Posts": 25,
-        "tedxPosts": 350,
+        "tedxPosts": 351,
         "excludedHttt": 22,
         "excludedOutliers": 2
       },
       "overviewStats": {
-        "totalPosts": 375,
-        "totalReactions": 76489,
-        "totalComments": 22276,
+        "totalPosts": 376,
+        "totalReactions": 76531,
+        "totalComments": 22289,
         "totalShares": 7677,
-        "totalEngagement": 106442,
-        "avgEngagementPerPost": 283.85,
-        "medianEngagement": 215.0,
+        "totalEngagement": 106497,
+        "avgEngagementPerPost": 283.24,
+        "medianEngagement": 214.0,
         "videoPostCount": 51,
         "totalVideoViews": 206197,
         "totalPlayCount": 568097,
         "reactionBreakdown": {
-          "love": 39206,
-          "like": 32479,
+          "love": 39230,
+          "like": 32492,
           "wow": 2219,
-          "care": 2139,
+          "care": 2144,
           "sad": 346,
           "haha": 100
         },
@@ -487,12 +487,12 @@
           },
           {
             "year": 2026,
-            "posts": 76,
-            "reactions": 9858,
-            "comments": 4461,
+            "posts": 77,
+            "reactions": 9900,
+            "comments": 4474,
             "shares": 1117,
-            "engagement": 15436,
-            "avgEngagement": 203.11
+            "engagement": 15491,
+            "avgEngagement": 201.18
           }
         ],
         "byEventYear": [
@@ -574,12 +574,12 @@
               "vi": "05/26–nay",
               "en": "05/26–Now"
             },
-            "posts": 70,
-            "reactions": 9470,
-            "comments": 4429,
+            "posts": 71,
+            "reactions": 9512,
+            "comments": 4442,
             "shares": 1103,
-            "engagement": 15002,
-            "avgEngagement": 214.31
+            "engagement": 15057,
+            "avgEngagement": 212.07
           }
         ],
         "byPhase": [
@@ -641,29 +641,29 @@
               "vi": "26/7/2026 – nay (Bộ nhận diện chính APORIA & RẠN)",
               "en": "26 Jul 2026 – Present (Main Identity: APORIA & RẠN)"
             },
-            "posts": 53,
-            "reactions": 7476,
-            "comments": 3732,
+            "posts": 54,
+            "reactions": 7518,
+            "comments": 3745,
             "shares": 837,
-            "engagement": 12045,
-            "avgEngagement": 227.26
+            "engagement": 12100,
+            "avgEngagement": 224.07
           }
         ],
         "byMediaType": [
           {
             "mediaType": "Photo",
             "posts": 171,
-            "sharePct": 45.6,
-            "engagement": 58186,
-            "avgEngagement": 340.27,
+            "sharePct": 45.5,
+            "engagement": 58215,
+            "avgEngagement": 340.44,
             "videoViews": null
           },
           {
             "mediaType": "Album",
-            "posts": 151,
-            "sharePct": 40.3,
-            "engagement": 32012,
-            "avgEngagement": 212.0,
+            "posts": 152,
+            "sharePct": 40.4,
+            "engagement": 32038,
+            "avgEngagement": 210.78,
             "videoViews": null
           },
           {
@@ -743,14 +743,14 @@
           {
             "month": "2026-11",
             "posts": 10,
-            "engagement": 2386,
-            "avgEngagement": 238.6
+            "engagement": 2388,
+            "avgEngagement": 238.8
           },
           {
             "month": "2026-12",
-            "posts": 26,
-            "engagement": 3447,
-            "avgEngagement": 132.58
+            "posts": 27,
+            "engagement": 3500,
+            "avgEngagement": 129.63
           }
         ],
         "monthlySeason5": [
@@ -793,14 +793,14 @@
           {
             "month": "2026-11",
             "posts": 10,
-            "engagement": 2386,
-            "avgEngagement": 238.6
+            "engagement": 2388,
+            "avgEngagement": 238.8
           },
           {
             "month": "2026-12",
-            "posts": 26,
-            "engagement": 3447,
-            "avgEngagement": 132.58
+            "posts": 27,
+            "engagement": 3500,
+            "avgEngagement": 129.63
           }
         ],
         "recruitmentCombined2026": {
@@ -822,13 +822,13 @@
         "en": "All TEDx NEU & Ecosystem"
       },
       "scopeSummary": {
-        "vi": "Tổng hợp 394 bài viết từ 2 nguồn (25 bài Năm 1 trên Hội Sinh viên NEU, 352 bài gốc TEDx NEU gồm 2 bài tương tác đột biến, và 17 bài HTTT thuộc hệ sinh thái TEDx); chỉ loại 5 bài HTTT thương mại bên ngoài.",
-        "en": "Aggregated 394 posts across both sources (25 Season 1 on Hoi Sinh Vien NEU, 352 core TEDx NEU posts incl. 2 outlier posts, and 17 TEDx-ecosystem HTTT posts); excludes only 5 external commercial HTTT posts."
+        "vi": "Tổng hợp 395 bài viết từ 2 nguồn (25 bài Năm 1 trên Hội Sinh viên NEU, 353 bài gốc TEDx NEU gồm 2 bài tương tác đột biến, và 17 bài HTTT thuộc hệ sinh thái TEDx); chỉ loại 5 bài HTTT thương mại bên ngoài.",
+        "en": "Aggregated 395 posts across both sources (25 Season 1 on Hoi Sinh Vien NEU, 353 core TEDx NEU posts incl. 2 outlier posts, and 17 TEDx-ecosystem HTTT posts); excludes only 5 external commercial HTTT posts."
       },
       "counts": {
-        "totalPosts": 394,
+        "totalPosts": 395,
         "year1Posts": 25,
-        "tedxCorePosts": 352,
+        "tedxCorePosts": 353,
         "ecosystemHtttPosts": 17,
         "outlierPosts": 2,
         "excludedCommercialHttt": 5
@@ -836,7 +836,7 @@
       "deltaFromNormalized": {
         "posts": 19,
         "engagement": 8704,
-        "avgEngagementPerPost": 8.4,
+        "avgEngagementPerPost": 8.41,
         "medianEngagement": -9.0,
         "reactions": 8140,
         "comments": 324,
@@ -848,22 +848,22 @@
         "sad": 2067
       },
       "overviewStats": {
-        "totalPosts": 394,
-        "totalReactions": 84629,
-        "totalComments": 22600,
+        "totalPosts": 395,
+        "totalReactions": 84671,
+        "totalComments": 22613,
         "totalShares": 7917,
-        "totalEngagement": 115146,
-        "avgEngagementPerPost": 292.25,
-        "medianEngagement": 206.0,
+        "totalEngagement": 115201,
+        "avgEngagementPerPost": 291.65,
+        "medianEngagement": 205.0,
         "videoPostCount": 51,
         "totalVideoViews": 206197,
         "totalPlayCount": 568097,
         "reactionBreakdown": {
-          "love": 40202,
-          "like": 36001,
+          "love": 40226,
+          "like": 36014,
           "sad": 2413,
           "wow": 2257,
-          "care": 2227,
+          "care": 2232,
           "haha": 1520,
           "angry": 9
         },
@@ -906,12 +906,12 @@
           },
           {
             "year": 2026,
-            "posts": 78,
-            "reactions": 9932,
-            "comments": 4483,
+            "posts": 79,
+            "reactions": 9974,
+            "comments": 4496,
             "shares": 1121,
-            "engagement": 15536,
-            "avgEngagement": 199.18
+            "engagement": 15591,
+            "avgEngagement": 197.35
           }
         ],
         "byEventYear": [
@@ -993,12 +993,12 @@
               "vi": "05/26–nay",
               "en": "05/26–Now"
             },
-            "posts": 70,
-            "reactions": 9470,
-            "comments": 4429,
+            "posts": 71,
+            "reactions": 9512,
+            "comments": 4442,
             "shares": 1103,
-            "engagement": 15002,
-            "avgEngagement": 214.31
+            "engagement": 15057,
+            "avgEngagement": 212.07
           }
         ],
         "byPhase": [
@@ -1060,29 +1060,29 @@
               "vi": "26/7/2026 – nay (Bộ nhận diện chính APORIA & RẠN)",
               "en": "26 Jul 2026 – Present (Main Identity: APORIA & RẠN)"
             },
-            "posts": 53,
-            "reactions": 7476,
-            "comments": 3732,
+            "posts": 54,
+            "reactions": 7518,
+            "comments": 3745,
             "shares": 837,
-            "engagement": 12045,
-            "avgEngagement": 227.26
+            "engagement": 12100,
+            "avgEngagement": 224.07
           }
         ],
         "byMediaType": [
           {
             "mediaType": "Photo",
             "posts": 188,
-            "sharePct": 47.7,
-            "engagement": 61112,
-            "avgEngagement": 325.06,
+            "sharePct": 47.6,
+            "engagement": 61141,
+            "avgEngagement": 325.22,
             "videoViews": null
           },
           {
             "mediaType": "Album",
-            "posts": 152,
-            "sharePct": 38.6,
-            "engagement": 32052,
-            "avgEngagement": 210.87,
+            "posts": 153,
+            "sharePct": 38.7,
+            "engagement": 32078,
+            "avgEngagement": 209.66,
             "videoViews": null
           },
           {
@@ -1162,14 +1162,14 @@
           {
             "month": "2026-11",
             "posts": 10,
-            "engagement": 2386,
-            "avgEngagement": 238.6
+            "engagement": 2388,
+            "avgEngagement": 238.8
           },
           {
             "month": "2026-12",
-            "posts": 26,
-            "engagement": 3447,
-            "avgEngagement": 132.58
+            "posts": 27,
+            "engagement": 3500,
+            "avgEngagement": 129.63
           }
         ],
         "monthlySeason5": [
@@ -1212,14 +1212,14 @@
           {
             "month": "2026-11",
             "posts": 10,
-            "engagement": 2386,
-            "avgEngagement": 238.6
+            "engagement": 2388,
+            "avgEngagement": 238.8
           },
           {
             "month": "2026-12",
-            "posts": 26,
-            "engagement": 3447,
-            "avgEngagement": 132.58
+            "posts": 27,
+            "engagement": 3500,
+            "avgEngagement": 129.63
           }
         ],
         "recruitmentCombined2026": {
@@ -1391,8 +1391,8 @@
     {
       "id": "ms-main-2026-07-26-onward",
       "dateLabel": {
-        "vi": "26/07/2026 – 21/12/2026",
-        "en": "Jul 26 – Dec 21, 2026"
+        "vi": "26/07/2026 – 22/12/2026",
+        "en": "Jul 26 – Dec 22, 2026"
       },
       "phaseKey": "main_identity_2026_07_26_onward",
       "title": {
@@ -1400,16 +1400,16 @@
         "en": "2026 Main Identity Phase: From APORIA – Grace Amidst Rift to \"RẠN\" Exhibition"
       },
       "summary": {
-        "vi": "Sau khoảng lặng 1 tháng (26/06–25/07 có 0 bài), 53 bài từ 26/07 đến 21/12 đạt 12.045 tương tác nội dung sáng tạo (TB 227,3/bài — cao nhất toàn mùa 2026), dẫn dắt qua công bố Theme APORIA (21/08), Ariadne Thread, Ideabox và Triển lãm \"RẠN\" (23–26/11).",
-        "en": "Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 53 posts from Jul 26 to Dec 21 generated 12,045 creative engagements (averaging 227.3/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and \"RẠN\" Exhibition (Nov 23–26)."
+        "vi": "Sau khoảng lặng 1 tháng (26/06–25/07 có 0 bài), 54 bài từ 26/07 đến 22/12 đạt 12.100 tương tác nội dung sáng tạo (TB 224,1/bài — cao nhất toàn mùa 2026), dẫn dắt qua công bố Theme APORIA (21/08), Ariadne Thread, Ideabox và Triển lãm \"RẠN\" (23–26/11).",
+        "en": "Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 54 posts from Jul 26 to Dec 22 generated 12,100 creative engagements (averaging 224.1/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and \"RẠN\" Exhibition (Nov 23–26)."
       },
       "stats": {
-        "posts": 53,
-        "reactions": 7476,
-        "comments": 3732,
+        "posts": 54,
+        "reactions": 7518,
+        "comments": 3745,
         "shares": 837,
-        "engagement": 12045,
-        "avgEngagement": 227.26
+        "engagement": 12100,
+        "avgEngagement": 224.07
       },
       "anchorPost": {
         "postId": "1012398475167080",
