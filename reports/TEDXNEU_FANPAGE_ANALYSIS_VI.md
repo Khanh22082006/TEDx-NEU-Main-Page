@@ -1,7 +1,7 @@
 # Báo cáo Phân tích Chuyên sâu Fanpage TEDx NEU (Tiếng Việt)
 
 - **Nguồn dữ liệu**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Chỉ số trang tại thời điểm cào (`2026-12-23T14:08:21Z`)**: `15.025 người theo dõi · 2.223 người đang nói về điều này`
+- **Chỉ số trang tại thời điểm cào (`2026-12-23T20:03:45Z`)**: `15.026 người theo dõi · 2.345 người đang nói về điều này`
 - **Phạm vi thời gian công khai thu thập được**: `2023-04-20 19:59:55` → `2026-12-23 20:00:04` (`UTC+7`)
 - **Tổng số bài đưa vào thống kê**: **378** bài viết (từ 402 bài công khai thu thập từ `116` lô GraphQL, `0` trùng lặp; loại trừ `2` bài ngoại lệ tương tác đột biến)
 - **Phương thức & giới hạn truy cập**: Tổng hợp 378 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 353 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến. Mốc bắt đầu toàn trang từ 24/10/2022 (riêng Fanpage TEDx NEU từ 20/04/2023).
@@ -10,12 +10,12 @@
 | Chỉ số | Giá trị thực tế |
 |---|---:|
 | Tổng bài viết công khai (`24/10/2022 – 23/12/2026`) | **378** |
-| Tổng Reactions (Cảm xúc) | **76,617** |
-| Tổng Comments (Bình luận) | **22,328** |
+| Tổng Reactions (Cảm xúc) | **76,640** |
+| Tổng Comments (Bình luận) | **22,344** |
 | Tổng Shares (Chia sẻ) | **7,691** |
-| **Tổng tương tác (`Reactions + Comments + Shares`)** | **106,636** |
-| Tương tác trung bình / bài (`Avg`) | **282.11** |
-| Tương tác trung vị / bài (`Median`) | **213.5** |
+| **Tổng tương tác (`Reactions + Comments + Shares`)** | **106,675** |
+| Tương tác trung bình / bài (`Avg`) | **282.21** |
+| Tương tác trung vị / bài (`Median`) | **215.0** |
 | Tổng bài Video / Reels | **51** (`39` Video + `12` Reels) |
 | Tổng lượt xem Video (`video_view_count`) | **206,197** |
 | Tổng lượt phát Video (`play_count`) | **568,097** |
@@ -27,20 +27,20 @@
 | 2023 | 70 | 14,827 | 4,423 | 1,675 | **20,925** | 298.93 |
 | 2024 | 110 | 17,336 | 5,446 | 1,717 | **24,499** | 222.72 |
 | 2025 | 94 | 15,116 | 6,284 | 1,791 | **23,191** | 246.71 |
-| 2026 | 79 | 9,986 | 4,513 | 1,116 | **15,615** | 197.66 |
+| 2026 | 79 | 10,009 | 4,529 | 1,116 | **15,654** | 198.15 |
 
 ### Phân bổ theo Định dạng Nội dung (`media_type`)
 | Định dạng | Số bài | Tỷ trọng | Tổng tương tác | TB / bài | Ghi chú |
 |---|---:|---:|---:|---:|---|
-| Photo | 172 | 45.5% | 58,290 | 338.90 | Ảnh / Album / Văn bản |
-| Album | 153 | 40.5% | 32,102 | 209.82 | Ảnh / Album / Văn bản |
+| Photo | 172 | 45.5% | 58,300 | 338.95 | Ảnh / Album / Văn bản |
+| Album | 153 | 40.5% | 32,131 | 210.01 | Ảnh / Album / Văn bản |
 | Video | 39 | 10.3% | 13,441 | 344.64 | 175,909 video views |
 | Reel | 12 | 3.2% | 2,401 | 200.08 | 30,288 video views |
 | Text | 2 | 0.5% | 402 | 201.00 | Ảnh / Album / Văn bản |
 
 ### Phân bổ Cảm xúc (`reaction_breakdown`)
-- Yêu thích (`love`): **39,277** (51.3%)
-- Thích (`like`): **32,529** (42.5%)
+- Yêu thích (`love`): **39,296** (51.3%)
+- Thích (`like`): **32,533** (42.4%)
 - Buồn (`sad`): **346** | Thương thương (`care`): **2,146** | Haha: **100** | Wow: **2,219** | Phẫn nộ (`angry`): **0**
 
 ## 2. Cột mốc Lịch sử Đáng chú ý
@@ -50,15 +50,15 @@
 | **20/04/2023 – 09/05/2026** — Các năm trước: Xây dựng dấu ấn & cộng đồng (Năm 2 – Năm 4) | 280 | 69,049 | 246.60 | [`110300862043517`](https://www.facebook.com/tedxneu/posts/289914776692765:289914776692765) (2023-04-20, 249 tương tác) |
 | **10/05/2026** — Cột mốc đầu tiên mùa sự kiện 2026: Công bố chủ đề tuyển thành viên MetamorphiX | 2 | 492 | 246.00 | [`924660887274173`](https://www.facebook.com/tedxneu/posts/924660887274173:1507018887570878) (2026-05-10, 393 tương tác) |
 | **10/05/2026 – 25/06/2026** — Bộ nhận diện Tuyển thành viên: MetamorphiX (17 bài gồm ngày mở màn) | 17 | 2,956 | 173.88 | [`964130139993914`](https://www.facebook.com/tedxneu/posts/pfbid02DvXY2bEGhQtQFsEe3K3bGZ5dj7iM8bfb1euREraetuVy1xvxGxsBp3xFTZm5UCmfl) (2026-06-25, 393 tương tác) |
-| **26/07/2026 – 23/12/2026** — Bộ nhận diện chính 2026: Từ APORIA – Grace Amidst Rift tới Triển lãm "RẠN" | 56 | 12,225 | 218.30 | [`1012398475167080`](https://www.facebook.com/tedxneu/posts/1012398475167080:2830869250627764) (2026-08-21, 924 tương tác) |
+| **26/07/2026 – 23/12/2026** — Bộ nhận diện chính 2026: Từ APORIA – Grace Amidst Rift tới Triển lãm "RẠN" | 56 | 12,264 | 219.00 | [`1012398475167080`](https://www.facebook.com/tedxneu/posts/1012398475167080:2830869250627764) (2026-08-21, 924 tương tác) |
 
 - **Năm 1 • 2022 (Hội Sinh viên NEU)** (Năm thứ nhất: Khởi phát mùa đầu tiên 'Dauntless – Ready to take off'): Mùa sự kiện đầu tiên của TEDx NEU được đăng tải tạm thời trên Fanpage Hội Sinh viên NEU (24/10 – 24/11/2022), đặt nền móng cộng đồng với 4 diễn giả Á hậu Phương Nga, TS. Nguyễn Bích Ngọc, Doanh nhân Minh Beta và MC Thùy Minh.
 - **20/04/2023 – 09/05/2026** (Các năm trước: Xây dựng dấu ấn & cộng đồng (Năm 2 – Năm 4)): Hành trình xây dựng bản sắc TEDx NEU với dấu ấn thị giác và bộ nhận diện đặc trưng qua các mùa sự kiện 2023–2025, để lại ấn tượng sâu sắc trong cộng đồng qua Triển lãm "VANG", RESONANCE, Podcast "Zooming In The Z" và chuỗi Speaker Revealed.
 - **10/05/2026** (Cột mốc đầu tiên mùa sự kiện 2026: Công bố chủ đề tuyển thành viên MetamorphiX): Mở màn năm sự kiện 2026 bằng 2 bài viết cùng ngày 10/05/2026 (tổng 492 tương tác), chuyển dịch từ việc làm dấu ấn các mùa trước sang chiến dịch tuyển thành viên có hệ thống nhận diện riêng.
 - **10/05/2026 – 25/06/2026** (Bộ nhận diện Tuyển thành viên: MetamorphiX (17 bài gồm ngày mở màn)): Trong khung 10/05 – 25/06/2026 có 17 bài (2 bài mở màn ngày 10/5 + 15 bài triển khai từ 11/5–25/6), đạt 2.956 tương tác nội dung phi thông báo qua hành trình Executive Team và Recap First Meeting (25/06).
-- **26/07/2026 – 23/12/2026** (Bộ nhận diện chính 2026: Từ APORIA – Grace Amidst Rift tới Triển lãm "RẠN"): Sau khoảng lặng 1 tháng (26/06–25/07 có 0 bài), 56 bài từ 26/07 đến 23/12 đạt 12.225 tương tác nội dung sáng tạo (TB 218,3/bài — cao nhất toàn mùa 2026), dẫn dắt qua công bố Theme APORIA (21/08), Ariadne Thread, Ideabox và Triển lãm "RẠN" (23–26/11).
+- **26/07/2026 – 23/12/2026** (Bộ nhận diện chính 2026: Từ APORIA – Grace Amidst Rift tới Triển lãm "RẠN"): Sau khoảng lặng 1 tháng (26/06–25/07 có 0 bài), 56 bài từ 26/07 đến 23/12 đạt 12.264 tương tác nội dung sáng tạo (TB 219,0/bài — cao nhất toàn mùa 2026), dẫn dắt qua công bố Theme APORIA (21/08), Ariadne Thread, Ideabox và Triển lãm "RẠN" (23–26/11).
 
-> **Phân tích chuyển dịch mùa 2026**: Giai đoạn chuẩn bị giữa mùa (`26/06 – 25/07/2026`) ghi nhận **0** bài viết, tạo bước đệm trước khi bùng nổ ở giai đoạn **Bộ nhận diện chính `26/07/2026 – 23/12/2026`** với **56** bài đạt trung bình **218.30 tương tác/bài** — cao gần gấp đôi đợt tuyển thành viên sau ngày mở màn (`164.27`/bài) và vượt trội mức trung bình nhiều năm (`246.60`/bài).
+> **Phân tích chuyển dịch mùa 2026**: Giai đoạn chuẩn bị giữa mùa (`26/06 – 25/07/2026`) ghi nhận **0** bài viết, tạo bước đệm trước khi bùng nổ ở giai đoạn **Bộ nhận diện chính `26/07/2026 – 23/12/2026`** với **56** bài đạt trung bình **219.00 tương tác/bài** — cao gần gấp đôi đợt tuyển thành viên sau ngày mở màn (`164.27`/bài) và vượt trội mức trung bình nhiều năm (`246.60`/bài).
 
 ## 3. Nội dung Đặc sắc Giai đoạn Hoạt động Chính thức (`26/07/2026 – nay`, Spotlight 1+4)
 > Tuyển chọn các bài viết sáng tạo & chủ đề tiêu biểu trong giai đoạn nhận diện chính (`26/07/2026 – nay`), loại trừ các bài thông báo hành chính, tuyển dụng, tài trợ và tưởng niệm.
@@ -69,7 +69,7 @@
 - **Lý do nổi bật**: Đạt 924 tương tác (486 cảm xúc, 291 bình luận, 147 chia sẻ) — bài viết định hình toàn bộ thế giới quan APORIA và Triển lãm "RẠN".
 
 ### 2. Creative Album: Ariadne Thread (TEDx NEU 2026) (`2026-08-29`)
-- **Phân loại**: Album sáng tạo • 26/7–nay | **ID**: `1019255874481340` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0nTTcj3AEpf8yDfkJtaWAuiAGKfsWCAQHVHH5f8Qd4HNzwEwEmxEeXZkKv8grCwv4l)
+- **Phân loại**: Album sáng tạo • 26/7–nay | **ID**: `1019255874481340` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0nmG8zYThphzcb7WDmREDgLRhrQrE2Majz9v7ts6UGMipccWThfiZ2Cc2snBQfvrJl)
 - **Chỉ số thực tế**: **598** tổng tương tác (`338` reactions, `211` bình luận, `49` chia sẻ)
 - **Lý do nổi bật**: Đạt 598 tương tác (338 cảm xúc, 211 bình luận), kết nối mạch kể chuyện thị giác dẫn lối vào mê cung nhận thức của APORIA.
 
