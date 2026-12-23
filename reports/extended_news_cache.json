@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:29:07+07:00",
+  "updatedAt": "2026-12-23T10:34:40+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
-      "titleEn": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
-      "summary": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không",
-      "summaryEn": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không",
-      "href": "https://vnexpress.net/giao-su-viet-nhan-giai-thuong-danh-gia-nganh-vien-thong-5158468.html",
+      "title": "Bộ GD-ĐT: Thi lớp 10 chuyên không chỉ tìm học sinh giỏi một môn",
+      "titleEn": "Bộ GD-ĐT: Thi lớp 10 chuyên không chỉ tìm học sinh giỏi một môn",
+      "summary": "Ngoài kiến thức môn chuyên, học sinh cần nền tảng tư duy, lập luận, giải quyết vấn đề, nên Bộ GD-ĐT dự kiến đưa phần đọc hiểu, chiếm 45-50% vào bài thi lớp 10 chuyên",
+      "summaryEn": "Ngoài kiến thức môn chuyên, học sinh cần nền tảng tư duy, lập luận, giải quyết vấn đề, nên Bộ GD-ĐT dự kiến đưa phần đọc hiểu, chiếm 45-50% vào bài thi lớp 10 chuyên",
+      "href": "https://vnexpress.net/bo-giao-duc-noi-gi-ve-de-xuat-thay-doi-cau-truc-de-thi-lop-10-chuyen-5159138.html",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Thêm trường học ở TPHCM cho sinh viên về quê đón Tết Nguyên đán đến 37 ngày",
+      "titleEn": "Thêm trường học ở TPHCM cho sinh viên về quê đón Tết Nguyên đán đến 37 ngày",
+      "summary": "(Dân trí) - Một số trường điều chỉnh kế hoạch dạy và học dịp Tết Nguyên đán Đinh Mùi 2027 giúp sinh viên có thời gian dài về quê, nhất là những người phải di chuyển quãng đường xa",
+      "summaryEn": "(Dân trí) - Một số trường điều chỉnh kế hoạch dạy và học dịp Tết Nguyên đán Đinh Mùi 2027 giúp sinh viên có thời gian dài về quê, nhất là những người phải di chuyển quãng đường xa",
+      "href": "https://dantri.com.vn/giao-duc/them-truong-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-nguyen-dan-den-37-ngay-20261222230654404.htm",
       "publishedAt": "2026-12-23"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "AI thay đổi diện mạo lớp học Việt Nam ra sao?",
-      "titleEn": "AI thay đổi diện mạo lớp học Việt Nam ra sao?",
-      "summary": "Ra mắt từ cuối năm 2021, ChatGPT đã mở đường cho xu hướng ứng dụng trí tuệ nhân tạo (AI) trong mọi mặt của đời sống giáo dục VN, nhất là ở bậc phổ thông",
-      "summaryEn": "Ra mắt từ cuối năm 2021, ChatGPT đã mở đường cho xu hướng ứng dụng trí tuệ nhân tạo (AI) trong mọi mặt của đời sống giáo dục VN, nhất là ở bậc phổ thông",
-      "href": "https://thanhnien.vn/ai-thay-doi-dien-mao-lop-hoc-viet-nam-ra-sao-18526122222041783.htm",
+      "title": "16.000 tỉ cho khoa học công nghệ: TP.HCM nghiên cứu để đầu tư thực chất",
+      "titleEn": "16.000 tỉ cho khoa học công nghệ: TP.HCM nghiên cứu để đầu tư thực chất",
+      "summary": "Với nguồn kinh phí 16.000 tỉ đồng dành cho khoa học, công nghệ và đổi mới sáng tạo trong năm 2027, TP.HCM đang nghiên cứu giải pháp tháo gỡ vướng mắc để nguồn lực này được đầu tư",
+      "summaryEn": "Với nguồn kinh phí 16.000 tỉ đồng dành cho khoa học, công nghệ và đổi mới sáng tạo trong năm 2027, TP.HCM đang nghiên cứu giải pháp tháo gỡ vướng mắc để nguồn lực này được đầu tư",
+      "href": "https://thanhnien.vn/16000-ti-cho-khoa-hoc-cong-nghe-tphcm-nghien-cuu-de-dau-tu-thuc-chat-185261222221746833.htm",
       "publishedAt": "2026-12-23"
     },
     {
@@ -50,23 +67,6 @@
       "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
       "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
       "href": "http://go.ted.com/markrober",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Hiệu trưởng ở TPHCM đặt vấn đề: AI bùng nổ, còn cần học đại học?",
-      "titleEn": "Hiệu trưởng ở TPHCM đặt vấn đề: AI bùng nổ, còn cần học đại học?",
-      "summary": "(Dân trí) - Trước tốc độ phát triển như vũ bão của trí tuệ nhân tạo (AI), Hiệu trưởng Trường Đại học Tài chính - Marketing đặt câu hỏi lớn về vai trò giảng đường trong 5 năm tới",
-      "summaryEn": "(Dân trí) - Trước tốc độ phát triển như vũ bão của trí tuệ nhân tạo (AI), Hiệu trưởng Trường Đại học Tài chính - Marketing đặt câu hỏi lớn về vai trò giảng đường trong 5 năm tới",
-      "href": "https://dantri.com.vn/giao-duc/hieu-truong-o-tphcm-dat-van-de-ai-bung-no-con-can-hoc-dai-hoc-20261222112210331.htm",
       "publishedAt": "2026-12-22"
     },
     {
@@ -96,12 +96,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
-      "titleEn": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
-      "summary": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
-      "summaryEn": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
-      "href": "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html",
-      "publishedAt": "2026-12-22"
+      "title": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
+      "titleEn": "Giáo sư Việt nhận giải thưởng danh giá ngành viễn thông",
+      "summary": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không",
+      "summaryEn": "GS Ngô Quốc Hiển, Đại học Queen's Belfast, nhận giải thưởng \"Bài báo có ảnh hưởng vượt thời gian cho những tiến bộ về truyền thông\", cho công trình về hệ thống đa ăng-ten không",
+      "href": "https://vnexpress.net/giao-su-viet-nhan-giai-thuong-danh-gia-nganh-vien-thong-5158468.html",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Hành trình cổ tích của cô giáo từng được Chủ tịch Hà Nội trích lương hỗ trợ",
+      "titleEn": "Hành trình cổ tích của cô giáo từng được Chủ tịch Hà Nội trích lương hỗ trợ",
+      "summary": "(Dân trí) - Sinh ra trong nghèo khó, bố mất sớm nhưng nhờ nỗ lực của bản thân và sự hỗ trợ từ nhiều tổ chức, cá nhân, Cao Thị Lệ Hằng là người Rục đầu tiên tốt nghiệp đại học, trở",
+      "summaryEn": "(Dân trí) - Sinh ra trong nghèo khó, bố mất sớm nhưng nhờ nỗ lực của bản thân và sự hỗ trợ từ nhiều tổ chức, cá nhân, Cao Thị Lệ Hằng là người Rục đầu tiên tốt nghiệp đại học, trở",
+      "href": "https://dantri.com.vn/giao-duc/hanh-trinh-co-tich-cua-co-giao-tung-duoc-chu-tich-ha-noi-trich-luong-ho-tro-20261222133834408.htm",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-thanhnien-edu-2",
@@ -113,11 +130,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
-      "titleEn": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
-      "summary": "Dù có những mặt tích cực nhưng theo đại diện các trường ĐH, Nghị định 116 quy định chính sách hỗ trợ tiền đóng học phí, sinh hoạt phí với sinh viên sư phạm còn nhiều vấn đề cần",
-      "summaryEn": "Dù có những mặt tích cực nhưng theo đại diện các trường ĐH, Nghị định 116 quy định chính sách hỗ trợ tiền đóng học phí, sinh hoạt phí với sinh viên sư phạm còn nhiều vấn đề cần",
-      "href": "https://thanhnien.vn/can-co-che-giam-sat-sinh-vien-su-pham-sau-tot-nghiep-185261222220038811.htm",
+      "title": "AI thay đổi diện mạo lớp học Việt Nam ra sao?",
+      "titleEn": "AI thay đổi diện mạo lớp học Việt Nam ra sao?",
+      "summary": "Ra mắt từ cuối năm 2021, ChatGPT đã mở đường cho xu hướng ứng dụng trí tuệ nhân tạo (AI) trong mọi mặt của đời sống giáo dục VN, nhất là ở bậc phổ thông",
+      "summaryEn": "Ra mắt từ cuối năm 2021, ChatGPT đã mở đường cho xu hướng ứng dụng trí tuệ nhân tạo (AI) trong mọi mặt của đời sống giáo dục VN, nhất là ở bậc phổ thông",
+      "href": "https://thanhnien.vn/ai-thay-doi-dien-mao-lop-hoc-viet-nam-ra-sao-18526122222041783.htm",
       "publishedAt": "2026-12-23"
     },
     {
@@ -136,23 +153,6 @@
       "summaryEn": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
       "href": "http://go.ted.com/ericquintane",
       "publishedAt": "2026-12-21"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
-      "titleEn": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm",
-      "summary": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
-      "summaryEn": "(Dân trí) - Bộ Giáo dục và Đào tạo (GD&ĐT) đang xây dựng dự thảo Thông tư quy định về các chương trình học bổng của Quỹ Học bổng Quốc gia",
-      "href": "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm",
-      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-ted-blog-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
-      "titleEn": "PGS Đại học Quốc gia Singapore: Tiếng Anh và bạn giỏi giúp đổi đời",
-      "summary": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
-      "summaryEn": "Từ hành trình du học với 5.0 IELTS rồi đến những trường hàng đầu thế giới, PGS Dương Minh Hải, Đại học Quốc gia Singapore, khuyên sinh viên học tiếng Anh và chọn bạn giỏi mà chơi",
-      "href": "https://vnexpress.net/pgs-dai-hoc-quoc-gia-singapore-tieng-anh-va-ban-gioi-giup-doi-doi-5158933.html",
+      "title": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
+      "titleEn": "Lương sinh viên Kế toán mới ra trường phổ biến 8-12 triệu đồng",
+      "summary": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
+      "summaryEn": "Lương kế toán dưới một năm kinh nghiệm phổ biến ở mức 8-12 triệu đồng một tháng, tăng so với trước trong bối cảnh nhu cầu tuyển dụng tăng",
+      "href": "https://vnexpress.net/luong-sinh-vien-ke-toan-moi-ra-truong-pho-bien-8-12-trieu-dong-5154966.html",
       "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Từ kỹ sư công nghệ thông tin đến kỹ sư AI: Định hướng đào tạo thời đại mới",
+      "titleEn": "Từ kỹ sư công nghệ thông tin đến kỹ sư AI: Định hướng đào tạo thời đại mới",
+      "summary": "(Dân trí) - Sự phát triển của ChatGPT, DeepSeek và các công cụ trí tuệ nhân tạo (AI) đang thay đổi quy trình phát triển các sản phẩm công nghệ. Những công việc từng đòi hỏi lập",
+      "summaryEn": "(Dân trí) - Sự phát triển của ChatGPT, DeepSeek và các công cụ trí tuệ nhân tạo (AI) đang thay đổi quy trình phát triển các sản phẩm công nghệ. Những công việc từng đòi hỏi lập",
+      "href": "https://dantri.com.vn/giao-duc/tu-ky-su-cong-nghe-thong-tin-den-ky-su-ai-dinh-huong-dao-tao-thoi-dai-moi-20261222175739390.htm",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -198,11 +215,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Bất cập chính sách hỗ trợ sinh viên sư phạm",
-      "titleEn": "Bất cập chính sách hỗ trợ sinh viên sư phạm",
-      "summary": "Sau hơn 6 năm triển khai chính sách hỗ trợ học phí và chi phí sinh hoạt cho sinh viên sư phạm (Nghị định 116/2020), báo cáo của Bộ GD-ĐT cho thấy hơn 268.800 lượt sinh viên sư",
-      "summaryEn": "Sau hơn 6 năm triển khai chính sách hỗ trợ học phí và chi phí sinh hoạt cho sinh viên sư phạm (Nghị định 116/2020), báo cáo của Bộ GD-ĐT cho thấy hơn 268.800 lượt sinh viên sư",
-      "href": "https://thanhnien.vn/bat-cap-chinh-sach-ho-tro-sinh-vien-su-pham-185261222214121251.htm",
+      "title": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
+      "titleEn": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
+      "summary": "Dù có những mặt tích cực nhưng theo đại diện các trường ĐH, Nghị định 116 quy định chính sách hỗ trợ tiền đóng học phí, sinh hoạt phí với sinh viên sư phạm còn nhiều vấn đề cần",
+      "summaryEn": "Dù có những mặt tích cực nhưng theo đại diện các trường ĐH, Nghị định 116 quy định chính sách hỗ trợ tiền đóng học phí, sinh hoạt phí với sinh viên sư phạm còn nhiều vấn đề cần",
+      "href": "https://thanhnien.vn/can-co-che-giam-sat-sinh-vien-su-pham-sau-tot-nghiep-185261222220038811.htm",
       "publishedAt": "2026-12-23"
     },
     {
@@ -221,23 +238,6 @@
       "summaryEn": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam",
       "href": "https://www.ted.com/podcasts",
       "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
-      "titleEn": "Lan toả tinh thần giao thông an toàn thành nếp sống đến từng sinh viên",
-      "summary": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
-      "summaryEn": "(Dân trí) - Qua các phần thi, thông điệp sống có trách nhiệm được lan tỏa tự nhiên tới bạn bè, gia đình và cộng đồng bằng những câu chuyện gần gũi, dễ nhớ",
-      "href": "https://dantri.com.vn/giao-duc/lan-toa-tinh-than-giao-thong-an-toan-thanh-nep-song-den-tung-sinh-vien-20261221154950221.htm",
-      "publishedAt": "2026-12-22"
     },
     {
       "id": "ext-ted-blog-3",
