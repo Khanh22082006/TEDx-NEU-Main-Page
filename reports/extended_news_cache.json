@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T01:05:50+07:00",
+  "updatedAt": "2026-12-24T06:25:33+07:00",
   "items": [
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Thiếu giáo viên nhưng sinh viên chật vật tìm việc",
+      "titleEn": "Thiếu giáo viên nhưng sinh viên chật vật tìm việc",
+      "summary": "Một thực trạng hiện nay là cả nước thiếu nhiều giáo viên, còn sinh viên sư phạm dù hưởng chính sách hỗ trợ trong quá trình đào tạo nhưng ra trường vẫn chật vật tìm việc",
+      "summaryEn": "Một thực trạng hiện nay là cả nước thiếu nhiều giáo viên, còn sinh viên sư phạm dù hưởng chính sách hỗ trợ trong quá trình đào tạo nhưng ra trường vẫn chật vật tìm việc",
+      "href": "https://thanhnien.vn/thieu-giao-vien-nhung-sinh-vien-chat-vat-tim-viec-185261223203611436.htm",
+      "publishedAt": "2026-12-24"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -53,23 +70,6 @@
       "publishedAt": "2026-12-23"
     },
     {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "titleEn": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "summary": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
-      "summaryEn": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
-      "href": "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -85,6 +85,23 @@
       "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
       "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
+      "titleEn": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
+      "summary": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
+      "summaryEn": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
+      "href": "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-ted-talks-2",
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-23"
     },
     {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
-      "titleEn": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
-      "summary": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp vừa được Bộ GD-ĐT ban hành nêu nguyên tắc chung là không thực hiện phân loại hoặc tuyển chọn học sinh vào lớp 1, lớp 6 nhưng",
-      "summaryEn": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp vừa được Bộ GD-ĐT ban hành nêu nguyên tắc chung là không thực hiện phân loại hoặc tuyển chọn học sinh vào lớp 1, lớp 6 nhưng",
-      "href": "https://thanhnien.vn/ngoai-le-co-dieu-kien-trong-tuyen-sinh-lop-6-185261223153951487.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -170,6 +170,23 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
+      "titleEn": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
+      "summary": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp vừa được Bộ GD-ĐT ban hành nêu nguyên tắc chung là không thực hiện phân loại hoặc tuyển chọn học sinh vào lớp 1, lớp 6 nhưng",
+      "summaryEn": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp vừa được Bộ GD-ĐT ban hành nêu nguyên tắc chung là không thực hiện phân loại hoặc tuyển chọn học sinh vào lớp 1, lớp 6 nhưng",
+      "href": "https://thanhnien.vn/ngoai-le-co-dieu-kien-trong-tuyen-sinh-lop-6-185261223153951487.htm",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-ted-talks-3",
@@ -220,23 +237,6 @@
       "summary": "(Dân trí) - Trí tuệ nhân tạo không chỉ thay đổi phương thức dạy và học mà còn đặt ra yêu cầu đổi mới cách thức lãnh đạo, quản trị và vận hành trường học. Đây là trọng tâm của diễn",
       "summaryEn": "(Dân trí) - Trí tuệ nhân tạo không chỉ thay đổi phương thức dạy và học mà còn đặt ra yêu cầu đổi mới cách thức lãnh đạo, quản trị và vận hành trường học. Đây là trọng tâm của diễn",
       "href": "https://dantri.com.vn/giao-duc/truong-hoc-san-sang-cho-ai-yeu-cau-moi-doi-voi-lanh-dao-giao-duc-20261223194806633.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "SV ĐH Duy Tân giành nhiều giải tại Olympic Tin học Sinh viên Việt Nam 2026",
-      "titleEn": "SV ĐH Duy Tân giành nhiều giải tại Olympic Tin học Sinh viên Việt Nam 2026",
-      "summary": "Sinh viên Đại học (ĐH) Duy Tân đã giành 5 giải thưởng gồm:",
-      "summaryEn": "Sinh viên Đại học (ĐH) Duy Tân đã giành 5 giải thưởng gồm:",
-      "href": "https://thanhnien.vn/sv-dh-duy-tan-gianh-nhieu-giai-tai-olympic-tin-hoc-sinh-vien-viet-nam-2026-185261223152331144.htm",
       "publishedAt": "2026-12-23"
     },
     {
