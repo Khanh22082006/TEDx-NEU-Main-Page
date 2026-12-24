@@ -1,7 +1,7 @@
 {
   "source": "fanpage-auto-sync",
   "pageUrl": "https://www.facebook.com/tedxneu",
-  "updatedAt": "2026-12-24T06:25:57+07:00",
+  "updatedAt": "2026-12-24T10:37:17+07:00",
   "ticketStatus": {
     "phase": "general-closed",
     "tier": "general",
@@ -10,7 +10,7 @@
     "closesAt": "2026-12-18T12:00:00+07:00",
     "postUrl": "https://www.facebook.com/tedxneu/posts/pfbid02AZ9Ui8tf8VpJf8MfEeyq6xytkVHDTGkZfb3Zh5DALA9wPxnt4c6616n6qjQMEevLl",
     "publishedAt": "2026-12-17",
-    "detectedAt": "2026-12-24T06:25:57+07:00"
+    "detectedAt": "2026-12-24T10:37:17+07:00"
   },
   "ticker": [
     {
@@ -22,6 +22,28 @@
       "textEn": "TEDx NEU 2026 || TRI ÂN ĐƠN VỊ BẢO TRỢ TRUYỀN THÔNG — 23/12",
       "href": "https://www.facebook.com/tedxneu/posts/pfbid02QwBrfnvHoaD2GrxjX7TDywqMEvxtewCboAN1F3jHvyyWgnJybeWYttydeL3bJ6Rwl",
       "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "text": "VNEXPRESS || Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
+      "textEn": "VNEXPRESS || Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
+      "href": "https://vnexpress.net/chang-trai-mo-coi-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-5158967.html",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "text": "DÂN TRÍ || Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "textEn": "DÂN TRÍ || Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "href": "https://dantri.com.vn/giao-duc/bo-truong-hoang-minh-son-neu-huong-giai-quyet-tinh-trang-thieu-cho-hoc-20261224091738958.htm",
+      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-thanhnien-edu-1",
@@ -65,28 +87,6 @@
       "href": "https://www.facebook.com/tedxhanoi/posts/pfbid02Q8ZADFeXPgMNzTyz82iZKuDb4PtW9Q5PktfV2isbDqurCGtWNeo5YFZ7DaCwgzWul",
       "publishedAt": "2026-12-23",
       "live": true
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "text": "TED TALKS || The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "textEn": "TED TALKS || The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "href": "http://go.ted.com/mayahiga",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "text": "VNEXPRESS || Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "textEn": "VNEXPRESS || Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "href": "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html",
-      "publishedAt": "2026-12-23"
     },
     {
       "id": "t-3",
@@ -141,7 +141,7 @@
       "titleEn": "TRI ÂN ĐƠN VỊ BẢO TRỢ TRUYỀN THÔNG",
       "summary": "Như vậy là hành trình TEDx NEU 2026: APORIA đã khép lại với thật nhiều cảm xúc cùng những kỷ niệm đáng nhớ.",
       "summaryEn": "Như vậy là hành trình TEDx NEU 2026: APORIA đã khép lại với thật nhiều cảm xúc cùng những kỷ niệm đáng nhớ.",
-      "image": "/assets/images/news-post-1133209093086017.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1133209093086017.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02QwBrfnvHoaD2GrxjX7TDywqMEvxtewCboAN1F3jHvyyWgnJybeWYttydeL3bJ6Rwl",
       "publishedAt": "2026-12-23"
     },
@@ -154,7 +154,7 @@
       "titleEn": "TRI ÂN NHÀ TÀI TRỢ MC VÀ NHÀ TÀI TRỢ ĐỊA ĐIỂM",
       "summary": "Như vậy là hành trình TEDx NEU 2026: APORIA đã khép lại với thật nhiều cảm xúc cùng những kỷ niệm đáng nhớ.",
       "summaryEn": "Như vậy là hành trình TEDx NEU 2026: APORIA đã khép lại với thật nhiều cảm xúc cùng những kỷ niệm đáng nhớ.",
-      "image": "/assets/images/news-post-1133142196426040.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1133142196426040.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu",
       "publishedAt": "2026-12-23"
     },
@@ -167,7 +167,7 @@
       "titleEn": "TRI ÂN NHÀ TÀI TRỢ ĐỒNG",
       "summary": "Như vậy là hành trình TEDx NEU 2026: APORIA đã khép lại với thật nhiều cảm xúc cùng những kỷ niệm đáng nhớ.",
       "summaryEn": "Như vậy là hành trình TEDx NEU 2026: APORIA đã khép lại với thật nhiều cảm xúc cùng những kỷ niệm đáng nhớ.",
-      "image": "/assets/images/news-post-1132394636500796.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1132394636500796.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0jfcQH9vSew9YV7Z7UQJNwhKMZk8MUQmPmZtbHYbucGjwCNwurEDkHFkX3Xdpbw38l",
       "publishedAt": "2026-12-22"
     },
@@ -180,7 +180,7 @@
       "titleEn": "The fifth season of TEDx NEU has come to a close with an emotionally resonant night",
       "summary": "Như vậy là hành trình mùa thứ 5 của TEDx NEU đã đi đến điểm dừng với Buổi Diễn thuyết vào ngày 18/12/2026 đầy lắng đọng.",
       "summaryEn": "The success of this event would not have been possible without the presence and attentive listening of every student in the audience.",
-      "image": "/assets/images/news-post-1131322306608029.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1131322306608029.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid07hNR8MaeAxjnjesFvdtZrSiD8SejB4UCM1BKdAKskHhK7wpfavbtgdpm68NCHawUl",
       "publishedAt": "2026-12-21"
     },
@@ -193,7 +193,7 @@
       "titleEn": "Taking the stage at TEDx NEU 2026, Speaker Tran Mai Anh brought deeply meaningful",
       "summary": "Chương trình diễn thuyết TEDx NEU 2026: APORIA ➤ Thời gian: 17h40 - 21h50, Thứ Sáu.",
       "summaryEn": "From that journey, she invites us to reconsider the word “disadvantaged” that we so often use: “Disadvantaged in what?” In her view.",
-      "image": "/assets/images/news-post-1128378156902444.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1128378156902444.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02BwXdwBVb8KXnxYbtCLe4GLfJDLNWAnfH4yDrghVVKrvjZDareJaDBPgXL5YthoXgl",
       "publishedAt": "2026-12-18"
     },
@@ -206,7 +206,7 @@
       "titleEn": "Just in a few more minutes, TEDx NEU 2026: APORIA will officially begin. As of",
       "summary": "Chương trình diễn thuyết TEDx NEU 2026: APORIA ➤ Thời gian: 17h40 - 21h50, Thứ Sáu.",
       "summaryEn": "At APORIA, every talk is an opportunity to look back at familiar issues through different lenses.",
-      "image": "/assets/images/news-post-1128181003588826.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1128181003588826.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02StSEbK6seVHqXomNS8oYkGAEMRGLFHFsyLAACBaBZajG3KbuoNMWagUSvXrDqeLEl",
       "publishedAt": "2026-12-18"
     },
@@ -219,7 +219,7 @@
       "titleEn": "Amid crossroads, moments of uncertainty and unanswered questions, sometimes it is",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 Chương trình diễn thuyết TEDx NEU 2026: APORIA ➤ Thời gian: 17h40 - 21h50, Thứ Sáu.",
       "summaryEn": "The Organizing Committee would like to share with you some important timings for the upcoming event.",
-      "image": "/assets/images/news-post-1127250633681863.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1127250633681863.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02AZ9Ui8tf8VpJf8MfEeyq6xytkVHDTGkZfb3Zh5DALA9wPxnt4c6616n6qjQMEevLl",
       "publishedAt": "2026-12-17"
     },
@@ -232,7 +232,7 @@
       "titleEn": "THÔNG BÁO TỪ BAN TỔ CHỨC CHƯƠNG TRÌNH TEDx NEU 2026: APORIA",
       "summary": "Kính gửi Quý Khán giả, người theo dõi và ủng hộ Chương trình diễn thuyết TEDx NEU 2026: APORIA.",
       "summaryEn": "Kính gửi Quý Khán giả, người theo dõi và ủng hộ Chương trình diễn thuyết TEDx NEU 2026: APORIA.",
-      "image": "/assets/images/news-post-8.jpg?v=202612240625",
+      "image": "/assets/images/news-post-8.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0vbMVDMXoGWBN3CsVWkWuCm74ym32RD6ys6jWn3Sxng4AGSaD7A8TobJqbRn76i6Ul",
       "publishedAt": "2026-12-17"
     },
@@ -245,7 +245,7 @@
       "titleEn": "Over the past few days, the TEDx NEU 2026 Media Booth has become an exciting stop",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "Here, students not only have the chance to learn more about TEDx NEU and explore the theme APORIA.",
-      "image": "/assets/images/news-post-1126877767052483.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1126877767052483.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu",
       "publishedAt": "2026-12-17"
     },
@@ -258,7 +258,7 @@
       "titleEn": "On the journey to seek fresh perspectives and thought-provoking stories, TEDx NEU",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "Currently, Ms. Nguyen Thi Quynh Nga is a lecturer in Logistics and Supply Chain Management at the University of Transport Technology.",
-      "image": "/assets/images/news-post-1126180380455555.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1126180380455555.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02jzwGegrUzKe2E2wYtQi4ieZRbbnWthDUvnHDWg1kQdxxDUGhz67qoxnFG93cJ3KCl",
       "publishedAt": "2026-12-16"
     },
@@ -271,7 +271,7 @@
       "titleEn": "INTRODUCING NHÀ TÀI TRỢ VÀNG: BẢO NGỌC BAKERY",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
-      "image": "/assets/images/news-post-1125974737142786.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1125974737142786.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02JATskeVizNebPCNYLLfb7R9GTYta3QWotmfDrAUFWd7hUMH9BheA8fpfTYdsPbtel",
       "publishedAt": "2026-12-16"
     },
@@ -284,7 +284,7 @@
       "titleEn": "CÔNG BỐ MC DẪN CHƯƠNG TRÌNH ĐÊM DIỄN THUYẾT TEDx NEU 2026: APORIA - MC Ánh Minh",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
-      "image": "/assets/images/news-post-1125103580563235.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1125103580563235.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0Zd5acY8UVjjcXf1uyRGqh2WLrFmmBM9gVHjWR8NfXRGahFHVcfKqKKLi2bt4tHUHl",
       "publishedAt": "2026-12-15"
     },
@@ -297,7 +297,7 @@
       "titleEn": "With just a few days left until TEDx NEU 2026: APORIA officially takes place, the",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "TEDx NEU 2026 MEDIA BOOTH INFORMATION 📌 Time: 9:00 AM – 5:00 PM, from 14/12 - 17/12/ 2026 📌 Location: NEU Cultural Center.",
-      "image": "/assets/images/news-post-1124819363924990.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1124819363924990.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0334AFnkKkeJ2PtWyAsLJUsDWzLLvmGn1VTAgGPVoP5b2ov7pvdTkJ53FJ1E3ea2Q6l",
       "publishedAt": "2026-12-15"
     },
@@ -310,7 +310,7 @@
       "titleEn": "On stage, a single sentence can bring an entire audience together. In a debate",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "Both the stage and the debate podium have been familiar spaces throughout the journey of Nguyen Ha Thao Trang.",
-      "image": "/assets/images/news-post-1123986340674959.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1123986340674959.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0qcASNWo5kQeKeeWn4Abp8dVfyZJmFRomediEsT3uTqUYQokKVVkriD9RAJhCfqwZl",
       "publishedAt": "2026-12-14"
     },
@@ -323,7 +323,7 @@
       "titleEn": "In a world in constant motion, we sometimes find ourselves facing fractures",
       "summary": "► Thời gian đăng ký: 13/12/2026 - 12h00 18/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "With the theme APORIA - Grace Amidst Rift, TEDx NEU 2026 hopes to create a space where everyone can listen to different perspectives.",
-      "image": "/assets/images/news-post-1122900357450224.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1122900357450224.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02tzJgADxZ2V7f7PdfYUdtvEsefDohxgN76KHds15Ux6jpQtqvrNWgmkHixLBDSWwkl",
       "publishedAt": "2026-12-13"
     },
@@ -336,7 +336,7 @@
       "titleEn": "In the hustle and bustle of modern life, mental health is often the easiest thing",
       "summary": "► Đăng ký vé Early Bird: sold out ► Đăng ký vé General: link đăng ký sẽ được công bố trên fanpage vào 20h ngày 13/12/2026 Chương trình diễn thuyết.",
       "summaryEn": "BasicNeeds Vietnam has been led by Ms.",
-      "image": "/assets/images/news-post-1121784957561764.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1121784957561764.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02cJUy8mfCn6NKTLXDHrHAaUHaBQw9a3UymBV4gSZbWAzcXf3sKH3zEX5r1jdWn1iUl",
       "publishedAt": "2026-12-12"
     },
@@ -349,7 +349,7 @@
       "titleEn": "Have you ever wondered why different people can think, feel, and react differently",
       "summary": "► Đăng ký vé Early Bird: sold out ► Đăng ký vé General: link đăng ký sẽ được công bố trên fanpage vào 20h ngày 13/12/2026 Chương trình diễn thuyết.",
       "summaryEn": "With 15 years of experience in teaching and research at the National Economics University (NEU), Dr.",
-      "image": "/assets/images/news-post-1120671937673066.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1120671937673066.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid032cVd6BQK7nEPtYjVa1Mw8pXxG831AdqtcWGkK57Ho2jTNVSRFdgSw9P8r8oj3TpAl",
       "publishedAt": "2026-12-11"
     },
@@ -362,7 +362,7 @@
       "titleEn": "TEDx NEU 2026: APORIA is just around the corner, bringing thoughtful stories and",
       "summary": "► Thời gian đăng ký: 10/12/2026 - 12h00 13/12/2026 (Ban Tổ chức có thể đóng đơn sớm nếu hết vé trước thời gian trên) Chương trình diễn thuyết TEDx.",
       "summaryEn": "A few things to know before you sign up: once we've reviewed all registrations, a confirmation email will be sent to everyone who secured a ticket.",
-      "image": "/assets/images/news-post-1119602374446689.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1119602374446689.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid06EPzugXGdWCr8ydgYdFEc1uw939SAdj1bNoMTNmUSJ6KK2o9K4Gb49hKVorE5itfl",
       "publishedAt": "2026-12-10"
     },
@@ -375,7 +375,7 @@
       "titleEn": "If you’ve ever scrolled through TikTok, you might recognize the familiar opening",
       "summary": "Nếu đã từng lướt TikTok, có lẽ bạn sẽ nhận ra câu mở đầu quen thuộc \"...Cái này tôi nghiên cứu rồi.",
       "summaryEn": "Behind the image of a curious content creator lies a notable academic background and cross-industry experience.",
-      "image": "/assets/images/news-post-1118528244554102.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1118528244554102.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid034KmNdApMAcwqoDXiaWcXqBLJkAqzdaqP1XWy2BdzqNtJeePptAYWWrf5WS3HvphMl",
       "publishedAt": "2026-12-09"
     },
@@ -388,7 +388,7 @@
       "titleEn": "\"Even a single hair casts its shadow\"",
       "summary": "“Ngay cả một sợi tóc gầy guộc cũng để lại bóng râm của mình trên mặt đất.” Có bao giờ bạn tự hỏi.",
       "summaryEn": "Have you ever wondered how each of us can contribute to creating positive values for the community?",
-      "image": "/assets/images/news-post-1117348434672083.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1117348434672083.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02Q3k2yLZjGTkvuXwt34tLG49ySgwe8RRipShZz6sTMfKTwd9JUpU71Fkv9bAg6iuMl",
       "publishedAt": "2026-12-08"
     },
@@ -401,7 +401,7 @@
       "titleEn": "From quiet glimpses of nature, everyday urban rhythms to understated acts of",
       "summary": "Sau những lát cắt lặng lẽ từ thiên nhiên, thanh âm đời thường ngoài phố thị cho đến những dáng vẻ âm thầm trao đi sự tử tế.",
       "summaryEn": "Breaking away from conventional molds, this year’s speaker lineup brings together individuals from different paths of life.",
-      "image": "/assets/images/news-post-1115103981563195.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1115103981563195.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0xNETruyCfgLMrroXEGJZrY81koDmN2jXmJGxfC6TrMEHZjuvybof3KadzBciMnail",
       "publishedAt": "2026-12-06"
     },
@@ -414,7 +414,7 @@
       "titleEn": "When people become the heart of a story, the beauty of a place can be seen from a",
       "summary": "Khi con người trở thành trung tâm của câu chuyện, vẻ đẹp của một vùng đất cũng được nhìn qua một lăng kính khác.",
       "summaryEn": "They may never appear in grand stories, nor do they expect recognition.",
-      "image": "/assets/images/news-post-1113984211675172.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1113984211675172.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0KAEy5S3fvi2rowHKwEvXgL58uNL6TnEedwQXAQZJs8xh9x935G9y3yV5TCFWMPyZl",
       "publishedAt": "2026-12-05"
     },
@@ -427,7 +427,7 @@
       "titleEn": "Expanding from the pure silence of nature itself is society’s harmonious living",
       "summary": "Từ sự tĩnh lặng thuần khiết của thiên nhiên, không gian dần mở lối để nhường chỗ cho bản giao hưởng rộn rã của con người.",
       "summaryEn": "The noisy market seems to have awakened every bit of our senses with its continuous movement and sounds from everyday life.",
-      "image": "/assets/images/news-post-1111726525234274.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1111726525234274.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0CBQ929F8TbhnigL2v75ziiZM9585DKvm1RvBiZAcLxLCmvAtwB56krCAoTkyLzgvl",
       "publishedAt": "2026-12-03"
     },
@@ -440,7 +440,7 @@
       "titleEn": "There was a time before every prejudice and boundary when we were one under the",
       "summary": "Trước mọi định kiến, trước mọi ranh giới, chúng ta đã từng đứng cùng nhau dưới một bầu trời. Thiên nhiên là nơi mọi thứ bắt đầu.",
       "summaryEn": "Nature is the place where it all begins.",
-      "image": "/assets/images/news-post-1109612088779051.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1109612088779051.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02yTZgr4k7DqHGbZYG8up2FT2u4H6k5QCrU2tb9xcnFr8mdePuExjvEdVweyziJAFgl",
       "publishedAt": "2026-12-01"
     },
@@ -453,8 +453,8 @@
       "titleEn": "Have you ever wondered what we would discover if we could see through ourselves?",
       "summary": "Đã bao giờ bạn tự hỏi, nếu có thể nhìn thấu chính mình, ta sẽ thực sự nhìn thấy điều gì?",
       "summaryEn": "Human beings have always been on a quest to seek and define who they are.",
-      "image": "/assets/images/news-post-1106424759097784.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid0mSbYGGdv7FKyxJcqy4iUjizQTgWBSWEvJ8QP5Xq9e9wHGpePaoAAVRvTj7srQCNNl",
+      "image": "/assets/images/news-post-1106424759097784.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid02qJ3FSwZjxjxkiHYsT5uAsPEGT3bwXKtTsqZXLdNb7Jx2VF4HSJnG8qjpiX5Qi7Bfl",
       "publishedAt": "2026-11-28"
     },
     {
@@ -466,7 +466,7 @@
       "titleEn": "On the evening of November 26, the \"RẠN\" exhibition by TEDx NEU 2026 officially",
       "summary": "Chiều tối ngày 26/11, tại Sảnh ngoài phòng Hội thảo B101-102, Hầm B1 triển lãm “RẠN” của TEDx NEU 2026 đã chính thức diễn ra.",
       "summaryEn": "Through each space and experience at \"RẠN,\" attendees were invited to reflect on the differences, distances.",
-      "image": "/assets/images/news-post-1105373129202947.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1105373129202947.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0wLPMX61omGkMnHMe642izqGQknQREAEu771AEk2AgqpWZXFPFAzTCJRz34mBUUrxl",
       "publishedAt": "2026-11-27"
     },
@@ -479,7 +479,7 @@
       "titleEn": "Live updates from the “RẠN” Exhibition right now.",
       "summary": "Ngay lúc này, không khí tại Sảnh ngoài phòng Hội thảo B101-102, Hầm B1 - nơi diễn ra Triển lãm “RẠN” của TEDx NEU 2026 đang nóng hơn bao giờ hết.",
       "summaryEn": "Right now, the atmosphere at the Foyer outside Seminar Rooms B101–102.",
-      "image": "/assets/images/news-post-1104231602650433.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1104231602650433.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02RwHfkr5VXxUzGFp5HGwup2hmGxknuvbQtqxw7wEzGVtA8vX3kxaN75rg7G14G9YEl",
       "publishedAt": "2026-11-26"
     },
@@ -492,7 +492,7 @@
       "titleEn": "We often believe that we see the world as it truly is, but is what we see really",
       "summary": "Triển lãm “RẠN”: Chúng ta thường tin rằng mình nhìn thấy thế giới như nó vốn có, nhưng liệu những gì ta nhìn thấy đã là toàn bộ sự thật?",
       "summaryEn": "From invisible limits of perception to the encounters of opposing views, a journey of discovery is gradually unfolding.",
-      "image": "/assets/images/news-post-1103194786087448.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1103194786087448.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/2281342012431878/",
       "publishedAt": "2026-11-25"
     },
@@ -505,7 +505,7 @@
       "titleEn": "Big questions always require diverse perspectives to explore and unpack. However",
       "summary": "Triển lãm “RẠN”: Những câu hỏi lớn luôn cần nhiều góc nhìn khác nhau để cùng đào sâu và lý giải.",
       "summaryEn": "On that journey, TEDx NEU 2026: APORIA is delighted to be accompanied by our Media Ambassadors lineup.",
-      "image": "/assets/images/news-post-1102080632865530.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1102080632865530.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02xCBfB3dmprxKYdRtLmiWeWyGb9M8NYswJBQoMHXuX1FkketbKQnKRBcHtntvVGDtl",
       "publishedAt": "2026-11-24"
     },
@@ -518,7 +518,7 @@
       "titleEn": "“Some fractures are not meant to be mended, but to let rays of light intertwine.”",
       "summary": "Triển lãm “RẠN”: “Có những vết rạn không phải để khép lại, mà là nơi ánh sáng tìm thấy nhau.” Điều bạn tin là đúng, liệu có phải toàn bộ sự thật?",
       "summaryEn": "Is what you believe to be true the whole truth?",
-      "image": "/assets/images/news-post-1101043409635919.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1101043409635919.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0oPdRU2neyDffNc6rKL63TVuQ2eqUnisEGHMr2PTzUmN7XV4wYEvQsfA6cy5resfJl",
       "publishedAt": "2026-11-23"
     },
@@ -531,8 +531,8 @@
       "titleEn": "INTRODUCING BRONZE SPONSORS",
       "summary": "Để hành trình TEDx NEU 2026: APORIA được diễn ra thành công và trọn vẹn.",
       "summaryEn": "To bring TEDx NEU 2026: APORIA to life with full impact, we gratefully acknowledge our partners and sponsors.",
-      "image": "/assets/images/news-post-1097865796620347.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid036HZy2sr2817DYRRunHEj9vF4dMmSJHkHosEUxnKZ3xHfdEAHk3EzKPcCNtpPHRWGl",
+      "image": "/assets/images/news-post-1097865796620347.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid0367QxjjaHJPb1e7Lq35gTZndm6Hr86vBso6gCSJvtcGMxunRSNK36wHdNNgF7ZAFtl",
       "publishedAt": "2026-11-20"
     },
     {
@@ -544,7 +544,7 @@
       "titleEn": "INTRODUCING VENUE & MC SPONSORS",
       "summary": "Để hành trình TEDx NEU 2026: APORIA được diễn ra thành công và trọn vẹn.",
       "summaryEn": "To bring TEDx NEU 2026: APORIA to life with full impact, we gratefully acknowledge our partners and sponsors.",
-      "image": "/assets/images/news-post-1095841160156144.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1095841160156144.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid07hhSiCV4o9Da51FXaNXHqtZ1YEM5knzpr5FBQrvcvhNFmrEzQ2rDxTDnWCBtyt7pl",
       "publishedAt": "2026-11-18"
     },
@@ -557,8 +557,8 @@
       "titleEn": "INTRODUCING MEDIA PARTNERS",
       "summary": "Để hành trình TEDx NEU 2026: APORIA được diễn ra thành công và trọn vẹn.",
       "summaryEn": "To bring TEDx NEU 2026: APORIA to life with full impact, we gratefully acknowledge our partners and sponsors.",
-      "image": "/assets/images/news-post-1093826383690955.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid02yfazXXqXp7UWz2dyC6s5HpbVMRw78uLTYXaTxjaBDiwNMSb2icmLudicJXLRTDpql",
+      "image": "/assets/images/news-post-1093826383690955.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid0udzH3idy98WJRpku2fMsoqM13maQd9mdMyf87XXKaC71naTyRGSng8rhJsv7XiA7l",
       "publishedAt": "2026-11-16"
     },
     {
@@ -570,7 +570,7 @@
       "titleEn": "INTRODUCING COMPANION SPONSORS",
       "summary": "Để hành trình TEDx NEU 2026: APORIA được diễn ra thành công và trọn vẹn.",
       "summaryEn": "To bring TEDx NEU 2026: APORIA to life with full impact, we gratefully acknowledge our partners and sponsors.",
-      "image": "/assets/images/news-post-1092856483787945.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1092856483787945.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid032C9X7yyHN93wyqQFB12P6zyc3TcFKdJtVi4WLi8aKVGwEZFyLA6dr5CwhZXcgADzl",
       "publishedAt": "2026-11-15"
     },
@@ -583,8 +583,8 @@
       "titleEn": "After nearly a week of registration, the journey to find core companions to join",
       "summary": "Sau gần một tuần mở cổng đăng ký, hành trình tìm kiếm những mảnh ghép đồng hành cùng Ban Tổ chức TEDx NEU 2026 đã chính thức khép lại.",
       "summaryEn": "We deeply appreciate receiving such enthusiastic attention and thoughtfully crafted applications filled with your heart and dedication.",
-      "image": "/assets/images/news-post-1047721921634735.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid0p5i3XB8qqmTqZKk3jRfsj469DtSyk8ZZZjtcsoYtpi2NebYr9bpG5nbfhuo9a4hAl",
+      "image": "/assets/images/news-post-1047721921634735.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid02sw9khr4fhDtLsxUe2dzRBcUL9SPcYw2KSMSHKNgkbu9ULPDQegxAmnCKdV4oDjaAl",
       "publishedAt": "2026-10-01"
     },
     {
@@ -596,7 +596,7 @@
       "titleEn": "Continuing the journey of spreading valuable ideas, TEDx NEU 2026 officially opens",
       "summary": "Tiếp nối hành trình lan tỏa những ý tưởng giá trị, TEDx NEU 2026 chính thức mở đơn tìm kiếm những Cộng tác viên Truyền thông cùng đồng hành trên.",
       "summaryEn": "Inspired by the theme APORIA - GRACE AMIDST RIFT: Humanity in an Era of Social Polarization.",
-      "image": "/assets/images/news-post-1042671468806447.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1042671468806447.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02ZBCce72w7iBsfrtF4p3nYxsMhi1eyVz1P79uReVyNaG6JsWo3E6poxmGiZyvNiy2l",
       "publishedAt": "2026-09-25"
     },
@@ -609,8 +609,8 @@
       "titleEn": "Now imagine a forest being crowded with the most skilled hunters, each aims for a",
       "summary": "Hãy thử tưởng tượng một khu rừng hội tụ những người thợ săn lành nghề nhất.",
       "summaryEn": "1.",
-      "image": "/assets/images/news-post-1028633386876922.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid0V15kzn3eWpVuLCT82W7cxgbWS6ikMkgjpG8MTzFjPQVmAgXCBTHeGhCZvbaEP8f8l",
+      "image": "/assets/images/news-post-1028633386876922.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid02YrXUBSyUN7RgfFpmEwZkyRsHadqMk4qRKVy8PR5kecSU5qihxvjXdeythKVSbFNVl",
       "publishedAt": "2026-09-09"
     },
     {
@@ -622,7 +622,7 @@
       "titleEn": "You’ve just met someone new. Before you even get to ask what their favorite color",
       "summary": "Bạn vừa quen một người mới.",
       "summaryEn": "1. What is “Dichotomy”?",
-      "image": "/assets/images/news-post-1026925783714349.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1026925783714349.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0eBaV4hJcDeYNJoQLTjYEJV7aHALe43Y4qZWEkpgjA54de4a2Zq6v7yP3iS2XKbBcl",
       "publishedAt": "2026-09-07"
     },
@@ -635,7 +635,7 @@
       "titleEn": "Have you ever felt as though the entire universe was taking your side, with every",
       "summary": "Đã bao giờ bạn cảm thấy rằng dường như cả vũ trụ đang ủng hộ mình khi lướt đâu đâu cũng là những ý kiến tương đồng với quan điểm của mình chưa?",
       "summaryEn": "Perhaps many of us fall into this trap without even realizing it.",
-      "image": "/assets/images/news-post-1023456624061265.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1023456624061265.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0e8dVATZnzQcXc4JG7oHVp4LZptHE5xUyFjnV3Z3KD9etZgeEcp3ogyoSpLzv53QDl",
       "publishedAt": "2026-09-03"
     },
@@ -648,7 +648,7 @@
       "titleEn": "NATIONAL DAY 2/9 — 81 YEARS OF PRIDE & CONTINUITY",
       "summary": "“Độc lập - Tự do - Hạnh phúc” Sáu chữ thiêng liêng ấy chưa bao giờ tự nhiên mà có.",
       "summaryEn": "“Independence – Freedom – Happiness” — those six sacred words were never won effortlessly.",
-      "image": "/assets/images/news-post-1022263737513887.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1022263737513887.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02KRRMpP4BYDuvdJ2w2D84rDp5Gr8Jkr6Qnjuo7vAAFJjwineXuSkeR91a9Lycj97Rl",
       "publishedAt": "2026-09-02"
     },
@@ -661,8 +661,8 @@
       "titleEn": "“Sonder”: the moment we suddenly realize that every person we encounter is living a",
       "summary": "“Sonder”: khoảnh khắc ta chợt nhận ra rằng mỗi người mình gặp đều đang sống trong một cuộc đời của riêng họ - rộng lớn.",
       "summaryEn": "Every day, we cross paths with countless people. Some are only fleeting figures, while others accompany us for years on end.",
-      "image": "/assets/images/news-post-1020930307647230.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid02Kh9UwZjjDwtUbfex57RgtVQn3m8qNGHd75Rebwv9pkqFVpd6famxinxv8gkxmSKul",
+      "image": "/assets/images/news-post-1020930307647230.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid0G9WJ2Q7NNe1x2nYFPE4gcJbrVMWSr8B7UaCvnGG6huNH3v1afKJWsJ4hFEhNWSKPl",
       "publishedAt": "2026-08-31"
     },
     {
@@ -674,7 +674,7 @@
       "titleEn": "There are cold, impenetrable walls that are built not from bricks or stones, but",
       "summary": "Có những bức tường ngăn cách lạnh lẽo không phải bởi nó được xây bằng gạch đá.",
       "summaryEn": "The human instinct is to choose to protect themselves within the shadow of the comfort zone, where they do not have to confront inner turmoil.",
-      "image": "/assets/images/news-post-1019255874481340.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1019255874481340.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0nmG8zYThphzcb7WDmREDgLRhrQrE2Majz9v7ts6UGMipccWThfiZ2Cc2snBQfvrJl",
       "publishedAt": "2026-08-29"
     },
@@ -687,7 +687,7 @@
       "titleEn": "With the desire to create a space where differences are heard and understood, TEDx",
       "summary": "Với mong muốn tạo nên một không gian nơi những khác biệt được lắng nghe và thấu hiểu.",
       "summaryEn": "“APORIA - GRACE ADMIST RIFT” represents humanity amidst division.",
-      "image": "/assets/images/news-post-1014953598244901.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1014953598244901.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0upMzyjhTVfgT4RD1QHhaoRwYotKSmENQpEYjaCPXjVyvy5CEWg5bUv1GESgUZEtUl",
       "publishedAt": "2026-08-24"
     },
@@ -700,7 +700,7 @@
       "titleEn": "We are living in a world filled with differences - from perspectives, beliefs and",
       "summary": "Chúng ta đang sống trong một thế giới tràn ngập những khác biệt - từ quan điểm, niềm tin.",
       "summaryEn": "Amidst opposing currents of thought, prejudices and judgments quietly rise like invisible barriers.",
-      "image": "/assets/images/news-post-1012398998500361.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1012398998500361.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/1026439013718713:1026439013718713",
       "publishedAt": "2026-08-21"
     },
@@ -713,7 +713,7 @@
       "titleEn": "🎉 CHÚC MỪNG THÀNH VIÊN LƯƠNG LÔ PHÚ LỘC CÙNG ĐỘI THI QUALITY XUẤT SẮC GIÀNH NGÔI VỊ",
       "summary": "Trải qua các vòng thi đầy cam go và thử thách, thành viên Ban Tổ chức TEDx NEU 2026 Lương Lô Phú Lộc cùng đội thi QUALITY đã xuất sắc ghi tên mình.",
       "summaryEn": "Trải qua các vòng thi đầy cam go và thử thách, thành viên Ban Tổ chức TEDx NEU 2026 Lương Lô Phú Lộc cùng đội thi QUALITY đã xuất sắc ghi tên mình.",
-      "image": "/assets/images/news-post-1007256145681313.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1007256145681313.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02u6ujxWtgtH4BkJjybZ6tYB7przkxkbkbhtqRSMafqogjKXzeEG54oa8B8KFk14Jl",
       "publishedAt": "2026-08-15"
     },
@@ -726,8 +726,8 @@
       "titleEn": "When reason reaches an impasse and the distance seems impossible to bridge, THE",
       "summary": "Khi những lý lẽ đi vào bế tắc và khoảng cách tưởng chừng không thể lấp đầy, THE GRACE xuất hiện như một lời hồi đáp cho những rạn nứt đã qua.",
       "summaryEn": "Acknowledging these differences is also to give way to compassion and genuine listening.",
-      "image": "/assets/images/news-post-1004619392611655.jpg?v=202612240625",
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid02VJ5j1d89ARV8dF9HgbDgtUN1aAxDnkP42YukjSH5ECZwVmS2Sm8Uu6YZb4DPMd4l",
+      "image": "/assets/images/news-post-1004619392611655.jpg?v=202612241037",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid026LjnugYwzZoei95ZQ4CDKatbz5YozaGcyPtuteZFDbqKvUMuQx17wkdrGXioJrkxl",
       "publishedAt": "2026-08-12"
     },
     {
@@ -739,7 +739,7 @@
       "titleEn": "Each of us carries a “universe” of our own - shaped by different experiences",
       "summary": "Mỗi chúng ta đều mang trong mình một \"vũ trụ\" riêng được hình thành từ những trải nghiệm, ký ức, niềm tin, tổn thương và hệ giá trị khác nhau.",
       "summaryEn": "Not every difference can be reconciled, and not every belief can win the other over.",
-      "image": "/assets/images/news-post-1002903102783284.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1002903102783284.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0xhnJpRhxgsCdKmNmGU1YAPQ3kv9LXbbn4C3omugq8AKKr4RnbBW3DLG9PxaWaAXTl",
       "publishedAt": "2026-08-10"
     },
@@ -752,7 +752,7 @@
       "titleEn": "Every human being enters this world starting from an \"ego.\" It is not merely an",
       "summary": "Mỗi con người đến với thế giới đều bắt đầu từ một cái \"tôi\".",
       "summaryEn": "It is this very \"ego\" that makes any encounter between two people an interaction between two distinct individuals.",
-      "image": "/assets/images/news-post-1001242356282692.jpg?v=202612240625",
+      "image": "/assets/images/news-post-1001242356282692.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid03w4QLTWGCivxTUbAzTaEWoPZ3CSKqZBCDTuLtADBFMPKWtsEu51XX6xk6f3CrycBl",
       "publishedAt": "2026-08-08"
     },
@@ -765,7 +765,7 @@
       "titleEn": "12 puzzle pieces, 4 people, 1 table.",
       "summary": "12 mảnh ghép, 4 con người, 1 chiếc bàn. Họ ngồi rất gần nhau, nhưng đôi khi lại cách nhau cả một thế giới.",
       "summaryEn": "Sitting so close, yet sometimes feeling worlds apart. Does this distance stem from mismatched pieces? Or from hands holding on too tightly?",
-      "image": "/assets/images/news-post-998634309876830.jpg?v=202612240625",
+      "image": "/assets/images/news-post-998634309876830.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/1371194717677470/",
       "publishedAt": "2026-08-05"
     },
@@ -778,7 +778,7 @@
       "titleEn": "Four seasons have passed, but what TEDx NEU leaves behind has never just stopped on",
       "summary": "Bốn mùa đã đi qua, nhưng những điều TEDx NEU để lại chưa bao giờ chỉ dừng lại trên sân khấu.",
       "summaryEn": "To make this journey possible, TEDx NEU would like to express our deepest gratitude to the Speakers who trusted us with their stories.",
-      "image": "/assets/images/news-post-989959090744352.jpg?v=202612240625",
+      "image": "/assets/images/news-post-989959090744352.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02eoC7Sbdzd2pA2tMNXrS9cGMocM7cquut4iZhuQJT1ZUQXw6ZwjgkkiUsJQxrKRFpl",
       "publishedAt": "2026-07-26"
     },
@@ -791,7 +791,7 @@
       "titleEn": "Closing the journey of searching for the perfect puzzle pieces, the first meeting",
       "summary": "Khép lại hành trình tìm kiếm những mảnh ghép phù hợp, cuối cùng buổi gặp mặt đầu tiên của TEDx NEU 2026 đã được tổ chức thành công tốt đẹp.",
       "summaryEn": "With the convergence of talented and enthusiastic Collaborators, TEDx NEU 2026 promises to bring an explosive season filled with creative marks.",
-      "image": "/assets/images/news-post-964130139993914.jpg?v=202612240625",
+      "image": "/assets/images/news-post-964130139993914.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02DvXY2bEGhQtQFsEe3K3bGZ5dj7iM8bfb1euREraetuVy1xvxGxsBp3xFTZm5UCmfl",
       "publishedAt": "2026-06-25"
     },
@@ -804,7 +804,7 @@
       "titleEn": "Throughout the journey of seeking the missing pieces for TEDx NEU 2026, the",
       "summary": "Xuyên suốt chặng đường tìm kiếm những mảnh ghép tiềm năng cho mùa TEDx NEU 2026, Ban Tổ chức đã có cơ hội được lắng nghe những câu chuyện.",
       "summaryEn": "After a thorough process of consideration and evaluation, the Organizing Committee has selected the individuals who will join us in shaping a.",
-      "image": "/assets/images/news-post-959039330502995.jpg?v=202612240625",
+      "image": "/assets/images/news-post-959039330502995.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid063p2cFpwgu7ff8zp4HoMbfd9EejTo9NrhDi2MdxCZ9k7vnq4JztkZLdL7okUFrCkl",
       "publishedAt": "2026-06-19"
     },
@@ -817,7 +817,7 @@
       "titleEn": "The Interview Round of the TEDx NEU 2026 has officially come to an end, marking a",
       "summary": "Như vậy là Vòng Phỏng vấn đợt Tuyển Cộng Tác viên Ban Tổ chức TEDx NEU 2026 đã chính thức khép lại.",
       "summaryEn": "The Organizing Committee would like to express our deepest gratitude to all of you for taking the time to be interested in this year’s recruitment.",
-      "image": "/assets/images/news-post-956536217419973.jpg?v=202612240625",
+      "image": "/assets/images/news-post-956536217419973.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0bumYR5DLx15uUjAhZqxR3gN5sUrAxMkh4aaDTfaeHUSJnsRvuYm2yjHsgPPJYD3Xl",
       "publishedAt": "2026-06-16"
     },
@@ -830,7 +830,7 @@
       "titleEn": "The journey of MetamorphiX is a story of growth, where meaningful changes are built",
       "summary": "Hành trình của MetamorphiX là câu chuyện của sự trưởng thành, là hành trình của những đổi thay được tạo nên từ những bước đi rất nhỏ.",
       "summaryEn": "Before stepping into the upcoming interview, let’s take a moment with TEDx NEU to go over some key reminders so you can walk in with a confident.",
-      "image": "/assets/images/news-post-952710367802558.jpg?v=202612240625",
+      "image": "/assets/images/news-post-952710367802558.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid05xZzEXbm8QGTnBpD7eyCfz3rWVLeD7pxevaZUAvToAqWS2PV9Rhqo7QffnZFxukml",
       "publishedAt": "2026-06-12"
     },
@@ -843,7 +843,7 @@
       "titleEn": "After the application period came to a close, TEDx NEU received an incredible",
       "summary": "Sau khoảng thời gian mở đơn, TEDx NEU đã nhận được rất nhiều sự quan tâm và những lá đơn mang màu sắc riêng biệt từ các bạn ứng viên.",
       "summaryEn": "MetamorphiX has always believed that no two journeys are ever the same.",
-      "image": "/assets/images/news-post-948922284848033.jpg?v=202612240625",
+      "image": "/assets/images/news-post-948922284848033.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02oRbMTDqLQgJPF57S3hdXZHaMKsLwgHLzdqwnmZ8j2Dxw7D3Hv1ja5ZmQbAPBcASPl",
       "publishedAt": "2026-06-07"
     },
@@ -856,7 +856,7 @@
       "titleEn": "After roughly two weeks of opening the application, the journey to find the missing",
       "summary": "Sau gần hai tuần mở đơn, hành trình tìm kiếm những mảnh ghép cho Ban Tổ chức TEDx NEU 2026 đã chính thức khép lại.",
       "summaryEn": "And to ensure the review process is conducted as carefully and thoroughly as possible.",
-      "image": "/assets/images/news-post-944298791977049.jpg?v=202612240625",
+      "image": "/assets/images/news-post-944298791977049.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0Ltc5sgeZ6aDWCqtmN9yPh5X5A4C3kaJKvh6shXQQadWdknH3T7rgKi8H4ZB2Mxs5l",
       "publishedAt": "2026-06-03"
     },
@@ -869,7 +869,7 @@
       "titleEn": "The MetamorphiX journey of breaking free from the cocoon is gradually coming to an",
       "summary": "Hành trình phá kén MetamorphiX đang dần đi tới hồi kết với những lá đơn vô cùng chỉn chu và chất lượng.",
       "summaryEn": "To ensure these ideas are captured and shared in their fullest form across every piece of footage and every emotion-filled frame.",
-      "image": "/assets/images/news-post-943300432076885.jpg?v=202612240625",
+      "image": "/assets/images/news-post-943300432076885.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02Q3kLCAEwLr83Cx8M6J2UxbePG2UnHBdh53amyuBmEo8pipSAWXGXrfNYnyATS7EKl",
       "publishedAt": "2026-06-01"
     },
@@ -882,7 +882,7 @@
       "titleEn": "After the application period, TEDx NEU would like to express our sincere gratitude",
       "summary": "Sau thời gian mở đơn, TEDx NEU xin gửi lời cảm ơn chân thành tới tất cả các bạn đã quan tâm và tham gia ứng tuyển đợt tuyển Cộng tác viên năm 2026.",
       "summaryEn": "In response to the rapid surge in the number of applications and to give candidates more time to complete their profiles.",
-      "image": "/assets/images/news-post-939779159095679.jpg?v=202612240625",
+      "image": "/assets/images/news-post-939779159095679.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02LtpfjdcqggcDsJmN8UmkQ8wfvpHEmGfeVEFp3eLAXFed2TYfwLRSxcKUhe2uyc63l",
       "publishedAt": "2026-05-28"
     },
@@ -895,7 +895,7 @@
       "titleEn": "ONLY 12 HOURS LEFT UNTIL THE TEDx NEU 2026 MEMBER APPLICATION CLOSES!",
       "summary": "CHỈ CÒN 12 GIỜ NỮA THÔI LÀ ĐƠN TUYỂN THÀNH VIÊN TEDx NEU 2026 SẼ KHÉP LẠI! Hành trình tìm kiếm những người đồng hành mới đang dần đi đến hồi kết.",
       "summaryEn": "The journey to find new companions is coming to an end.",
-      "image": "/assets/images/news-post-939513692455559.jpg?v=202612240625",
+      "image": "/assets/images/news-post-939513692455559.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid036paoSjGiG4kHAZmwwu8Ph1jPg3JtiXPXjQcpUhLPcJsPcRxbeTermXzP3iSfrruSl",
       "publishedAt": "2026-05-28"
     },
@@ -908,7 +908,7 @@
       "titleEn": "The journey to find Organizing Committee Collaborators for TEDx NEU 2026 is coming",
       "summary": "Chặng đường tìm kiếm Cộng tác viên Ban Tổ chức TEDx NEU 2026 đang bước vào những ngày cuối cùng.",
       "summaryEn": "But here’s the thing: growth rarely demands perfection right from the starting line.",
-      "image": "/assets/images/news-post-938925862514342.jpg?v=202612240625",
+      "image": "/assets/images/news-post-938925862514342.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0KyR1nvn14qGX8bpZGDgK6PFvVGo7rpiqPMLCJ6SXaraKdpkJxjhFuDaj3C96Pov6l",
       "publishedAt": "2026-05-27"
     },
@@ -921,7 +921,7 @@
       "titleEn": "As the TEDx NEU 2026 Collaborator Recruitment season approaches, you may be",
       "summary": "Đứng trước mùa tuyển Cộng Tác viên Ban Tổ chức TEDx NEU 2026, có lẽ bạn đang cân nhắc đâu sẽ là phân ban phù hợp nhất với mình.",
       "summaryEn": "Becoming a Collaborator of the Organizing Committee is not only an opportunity to accompany an inspiring event.",
-      "image": "/assets/images/news-post-937045356035726.jpg?v=202612240625",
+      "image": "/assets/images/news-post-937045356035726.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02XDx3EhjYZJnPDWtKzex6JVgWH7NdkqPDqtdo2Me3Mya43qeeyyAnFQJD5qFRXBR2l",
       "publishedAt": "2026-05-25"
     },
@@ -934,7 +934,7 @@
       "titleEn": "In a world that constantly rushes to define “maturity” by pre-existing stereotypes",
       "summary": "Giữa một thế giới luôn vội vàng định nghĩa “trưởng thành” bằng những khuôn mẫu sẵn có.",
       "summaryEn": "MetamorphiX is a journey of young people who are learning to grow at their own pace: to try, to fail, to change.",
-      "image": "/assets/images/news-post-935580449515550.jpg?v=202612240625",
+      "image": "/assets/images/news-post-935580449515550.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0d7859pnYNmvmU6AT5z5bgucY1w6CUjLdnv7Wgem9u4ZxJ1SXryN1dgMfJdqizXKnl",
       "publishedAt": "2026-05-23"
     },
@@ -947,7 +947,7 @@
       "titleEn": "⏰ Application round: 20/05 - 28/05/2026",
       "summary": "Tiếp nối hành trình lan tỏa những ý tưởng truyền cảm hứng và những giá trị tích cực qua 4 mùa tổ chức.",
       "summaryEn": "⏰ Interview round: 13/06 - 14/06/2026 Continuing the journey of spreading inspiring ideas and positive values through 4 seasons.",
-      "image": "/assets/images/news-post-933085256431736.jpg?v=202612240625",
+      "image": "/assets/images/news-post-933085256431736.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid09Q5n8WftESn9hu8AwMP5j8n53u6wUt1usZDkLQUMxyffx1EWryQtyoF4oLJLvwd8l",
       "publishedAt": "2026-05-20"
     },
@@ -960,7 +960,7 @@
       "titleEn": "There are times when you look around and wonder, “Why does everyone seem to know",
       "summary": "Có những lúc, bạn nhìn xung quanh và tự hỏi “Tại sao ai cũng có vẻ đã biết mình đang đi đâu.",
       "summaryEn": "The world unknowingly places upon our shoulders a ticking clock, urging us to grow up, to “mature”.",
-      "image": "/assets/images/news-post-931435346596727.jpg?v=202612240625",
+      "image": "/assets/images/news-post-931435346596727.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/3434870290015919/",
       "publishedAt": "2026-05-18"
     },
@@ -973,7 +973,7 @@
       "titleEn": "A new journey of TEDx NEU has officially begun, opening the next chapter filled",
       "summary": "Một hành trình mới của TEDx NEU chính thức bắt đầu, mở ra chương tiếp theo với nhiều kỳ vọng, dấu ấn và nguồn cảm hứng mới.",
       "summaryEn": "Each season of TEDx NEU is built upon the belief in the power of ideas that can spark change.",
-      "image": "/assets/images/news-post-929703866769875.jpg?v=202612240625",
+      "image": "/assets/images/news-post-929703866769875.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0bFSb9EFrqym8cSFY1Tm3hC2v34PBonHcrdndL8Qyga4XvopwyN74oTZzyXdC4iNkl",
       "publishedAt": "2026-05-16"
     },
@@ -986,7 +986,7 @@
       "titleEn": "In an ever-changing world, young people gradually become accustomed to pursuing",
       "summary": "Giữa một thế giới luôn chuyển động không ngừng, người trẻ dần quen với việc chạy theo những “thước đo” được định sẵn.",
       "summaryEn": "However, maturity has never been a race.",
-      "image": "/assets/images/news-post-924661290607466.jpg?v=202612240625",
+      "image": "/assets/images/news-post-924661290607466.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/1598724401194888:1598724401194888",
       "publishedAt": "2026-05-10"
     },
@@ -999,7 +999,7 @@
       "titleEn": "[HTTT]",
       "summary": "TEDx CNN Youth | 6 HUES, 1 MASTERPIECE: UNVEILING THE HIDDEN ACANTHUS (English comment below) THÔNG TIN SỰ KIỆN ——————————————— Tại TEDx CNN Youth.",
       "summaryEn": "TEDx CNN Youth | 6 HUES, 1 MASTERPIECE: UNVEILING THE HIDDEN ACANTHUS (English comment below) THÔNG TIN SỰ KIỆN ——————————————— Tại TEDx CNN Youth.",
-      "image": "/assets/images/news-post-923678510705744.jpg?v=202612240625",
+      "image": "/assets/images/news-post-923678510705744.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid036ctQAvtD6LQK3ow2LGZfNPDpybC3HyGVrBvoJEQye3cgDakacTzQ4Z8oATMVNLYMl",
       "publishedAt": "2026-05-09"
     },
@@ -1012,7 +1012,7 @@
       "titleEn": "[HTTT]",
       "summary": "TEDxTHUONGMAI UNIVERSITY 2026 | OFFICIAL CALL FOR ORGANIZING COMMITTEE MEMBERS Tiếp nối những thành công rực rỡ của mùa trước.",
       "summaryEn": "TEDxTHUONGMAI UNIVERSITY 2026 | OFFICIAL CALL FOR ORGANIZING COMMITTEE MEMBERS Tiếp nối những thành công rực rỡ của mùa trước.",
-      "image": "/assets/images/news-post-845978961809033.jpg?v=202612240625",
+      "image": "/assets/images/news-post-845978961809033.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0CtMS8udWkvXyxdZ4VrhEnNUFBuqiiJgorio4soXHA1bHoKixGdYUBEjfBn6hiVbWl",
       "publishedAt": "2026-02-03"
     },
@@ -1025,7 +1025,7 @@
       "titleEn": "🎉 CHÚC MỪNG HAI THÀNH VIÊN TEDx NEU CÙNG ĐỘI THI \"MASTERCHEF\" XUẤT SẮC GIÀNH NGÔI",
       "summary": "Trải qua 3 vòng thi với nhiều thử thách về ý tưởng, triển khai và làm việc nhóm.",
       "summaryEn": "Trải qua 3 vòng thi với nhiều thử thách về ý tưởng, triển khai và làm việc nhóm.",
-      "image": "/assets/images/news-post-845155835224679.jpg?v=202612240625",
+      "image": "/assets/images/news-post-845155835224679.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid02Y565QcQia1WUbM7tqLFZyCSKkjm2MAGg8VXsqFw8VQRW8UHxs2tRe3eTh6X5M1bml",
       "publishedAt": "2026-02-02"
     },
@@ -1038,7 +1038,7 @@
       "titleEn": "In a world where everyone is trying to “speak up,” being truly heard has never been",
       "summary": "Giữa một thế giới nơi ai cũng cố gắng “lên tiếng”, được lắng nghe chưa bao giờ là điều hiển nhiên.",
       "summaryEn": "“Maybe we don't have to be loud and we can be quiet but memorable.” In his talk on the TEDx NEU 2025 - RESONANCE stage, Mr.",
-      "image": "/assets/images/news-post-832119976528265.jpg?v=202612240625",
+      "image": "/assets/images/news-post-832119976528265.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/890873133592753/",
       "publishedAt": "2026-01-17"
     },
@@ -1051,7 +1051,7 @@
       "titleEn": "Between dreams and reason, between creativity and rigid frameworks, young people",
       "summary": "Giữa những mộng mơ và lý trí, giữa sáng tạo và những khuôn khổ, người trẻ thường băn khoăn trước câu hỏi: làm sao để sống còn trong một thế giới.",
       "summaryEn": "In seeking an answer to this dilemma, speaker Nguyễn Hoàng Hiệp offered a fresh perspective on the art of balance: where creativity is nurtured by.",
-      "image": "/assets/images/news-post-829016683505261.jpg?v=202612240625",
+      "image": "/assets/images/news-post-829016683505261.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/1624862385189705/",
       "publishedAt": "2026-01-13"
     },
@@ -1064,7 +1064,7 @@
       "titleEn": "Some stories are too deep to be fully told in words, and some emotions go far",
       "summary": "Có những câu chuyện khó kể hết bằng lời, và có những ngôn từ không thể truyền tải hết bằng âm thanh.",
       "summaryEn": "For nearly 20 years, audiences have known dancer Hoa Duc Cong through his ever-evolving popping movements.",
-      "image": "/assets/images/news-post-826195920454004.jpg?v=202612240625",
+      "image": "/assets/images/news-post-826195920454004.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/1689830635315259/",
       "publishedAt": "2026-01-09"
     },
@@ -1077,7 +1077,7 @@
       "titleEn": "In a context where creativity is increasingly shaped by the speed and trends of the",
       "summary": "Trong bối cảnh sáng tạo chịu nhiều tác động từ tốc độ và xu hướng của thời đại số.",
       "summaryEn": "To fully embrace this message, let’s revisit the profound and inspiring talk by speaker Đặng Quang Dũng at TEDx NEU 2025 - RESONANCE stage!",
-      "image": "/assets/images/news-post-821737297566533.jpg?v=202612240625",
+      "image": "/assets/images/news-post-821737297566533.jpg?v=202612241037",
       "url": "https://www.facebook.com/reel/4970930713133311/",
       "publishedAt": "2026-01-03"
     },
@@ -1090,12 +1090,48 @@
       "titleEn": "For an event to be truly successful, it requires more than just inspiration and",
       "summary": "Để một sự kiện có thể diễn ra trọn vẹn, không chỉ cần cảm hứng và nhiệt huyết, mà còn cần những nền móng vững vàng được xây dựng từ phía sau.",
       "summaryEn": "Throughout TEDx NEU 2025, the S&B Team did more than just manage partners and budgets.",
-      "image": "/assets/images/news-post-820341984372731.jpg?v=202612240625",
+      "image": "/assets/images/news-post-820341984372731.jpg?v=202612241037",
       "url": "https://www.facebook.com/tedxneu/posts/pfbid0NvYysL83u5tSvQePzD1mQ5Hvb16skho24ZPGUbnzVJ8EvWPkP1Fp8K35XAtiwXuVl",
       "publishedAt": "2026-01-01"
     }
   ],
   "extendedPosts": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "vnexpress-edu",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "title": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
+      "titleEn": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
+      "summary": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự",
+      "summaryEn": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự",
+      "url": "https://vnexpress.net/chang-trai-mo-coi-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-5158967.html",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "dantri-edu",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "title": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "titleEn": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "summary": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
+      "summaryEn": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
+      "url": "https://dantri.com.vn/giao-duc/bo-truong-hoang-minh-son-neu-huong-giai-quyet-tinh-trang-thieu-cho-hoc-20261224091738958.htm",
+      "publishedAt": "2026-12-24"
+    },
     {
       "id": "ext-thanhnien-edu-1",
       "postId": "",
@@ -1133,42 +1169,6 @@
       "publishedAt": "2026-12-23"
     },
     {
-      "id": "ext-vnexpress-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "vnexpress-edu",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "titleEn": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "summary": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
-      "summaryEn": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
-      "url": "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "dantri-edu",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "title": "Lại nở rộ chiêu lừa đảo học bổng du học, yêu cầu sinh viên phải có 4,9 tỷ",
-      "titleEn": "Lại nở rộ chiêu lừa đảo học bổng du học, yêu cầu sinh viên phải có 4,9 tỷ",
-      "summary": "(Dân trí) - Trong văn bản, các đối tượng mạo danh tên, con dấu và chữ ký lãnh đạo nhà trường để yêu cầu sinh viên cung cấp sao kê ngân hàng và chứng minh tài chính lên đến hàng tỷ",
-      "summaryEn": "(Dân trí) - Trong văn bản, các đối tượng mạo danh tên, con dấu và chữ ký lãnh đạo nhà trường để yêu cầu sinh viên cung cấp sao kê ngân hàng và chứng minh tài chính lên đến hàng tỷ",
-      "url": "https://dantri.com.vn/giao-duc/lai-no-ro-chieu-lua-dao-hoc-bong-du-hoc-yeu-cau-sinh-vien-phai-co-49-ty-20261223121408418.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
       "id": "ext-ted-blog-1",
       "postId": "",
       "kind": "extended",
@@ -1187,22 +1187,22 @@
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "ext-thanhnien-edu-2",
+      "id": "ext-vnexpress-edu-2",
       "postId": "",
       "kind": "extended",
-      "sourceId": "thanhnien-edu",
+      "sourceId": "vnexpress-edu",
       "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
       },
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "title": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "titleEn": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "summary": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
-      "summaryEn": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
-      "url": "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm",
-      "publishedAt": "2026-12-23"
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "title": "Dấu ấn 4 mùa Herbalife đồng hành 'Sinh viên Thế hệ mới'",
+      "titleEn": "Dấu ấn 4 mùa Herbalife đồng hành 'Sinh viên Thế hệ mới'",
+      "summary": "Từ tiếp sức dinh dưỡng, chia sẻ kinh nghiệm thực tiễn đến khích lệ những sáng kiến vì cộng đồng, Herbalife Việt Nam tiếp tục lan tỏa thông điệp \"Dinh dưỡng lành mạnh tiếp sức nhịp",
+      "summaryEn": "Từ tiếp sức dinh dưỡng, chia sẻ kinh nghiệm thực tiễn đến khích lệ những sáng kiến vì cộng đồng, Herbalife Việt Nam tiếp tục lan tỏa thông điệp \"Dinh dưỡng lành mạnh tiếp sức nhịp",
+      "url": "https://vnexpress.net/dau-an-4-mua-herbalife-dong-hanh-sinh-vien-the-he-moi-5159444.html",
+      "publishedAt": "2026-12-24"
     }
   ],
   "ecosystemLinks": [

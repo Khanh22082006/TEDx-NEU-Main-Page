@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-24T06:25:33+07:00",
+  "updatedAt": "2026-12-24T10:36:56+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
+      "titleEn": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
+      "summary": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự",
+      "summaryEn": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự",
+      "href": "https://vnexpress.net/chang-trai-mo-coi-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-5158967.html",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "titleEn": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "summary": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
+      "summaryEn": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
+      "href": "https://dantri.com.vn/giao-duc/bo-truong-hoang-minh-son-neu-huong-giai-quyet-tinh-trang-thieu-cho-hoc-20261224091738958.htm",
+      "publishedAt": "2026-12-24"
+    },
     {
       "id": "ext-thanhnien-edu-1",
       "sourceId": "thanhnien-edu",
@@ -36,40 +70,6 @@
       "publishedAt": "2026-12-23"
     },
     {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "titleEn": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "summary": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
-      "summaryEn": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
-      "href": "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Lại nở rộ chiêu lừa đảo học bổng du học, yêu cầu sinh viên phải có 4,9 tỷ",
-      "titleEn": "Lại nở rộ chiêu lừa đảo học bổng du học, yêu cầu sinh viên phải có 4,9 tỷ",
-      "summary": "(Dân trí) - Trong văn bản, các đối tượng mạo danh tên, con dấu và chữ ký lãnh đạo nhà trường để yêu cầu sinh viên cung cấp sao kê ngân hàng và chứng minh tài chính lên đến hàng tỷ",
-      "summaryEn": "(Dân trí) - Trong văn bản, các đối tượng mạo danh tên, con dấu và chữ ký lãnh đạo nhà trường để yêu cầu sinh viên cung cấp sao kê ngân hàng và chứng minh tài chính lên đến hàng tỷ",
-      "href": "https://dantri.com.vn/giao-duc/lai-no-ro-chieu-lua-dao-hoc-bong-du-hoc-yeu-cau-sinh-vien-phai-co-49-ty-20261223121408418.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -87,6 +87,40 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Dấu ấn 4 mùa Herbalife đồng hành 'Sinh viên Thế hệ mới'",
+      "titleEn": "Dấu ấn 4 mùa Herbalife đồng hành 'Sinh viên Thế hệ mới'",
+      "summary": "Từ tiếp sức dinh dưỡng, chia sẻ kinh nghiệm thực tiễn đến khích lệ những sáng kiến vì cộng đồng, Herbalife Việt Nam tiếp tục lan tỏa thông điệp \"Dinh dưỡng lành mạnh tiếp sức nhịp",
+      "summaryEn": "Từ tiếp sức dinh dưỡng, chia sẻ kinh nghiệm thực tiễn đến khích lệ những sáng kiến vì cộng đồng, Herbalife Việt Nam tiếp tục lan tỏa thông điệp \"Dinh dưỡng lành mạnh tiếp sức nhịp",
+      "href": "https://vnexpress.net/dau-an-4-mua-herbalife-dong-hanh-sinh-vien-the-he-moi-5159444.html",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Giỏi lý thuyết, thiếu thực tế: Sinh viên bị doanh nghiệp \"loại thẳng\"",
+      "titleEn": "Giỏi lý thuyết, thiếu thực tế: Sinh viên bị doanh nghiệp \"loại thẳng\"",
+      "summary": "(Dân trí) - Chủ hãng luật chia sẻ nhiều sinh viên có hồ sơ ấn tượng, tiếng Anh tốt vẫn rớt phỏng vấn vì thiếu thực tế, trong khi không ít người học ở trường bình thường nhưng cầu",
+      "summaryEn": "(Dân trí) - Chủ hãng luật chia sẻ nhiều sinh viên có hồ sơ ấn tượng, tiếng Anh tốt vẫn rớt phỏng vấn vì thiếu thực tế, trong khi không ít người học ở trường bình thường nhưng cầu",
+      "href": "https://dantri.com.vn/giao-duc/gioi-ly-thuyet-thieu-thuc-te-sinh-vien-bi-doanh-nghiep-loai-thang-20261223085015806.htm",
+      "publishedAt": "2026-12-24"
+    },
+    {
       "id": "ext-thanhnien-edu-2",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
@@ -98,8 +132,8 @@
       },
       "title": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
       "titleEn": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "summary": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
-      "summaryEn": "Nhà xuất bản (NXB) Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra",
+      "summary": "Nhà xuất bản Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra kênh bán",
+      "summaryEn": "Nhà xuất bản Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra kênh bán",
       "href": "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm",
       "publishedAt": "2026-12-23"
     },
@@ -121,40 +155,6 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Thủ khoa học Y không tốn tiền nhà, đạt 8.0 IELTS",
-      "titleEn": "Thủ khoa học Y không tốn tiền nhà, đạt 8.0 IELTS",
-      "summary": "Gần như tự lo được mọi chi phí đại học nhờ học bổng và làm gia sư, Quốc Đạt còn tốt nghiệp thủ khoa ngành Y kèm IELTS 8.0, đỗ chương trình bác sĩ nội trú",
-      "summaryEn": "Gần như tự lo được mọi chi phí đại học nhờ học bổng và làm gia sư, Quốc Đạt còn tốt nghiệp thủ khoa ngành Y kèm IELTS 8.0, đỗ chương trình bác sĩ nội trú",
-      "href": "https://vnexpress.net/thu-khoa-hoc-y-khong-ton-tien-nha-dat-8-0-ielts-5158158.html",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Thêm trường học ở TPHCM cho sinh viên về quê đón Tết Nguyên đán đến 37 ngày",
-      "titleEn": "Thêm trường học ở TPHCM cho sinh viên về quê đón Tết Nguyên đán đến 37 ngày",
-      "summary": "(Dân trí) - Một số trường điều chỉnh kế hoạch dạy và học dịp Tết Nguyên đán Đinh Mùi 2027 giúp sinh viên có thời gian dài về quê, nhất là những người phải di chuyển quãng đường xa",
-      "summaryEn": "(Dân trí) - Một số trường điều chỉnh kế hoạch dạy và học dịp Tết Nguyên đán Đinh Mùi 2027 giúp sinh viên có thời gian dài về quê, nhất là những người phải di chuyển quãng đường xa",
-      "href": "https://dantri.com.vn/giao-duc/them-truong-hoc-o-tphcm-cho-sinh-vien-ve-que-don-tet-nguyen-dan-den-37-ngay-20261222230654404.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -170,6 +170,40 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
+      "titleEn": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
+      "summary": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn về tiêu chuẩn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
+      "summaryEn": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn về tiêu chuẩn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
+      "href": "https://vnexpress.net/giao-su-pho-giao-su-khong-con-la-danh-vi-suot-doi-5159481.html",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Lại nở rộ chiêu lừa đảo học bổng du học, yêu cầu sinh viên phải có 4,9 tỷ",
+      "titleEn": "Lại nở rộ chiêu lừa đảo học bổng du học, yêu cầu sinh viên phải có 4,9 tỷ",
+      "summary": "(Dân trí) - Trong văn bản, các đối tượng mạo danh tên, con dấu và chữ ký lãnh đạo nhà trường để yêu cầu sinh viên cung cấp sao kê ngân hàng và chứng minh tài chính lên đến hàng tỷ",
+      "summaryEn": "(Dân trí) - Trong văn bản, các đối tượng mạo danh tên, con dấu và chữ ký lãnh đạo nhà trường để yêu cầu sinh viên cung cấp sao kê ngân hàng và chứng minh tài chính lên đến hàng tỷ",
+      "href": "https://dantri.com.vn/giao-duc/lai-no-ro-chieu-lua-dao-hoc-bong-du-hoc-yeu-cau-sinh-vien-phai-co-49-ty-20261223121408418.htm",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -204,40 +238,6 @@
       "summaryEn": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
       "href": "http://go.ted.com/ericquintane",
       "publishedAt": "2026-12-21"
-    },
-    {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Bộ GD-ĐT: Thi lớp 10 chuyên không chỉ tìm học sinh giỏi một môn",
-      "titleEn": "Bộ GD-ĐT: Thi lớp 10 chuyên không chỉ tìm học sinh giỏi một môn",
-      "summary": "Ngoài kiến thức môn chuyên, học sinh cần nền tảng tư duy, lập luận, giải quyết vấn đề, nên Bộ GD-ĐT dự kiến đưa phần đọc hiểu, chiếm 45-50% vào bài thi lớp 10 chuyên",
-      "summaryEn": "Ngoài kiến thức môn chuyên, học sinh cần nền tảng tư duy, lập luận, giải quyết vấn đề, nên Bộ GD-ĐT dự kiến đưa phần đọc hiểu, chiếm 45-50% vào bài thi lớp 10 chuyên",
-      "href": "https://vnexpress.net/bo-giao-duc-noi-gi-ve-de-xuat-thay-doi-cau-truc-de-thi-lop-10-chuyen-5159138.html",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Trường học sẵn sàng cho AI: Yêu cầu mới đối với lãnh đạo giáo dục",
-      "titleEn": "Trường học sẵn sàng cho AI: Yêu cầu mới đối với lãnh đạo giáo dục",
-      "summary": "(Dân trí) - Trí tuệ nhân tạo không chỉ thay đổi phương thức dạy và học mà còn đặt ra yêu cầu đổi mới cách thức lãnh đạo, quản trị và vận hành trường học. Đây là trọng tâm của diễn",
-      "summaryEn": "(Dân trí) - Trí tuệ nhân tạo không chỉ thay đổi phương thức dạy và học mà còn đặt ra yêu cầu đổi mới cách thức lãnh đạo, quản trị và vận hành trường học. Đây là trọng tâm của diễn",
-      "href": "https://dantri.com.vn/giao-duc/truong-hoc-san-sang-cho-ai-yeu-cau-moi-doi-voi-lanh-dao-giao-duc-20261223194806633.htm",
-      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-ted-blog-3",
