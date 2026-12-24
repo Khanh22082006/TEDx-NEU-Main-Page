@@ -4,8 +4,8 @@
     "page_id": "100091908103987",
     "delegate_page_id": "107577742317705",
     "page_name": "TEDx NEU",
-    "followers_text": "15.026 người theo dõi · 2.523 người đang nói về điều này",
-    "scraped_at_utc": "2026-12-24T02:50:47Z",
+    "followers_text": "15.031 người theo dõi · 1.711 người đang nói về điều này",
+    "scraped_at_utc": "2026-12-24T14:09:46Z",
     "access_mechanism": "Unauthenticated Playwright Chromium + ProfileCometTimelineFeedRefetchQuery GraphQL pagination",
     "limits_and_notes": [
       "Public posts only (no Page Access Token or user cookies required).",
@@ -15,14 +15,39 @@
     ],
     "date_range": {
       "earliest_utc": "2023-04-20T12:59:55Z",
-      "latest_utc": "2026-12-23T13:00:04Z",
+      "latest_utc": "2026-12-24T13:00:06Z",
       "earliest_vn": "2023-04-20 19:59:55",
-      "latest_vn": "2026-12-23 20:00:04"
+      "latest_vn": "2026-12-24 20:00:06"
     },
     "batches_fetched": 116,
-    "total_posts": 377
+    "total_posts": 378
   },
   "posts": [
+    {
+      "post_id": "1134445742962352",
+      "permalink_url": "https://www.facebook.com/tedxneu/posts/pfbid0M9ttuHx6ucKvQ8dNUcRwZXZwqMrx2iYNgB1zvnhwWzsyfNfifZ7nwiGQXXneRCnxl",
+      "creation_time": 1798117206,
+      "created_at_vn": "2026-12-24 20:00:06",
+      "date_vn": "2026-12-24",
+      "year": 2026,
+      "month": "2026-12",
+      "phase_id": "main_identity_2026_07_26_onward",
+      "message": "𝐓𝐄𝐃𝐱 𝐍𝐄𝐔 𝟐𝟎𝟐𝟔 || LỜI CẢM ƠN ĐẾN DIỄN GIẢ NGUYỄN THANH TÂM CÙNG BÀI DIỄN THUYẾT “KIND TO STRANGERS, HARSH TO LOVED ONES”\n\nTrong phần chia sẻ của mình tại buổi diễn thuyết của 𝐓𝐄𝐃𝐱 𝐍𝐄𝐔 𝟐𝟎𝟐𝟔, diễn giả Nguyễn Thanh Tâm, Giám đốc BasicNeeds Việt Nam, đã chạm vào một điểm rất đỗi quen thuộc trong đời sống hiện đại qua chủ đề \"Kind to strangers, harsh to loved ones\". Cô mở đầu bài nói bằng chính câu chuyện của bản thân sau một ngày làm việc tồi tệ dưới cơn mưa tầm tã. Khi bị một người lạ vô tình làm bắn nước bẩn lên người, cô vẫn điềm tĩnh trấn an rằng không sao cả, thế nhưng vừa về tới nhà nghe mẹ lo lắng quở trách, cô đã buột miệng gắt lên và muốn mẹ để mình yên. Khoảnh khắc cô đặt câu hỏi vì sao chúng ta lại luôn trở nên gay gắt với người thân mỗi khi năng lượng cạn kiệt, rất nhiều khán giả dưới hội trường đã lặng đi khi thấy chính bóng dáng mình trong câu chuyện ấy.\n\n“Why do we offer endless patience to strangers, yet unleash our hardest words on those who love us most?”. Từ trăn trở đó, dưới góc nhìn của một chuyên gia trong lĩnh vực sức khỏe tâm thần cộng đồng, cô Thanh Tâm đã lý giải ba nguyên nhân sâu xa tạo nên nghịch lý này. Thứ nhất là sự cạn kiệt dung lượng cảm xúc khi ta đã tiêu hao gần như toàn bộ năng lượng để giữ chiếc mặt nạ xã hội suốt cả ngày dài. Thứ hai là vùng an toàn vô tình trở nên độc hại, bởi tiềm thức tin rằng gia đình sẽ không bao giờ bỏ rơi mình khiến ta dễ dàng hạ bỏ rào chắn kiểm soát và trút mọi ấm ức lên người thân. Cuối cùng là những kỳ vọng ngầm rằng bố mẹ phải hiểu mình cùng các tổn thương cũ chưa được chữa lành. Khi vòng lặp nổi nóng rồi lại tự dằn vặt kéo dài, áp lực chồng chất sẽ dần bào mòn sự gắn kết gia đình và lấy đi lá chắn tâm lý quan trọng nhất giúp ta đứng vững trước nguy cơ trầm cảm.\n\nĐể sự tử tế không bị bỏ lại ngoài cánh cửa, diễn giả mang đến ba phương pháp ứng dụng gần gũi trong giao tiếp và quản lý căng thẳng hằng ngày. Trước hết, mỗi người cần tự tạo cho mình một vùng đệm chuyển tiếp kéo dài khoảng 10 đến 15 phút khi vừa về nhà, dừng lại hít thở sâu và lên tiếng mạch lạc để xin chút không gian nghỉ ngơi thay vì vội vàng tương tác lúc đã kiệt sức. Tiếp đến là thực hành thấu cảm đảo ngược, tập nhìn xuyên qua lớp vỏ cằn nhằn của thế hệ cha mẹ để nhận ra nhu cầu muốn trò chuyện và kết nối ẩn sâu bên trong. Song song với đó, thay vì phản ứng bằng những lời buộc tội, ta có thể học cách chia sẻ lành mạnh dựa trên việc nêu rõ điều mình quan sát mà không phán xét, gọi tên cảm xúc thật, bày tỏ nhu cầu cá nhân và đưa ra lời đề nghị cụ thể.\n\nKhép lại bài diễn thuyết, cô gửi gắm một góc nhìn đầy chiêm nghiệm rằng sức khỏe tâm thần cộng đồng không phải điều gì xa vời nằm sau cánh cửa bệnh viện. Như cô chia sẻ trên sân khấu: “Community well-being is how we talk, how we listen, how we react, how we respond and it starts at the dinner table.” Sự bình yên của mỗi người bắt đầu từ chính bầu không khí trong căn bếp và phòng khách gia đình, từ việc ta biết sạc lại nguồn pin cảm xúc bằng những phút giây tĩnh lặng thay vì dùng chút năng lượng cuối cùng để làm tổn thương những người luôn âm thầm chờ đợi mình trở về.\n\nBan Tổ chức 𝐓𝐄𝐃𝐱 𝐍𝐄𝐔 𝟐𝟎𝟐𝟔 xin gửi lời cảm ơn chân thành đến Diễn giả Nguyễn Thanh Tâm vì đã mang đến một phần chia sẻ gần gũi, chân thực và giàu giá trị thực tiễn. Hy vọng rằng những câu chuyện cùng thông điệp sâu sắc từ cô sẽ giúp mỗi khán giả biết lắng nghe nội tâm nhiều hơn, học cách cất lại những mệt mỏi ngoài cánh cửa và dành trọn sự kiên nhẫn, dịu dàng cho những người thương yêu nhất bên cạnh mình.\n____________________\n(English caption)\n\nIn her talk at 𝐓𝐄𝐃𝐱 𝐍𝐄𝐔 𝟐𝟎𝟐𝟔, Speaker Nguyễn Thanh Tâm, Director of BasicNeeds Vietnam, touched on something deeply familiar in modern life through the theme “Kind to Strangers, Harsh to Loved Ones.” She opened with a story of her own, set after a terrible day at work in the pouring rain. When a stranger accidentally splashed dirty water on her, she still calmly reassured them that it was fine. Yet as soon as she got home and heard her worried mother scolding her, she snapped, wanting her mother to just leave her alone. As she asked why we always turn harsh with our loved ones whenever our energy runs dry, so many people in the hall fell silent, recognizing themselves in her story.\n\n“Why do we offer endless patience to strangers, yet unleash our hardest words on those who love us most?” Out of that concern, and from her perspective as a community mental health expert, Ms. Thanh Tâm explained three deep-rooted causes of this paradox. First, our emotional capacity runs dry, because we have spent nearly all our energy keeping up a social mask throughout the day. Second, our safe zone unwittingly turns toxic: because our subconscious trusts that family will never abandon us, we easily let our self-restraint drop and unload all our pent-up resentment onto them. Finally, there are unspoken expectations that our parents should understand us, along with old wounds that have yet to heal. When this cycle of lashing out and then beating ourselves up drags on, the mounting pressure gradually erodes family bonds and takes away the most important psychological shield that helps us stand firm against the risk of depression.\n\nTo keep kindness from being left outside the door, the speaker shared three practical approaches for everyday communication and stress management. First, each of us should give ourselves a transition buffer of about 10 to 15 minutes as soon as we get home: pausing, breathing deeply, and saying clearly that we need a little space to rest, rather than rushing to engage with others when we are already exhausted. Next, we can practice reverse empathy: looking past the nagging exterior of our parents’ generation to see the need to talk and connect that lies hidden underneath. Alongside this, instead of reacting with accusations, we can learn to share in a healthier way: state what we observe without judgment, name our true feelings, express our personal needs, and make a specific request.\n\nClosing her talk, she offered a deeply reflective view: community mental health is not something far-off that sits behind hospital doors. As she shared on stage: “Community well-being is how we talk, how we listen, how we react, how we respond and it starts at the dinner table.” Each person’s peace begins with the very atmosphere of the family kitchen and living room, and with learning to recharge their emotional batteries in moments of quiet instead of spending their last bit of energy hurting the people who are always silently waiting for them to come home.\n\nThe 𝐓𝐄𝐃𝐱 𝐍𝐄𝐔 𝟐𝟎𝟐𝟔 Organizing Committee sincerely thanks our speaker, Nguyễn Thanh Tâm, for a talk that was relatable, genuine, and full of practical value. We hope that her stories and profound message will help every audience member listen more closely to their inner voice, learn to leave their weariness outside the door, and give their full patience and gentleness to the people they love most, right beside them.\n____________________\n𝐓𝐄𝐃𝐱 𝐍𝐄𝐔 𝟐𝟎𝟐𝟔\n𝐂𝐨𝐧𝐭𝐚𝐜𝐭 𝐮𝐬:\n►Email: tedxneu.event@gmail.com \n►Fanpage: https://www.facebook.com/tedxneu/\n►Youtube: https://www.youtube.com/@TEDxNEUsince2022\n►Instagram: @tedxneu\n►Tiktok: @tedxneu\n►Tel: (+84) 971 470 106 (Ms. Thao Ly)",
+      "media_type": "Album",
+      "attachment_count": 3,
+      "thumbnail_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/979245677_1134445912962335_6867737326498303824_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1024&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lL3WBIJUA5QQ7kNvwEgzbVd&_nc_oc=Adq2T9DHWiR1mvFfPurIw8Gq9zfXgnl5muC7Z7dBsjGMJqec3T6kcPXqlHBP9vFMY1I&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=DJB04i608nUfMw1dI_UduA&_nc_ss=70389&oh=00_AQUIAxtf9DDrUpmrYuIwzT94Hl4EzkhmJSR177Ej5bfuCA&oe=6B32ECFC",
+      "reactions": 21,
+      "reaction_breakdown": {
+        "love": 15,
+        "like": 5,
+        "care": 1
+      },
+      "comments": 9,
+      "shares": 1,
+      "total_engagement": 31,
+      "video_views": null,
+      "play_count": null
+    },
     {
       "post_id": "1133209093086017",
       "permalink_url": "https://www.facebook.com/tedxneu/posts/pfbid02QwBrfnvHoaD2GrxjX7TDywqMEvxtewCboAN1F3jHvyyWgnJybeWYttydeL3bJ6Rwl",
@@ -898,7 +923,7 @@
       "total_engagement": 229,
       "video_views": 1314,
       "play_count": 3521,
-      "last_refreshed_at": "2026-12-24T02:48:50Z"
+      "last_refreshed_at": "2026-12-24T14:08:49Z"
     },
     {
       "post_id": "1102080632865530",
@@ -1489,7 +1514,7 @@
       "total_engagement": 364,
       "video_views": 3581,
       "play_count": 13830,
-      "last_refreshed_at": "2026-12-24T02:49:34Z"
+      "last_refreshed_at": "2026-12-24T14:09:09Z"
     },
     {
       "post_id": "989959090744352",
@@ -7107,7 +7132,7 @@
       "total_engagement": 281,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:57Z"
+      "last_refreshed_at": "2026-12-24T14:09:46Z"
     },
     {
       "post_id": "441045732302360",
@@ -7134,7 +7159,7 @@
       "total_engagement": 185,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:54Z"
+      "last_refreshed_at": "2026-12-24T14:09:45Z"
     },
     {
       "post_id": "439702479103352",
@@ -7162,7 +7187,7 @@
       "total_engagement": 586,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:51Z"
+      "last_refreshed_at": "2026-12-24T14:09:44Z"
     },
     {
       "post_id": "437510659322534",
@@ -7189,7 +7214,7 @@
       "total_engagement": 244,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:48Z"
+      "last_refreshed_at": "2026-12-24T14:09:44Z"
     },
     {
       "post_id": "436088882798045",
@@ -7216,7 +7241,7 @@
       "total_engagement": 330,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:46Z"
+      "last_refreshed_at": "2026-12-24T14:09:42Z"
     },
     {
       "post_id": "434672459606354",
@@ -7243,7 +7268,7 @@
       "total_engagement": 170,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:43Z"
+      "last_refreshed_at": "2026-12-24T14:09:42Z"
     },
     {
       "post_id": "433207876419479",
@@ -7270,7 +7295,7 @@
       "total_engagement": 372,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T15:52:40Z"
+      "last_refreshed_at": "2026-12-24T14:09:41Z"
     },
     {
       "post_id": "432548646485402",
@@ -7297,7 +7322,7 @@
       "total_engagement": 530,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:50Z"
+      "last_refreshed_at": "2026-12-24T14:09:40Z"
     },
     {
       "post_id": "431822356558031",
@@ -7325,7 +7350,7 @@
       "total_engagement": 297,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:47Z"
+      "last_refreshed_at": "2026-12-24T14:09:39Z"
     },
     {
       "post_id": "430409503365983",
@@ -7352,7 +7377,7 @@
       "total_engagement": 433,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:44Z"
+      "last_refreshed_at": "2026-12-24T14:09:38Z"
     },
     {
       "post_id": "429070180166582",
@@ -7380,7 +7405,7 @@
       "total_engagement": 225,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:41Z"
+      "last_refreshed_at": "2026-12-24T14:09:37Z"
     },
     {
       "post_id": "429068653500068",
@@ -7408,7 +7433,7 @@
       "total_engagement": 636,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:39Z"
+      "last_refreshed_at": "2026-12-24T14:09:36Z"
     },
     {
       "post_id": "427729580300642",
@@ -7435,7 +7460,7 @@
       "total_engagement": 251,
       "video_views": 2990,
       "play_count": 13748,
-      "last_refreshed_at": "2026-12-21T01:26:37Z"
+      "last_refreshed_at": "2026-12-24T14:09:35Z"
     },
     {
       "post_id": "425738300499770",
@@ -7463,7 +7488,7 @@
       "total_engagement": 376,
       "video_views": 4511,
       "play_count": 19538,
-      "last_refreshed_at": "2026-12-21T01:26:36Z"
+      "last_refreshed_at": "2026-12-24T14:09:34Z"
     },
     {
       "post_id": "394112890328978",
@@ -7490,7 +7515,7 @@
       "total_engagement": 237,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:34Z"
+      "last_refreshed_at": "2026-12-24T14:09:33Z"
     },
     {
       "post_id": "389650444108556",
@@ -7517,7 +7542,7 @@
       "total_engagement": 232,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:32Z"
+      "last_refreshed_at": "2026-12-24T14:09:32Z"
     },
     {
       "post_id": "385883481151919",
@@ -7543,7 +7568,7 @@
       "total_engagement": 140,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:29Z"
+      "last_refreshed_at": "2026-12-24T14:09:31Z"
     },
     {
       "post_id": "384564834617117",
@@ -7571,7 +7596,7 @@
       "total_engagement": 128,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:26Z"
+      "last_refreshed_at": "2026-12-24T14:09:30Z"
     },
     {
       "post_id": "381503201589947",
@@ -7598,7 +7623,7 @@
       "total_engagement": 145,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:24Z"
+      "last_refreshed_at": "2026-12-24T14:09:29Z"
     },
     {
       "post_id": "380115171728750",
@@ -7625,7 +7650,7 @@
       "total_engagement": 147,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:21Z"
+      "last_refreshed_at": "2026-12-24T14:09:28Z"
     },
     {
       "post_id": "379500481790219",
@@ -7652,7 +7677,7 @@
       "total_engagement": 123,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:19Z"
+      "last_refreshed_at": "2026-12-24T14:09:28Z"
     },
     {
       "post_id": "378866188520315",
@@ -7678,7 +7703,7 @@
       "total_engagement": 179,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:16Z"
+      "last_refreshed_at": "2026-12-24T14:09:27Z"
     },
     {
       "post_id": "378227448584189",
@@ -7707,7 +7732,7 @@
       "total_engagement": 320,
       "video_views": 5364,
       "play_count": 24269,
-      "last_refreshed_at": "2026-12-21T01:26:14Z"
+      "last_refreshed_at": "2026-12-24T14:09:26Z"
     },
     {
       "post_id": "376941272046140",
@@ -7734,7 +7759,7 @@
       "total_engagement": 218,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:11Z"
+      "last_refreshed_at": "2026-12-24T14:09:25Z"
     },
     {
       "post_id": "376236125449988",
@@ -7762,7 +7787,7 @@
       "total_engagement": 470,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:09Z"
+      "last_refreshed_at": "2026-12-24T14:09:24Z"
     },
     {
       "post_id": "374834538923480",
@@ -7790,7 +7815,7 @@
       "total_engagement": 409,
       "video_views": 9484,
       "play_count": 28623,
-      "last_refreshed_at": "2026-12-21T01:26:07Z"
+      "last_refreshed_at": "2026-12-24T14:09:23Z"
     },
     {
       "post_id": "374134248993509",
@@ -7818,7 +7843,7 @@
       "total_engagement": 210,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:06Z"
+      "last_refreshed_at": "2026-12-24T14:09:23Z"
     },
     {
       "post_id": "374133992326868",
@@ -7846,7 +7871,7 @@
       "total_engagement": 692,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:03Z"
+      "last_refreshed_at": "2026-12-24T14:09:22Z"
     },
     {
       "post_id": "367490136324587",
@@ -7873,7 +7898,7 @@
       "total_engagement": 60,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:26:01Z"
+      "last_refreshed_at": "2026-12-24T14:09:21Z"
     },
     {
       "post_id": "362495223490745",
@@ -7900,7 +7925,7 @@
       "total_engagement": 88,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:25:59Z"
+      "last_refreshed_at": "2026-12-24T14:09:20Z"
     },
     {
       "post_id": "337541402652794",
@@ -7926,7 +7951,7 @@
       "total_engagement": 37,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:25:56Z"
+      "last_refreshed_at": "2026-12-24T14:09:19Z"
     },
     {
       "post_id": "334812912925643",
@@ -7953,7 +7978,7 @@
       "total_engagement": 57,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:25:54Z"
+      "last_refreshed_at": "2026-12-24T14:09:18Z"
     },
     {
       "post_id": "299191536487781",
@@ -7980,7 +8005,7 @@
       "total_engagement": 120,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:25:51Z"
+      "last_refreshed_at": "2026-12-24T14:09:18Z"
     },
     {
       "post_id": "298975869842681",
@@ -8006,7 +8031,7 @@
       "total_engagement": 49,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:25:48Z"
+      "last_refreshed_at": "2026-12-24T14:09:17Z"
     },
     {
       "post_id": "298511013222500",
@@ -8033,7 +8058,7 @@
       "total_engagement": 263,
       "video_views": null,
       "play_count": null,
-      "last_refreshed_at": "2026-12-21T01:25:46Z"
+      "last_refreshed_at": "2026-12-24T14:09:16Z"
     },
     {
       "post_id": "293719393701662",
@@ -8059,7 +8084,7 @@
       "total_engagement": 82,
       "video_views": 1140,
       "play_count": 1140,
-      "last_refreshed_at": "2026-12-21T01:25:43Z"
+      "last_refreshed_at": "2026-12-24T14:09:15Z"
     },
     {
       "post_id": "293049797101955",
@@ -8085,7 +8110,7 @@
       "total_engagement": 105,
       "video_views": 917,
       "play_count": 917,
-      "last_refreshed_at": "2026-12-21T01:25:42Z"
+      "last_refreshed_at": "2026-12-24T14:09:14Z"
     },
     {
       "post_id": "292416850498583",
@@ -8112,7 +8137,7 @@
       "total_engagement": 253,
       "video_views": 4465,
       "play_count": 4465,
-      "last_refreshed_at": "2026-12-21T01:25:41Z"
+      "last_refreshed_at": "2026-12-24T14:09:13Z"
     },
     {
       "post_id": "291782143895387",
@@ -8138,7 +8163,7 @@
       "total_engagement": 115,
       "video_views": 1155,
       "play_count": 1155,
-      "last_refreshed_at": "2026-12-21T01:25:39Z"
+      "last_refreshed_at": "2026-12-24T14:09:12Z"
     },
     {
       "post_id": "291147020625566",
@@ -8165,7 +8190,7 @@
       "total_engagement": 302,
       "video_views": 2826,
       "play_count": 2826,
-      "last_refreshed_at": "2026-12-21T01:25:37Z"
+      "last_refreshed_at": "2026-12-24T14:09:11Z"
     },
     {
       "post_id": "269611112779157",
