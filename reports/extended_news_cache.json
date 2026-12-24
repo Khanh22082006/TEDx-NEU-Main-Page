@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T10:36:56+07:00",
+  "updatedAt": "2026-12-24T18:14:14+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+      "titleEn": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
+      "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
+      "href": "http://go.ted.com/christianbusch",
+      "publishedAt": "2026-12-24"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Thiếu giáo viên nhưng sinh viên chật vật tìm việc",
-      "titleEn": "Thiếu giáo viên nhưng sinh viên chật vật tìm việc",
-      "summary": "Một thực trạng hiện nay là cả nước thiếu nhiều giáo viên, còn sinh viên sư phạm dù hưởng chính sách hỗ trợ trong quá trình đào tạo nhưng ra trường vẫn chật vật tìm việc",
-      "summaryEn": "Một thực trạng hiện nay là cả nước thiếu nhiều giáo viên, còn sinh viên sư phạm dù hưởng chính sách hỗ trợ trong quá trình đào tạo nhưng ra trường vẫn chật vật tìm việc",
-      "href": "https://thanhnien.vn/thieu-giao-vien-nhung-sinh-vien-chat-vat-tim-viec-185261223203611436.htm",
+      "title": "Hai học viện đổi tên thành trường đại học",
+      "titleEn": "Hai học viện đổi tên thành trường đại học",
+      "summary": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
+      "summaryEn": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
+      "href": "https://thanhnien.vn/hai-hoc-vien-doi-ten-thanh-truong-dai-hoc-185261224160810147.htm",
       "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "titleEn": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
-      "summaryEn": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
-      "href": "http://go.ted.com/mayahiga",
-      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-ted-blog-1",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+      "titleEn": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+      "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
+      "summaryEn": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
+      "href": "http://go.ted.com/mayahiga",
+      "publishedAt": "2026-12-23"
+    },
+    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Dấu ấn 4 mùa Herbalife đồng hành 'Sinh viên Thế hệ mới'",
-      "titleEn": "Dấu ấn 4 mùa Herbalife đồng hành 'Sinh viên Thế hệ mới'",
-      "summary": "Từ tiếp sức dinh dưỡng, chia sẻ kinh nghiệm thực tiễn đến khích lệ những sáng kiến vì cộng đồng, Herbalife Việt Nam tiếp tục lan tỏa thông điệp \"Dinh dưỡng lành mạnh tiếp sức nhịp",
-      "summaryEn": "Từ tiếp sức dinh dưỡng, chia sẻ kinh nghiệm thực tiễn đến khích lệ những sáng kiến vì cộng đồng, Herbalife Việt Nam tiếp tục lan tỏa thông điệp \"Dinh dưỡng lành mạnh tiếp sức nhịp",
-      "href": "https://vnexpress.net/dau-an-4-mua-herbalife-dong-hanh-sinh-vien-the-he-moi-5159444.html",
+      "title": "Đổi tên Học viện Báo chí và Tuyên truyền",
+      "titleEn": "Đổi tên Học viện Báo chí và Tuyên truyền",
+      "summary": "Học viện Báo chí và Tuyên truyền được đổi tên thành trường Đại học Báo chí và Tuyên truyền từ 1/1/2027, theo quyết định của Bộ Chính trị",
+      "summaryEn": "Học viện Báo chí và Tuyên truyền được đổi tên thành trường Đại học Báo chí và Tuyên truyền từ 1/1/2027, theo quyết định của Bộ Chính trị",
+      "href": "https://vnexpress.net/doi-ten-hoc-vien-bao-chi-va-tuyen-truyen-5159730.html",
       "publishedAt": "2026-12-24"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "titleEn": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
-      "summary": "Nhà xuất bản Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra kênh bán",
-      "summaryEn": "Nhà xuất bản Giáo dục Việt Nam nêu rõ, sau khi cung ứng đầy đủ sách giáo khoa theo nhu cầu đăng ký mua của học sinh, cơ sở giáo dục, đơn vị sẽ cung ứng sách giáo khoa ra kênh bán",
-      "href": "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "My $60 million science experiment | Mark Rober (re-release)",
-      "titleEn": "My $60 million science experiment | Mark Rober (re-release)",
-      "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
-      "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
-      "href": "http://go.ted.com/markrober",
-      "publishedAt": "2026-12-22"
+      "title": "Sử dụng AI trong học tập: Làm sao để không đánh mất tư duy phản biện?",
+      "titleEn": "Sử dụng AI trong học tập: Làm sao để không đánh mất tư duy phản biện?",
+      "summary": "Khi sử dụng AI, chỉ cần vài giây là có lời giải cho một bài tập hay giải thích một vấn đề phức tạp. Nhưng khi câu trả lời ngày càng dễ tiếp cận, liệu sinh viên có còn dành thời",
+      "summaryEn": "Khi sử dụng AI, chỉ cần vài giây là có lời giải cho một bài tập hay giải thích một vấn đề phức tạp. Nhưng khi câu trả lời ngày càng dễ tiếp cận, liệu sinh viên có còn dành thời",
+      "href": "https://thanhnien.vn/su-dung-ai-trong-hoc-tap-lam-sao-de-khong-danh-mat-tu-duy-phan-bien-185261223215022953.htm",
+      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "My $60 million science experiment | Mark Rober (re-release)",
+      "titleEn": "My $60 million science experiment | Mark Rober (re-release)",
+      "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
+      "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
+      "href": "http://go.ted.com/markrober",
+      "publishedAt": "2026-12-22"
+    },
+    {
       "id": "ext-vnexpress-edu-3",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "titleEn": "Giáo sư, phó giáo sư không còn là danh vị suốt đời",
-      "summary": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn về tiêu chuẩn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
-      "summaryEn": "Các trường đại học được tự xét, bổ nhiệm giáo sư, phó giáo sư dựa trên mức sàn về tiêu chuẩn, tỷ trọng nguồn thu và chấm dứt khi giảng viên nghỉ việc",
-      "href": "https://vnexpress.net/giao-su-pho-giao-su-khong-con-la-danh-vi-suot-doi-5159481.html",
-      "publishedAt": "2026-12-23"
+      "title": "Hủy 160 bằng cử nhân của Đại học Kinh Bắc",
+      "titleEn": "Hủy 160 bằng cử nhân của Đại học Kinh Bắc",
+      "summary": "160 bằng cử nhân do trường Đại học Kinh Bắc cấp năm 2024 bị hủy, người học phải nộp lại trong vòng 30 ngày, rồi đề nghị cấp lại",
+      "summaryEn": "160 bằng cử nhân do trường Đại học Kinh Bắc cấp năm 2024 bị hủy, người học phải nộp lại trong vòng 30 ngày, rồi đề nghị cấp lại",
+      "href": "https://vnexpress.net/huy-160-bang-cu-nhan-cua-dai-hoc-kinh-bac-5159714.html",
+      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
-      "titleEn": "'Ngoại lệ có điều kiện' trong tuyển sinh lớp 6",
-      "summary": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp vừa được Bộ GD-ĐT ban hành nêu nguyên tắc chung là không thực hiện phân loại hoặc tuyển chọn học sinh vào lớp 1, lớp 6 nhưng",
-      "summaryEn": "Thông tư ban hành Quy chế tiếp nhận học sinh đầu cấp vừa được Bộ GD-ĐT ban hành nêu nguyên tắc chung là không thực hiện phân loại hoặc tuyển chọn học sinh vào lớp 1, lớp 6 nhưng",
-      "href": "https://thanhnien.vn/ngoai-le-co-dieu-kien-trong-tuyen-sinh-lop-6-185261223153951487.htm",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
-      "titleEn": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
-      "summary": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
-      "summaryEn": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden",
-      "href": "http://go.ted.com/ericquintane",
-      "publishedAt": "2026-12-21"
+      "title": "Tổng lãnh sự Hungary lưu ý thí sinh Việt Nam về Học bổng Stipendium Hungaricum",
+      "titleEn": "Tổng lãnh sự Hungary lưu ý thí sinh Việt Nam về Học bổng Stipendium Hungaricum",
+      "summary": "Tổng lãnh sự Hungary tại TP.HCM Gábor Lehőcz đã cung cấp cho Báo Thanh Niên những thông tin mới nhất về Học bổng Chính phủ Hungary Stipendium Hungaricum năm học 2027 - 2028 và",
+      "summaryEn": "Tổng lãnh sự Hungary tại TP.HCM Gábor Lehőcz đã cung cấp cho Báo Thanh Niên những thông tin mới nhất về Học bổng Chính phủ Hungary Stipendium Hungaricum năm học 2027 - 2028 và",
+      "href": "https://thanhnien.vn/tong-lanh-su-hungary-luu-y-thi-sinh-viet-nam-ve-hoc-bong-stipendium-hungaricum-185261224105945978.htm",
+      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-ted-blog-3",
