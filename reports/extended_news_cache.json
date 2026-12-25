@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-25T05:35:42+07:00",
+  "updatedAt": "2026-12-25T09:55:44+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
+      "titleEn": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
+      "summary": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD",
+      "summaryEn": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD",
+      "href": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Vì sao Đại học Sư phạm Huế tháo bỏ hơn 100m tường rào mặt tiền?",
+      "titleEn": "Vì sao Đại học Sư phạm Huế tháo bỏ hơn 100m tường rào mặt tiền?",
+      "summary": "(Dân trí) - Hơn 100m tường rào bê tông của Trường Đại học Sư phạm, Đại học Huế đang được tháo dỡ để mở rộng không gian xanh, gắn kết môi trường giáo dục với đời sống cộng đồng",
+      "summaryEn": "(Dân trí) - Hơn 100m tường rào bê tông của Trường Đại học Sư phạm, Đại học Huế đang được tháo dỡ để mở rộng không gian xanh, gắn kết môi trường giáo dục với đời sống cộng đồng",
+      "href": "https://dantri.com.vn/giao-duc/vi-sao-dai-hoc-su-pham-hue-thao-bo-hon-100m-tuong-rao-mat-tien-20261224222118962.htm",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Quy định mới bổ nhiệm GS, PGS: Từ quản lý nhân sự đến quản trị học thuật",
+      "titleEn": "Quy định mới bổ nhiệm GS, PGS: Từ quản lý nhân sự đến quản trị học thuật",
+      "summary": "Khi bổ nhiệm giáo sư, phó giáo sư, trường đại học đang tìm người cho một vị trí việc làm hay tìm người có thể mở ra một hướng phát triển học thuật mới?",
+      "summaryEn": "Khi bổ nhiệm giáo sư, phó giáo sư, trường đại học đang tìm người cho một vị trí việc làm hay tìm người có thể mở ra một hướng phát triển học thuật mới?",
+      "href": "https://thanhnien.vn/quy-dinh-moi-bo-nhiem-gs-pgs-tu-quan-ly-nhan-su-den-quan-tri-hoc-thuat-18526122509372276.htm",
+      "publishedAt": "2026-12-25"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -16,57 +67,6 @@
       "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
       "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
       "href": "http://go.ted.com/christianbusch",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "91 ngành, nghề được miễn 100% học phí",
-      "titleEn": "91 ngành, nghề được miễn 100% học phí",
-      "summary": "Sinh viên ở những ngành, nghề khó tuyển nhưng xã hội có nhu cầu như Y, Quốc phòng, Kỹ thuật, Nghệ thuật... thuộc hệ trung cấp, cao đẳng được miễn 100% học phí",
-      "summaryEn": "Sinh viên ở những ngành, nghề khó tuyển nhưng xã hội có nhu cầu như Y, Quốc phòng, Kỹ thuật, Nghệ thuật... thuộc hệ trung cấp, cao đẳng được miễn 100% học phí",
-      "href": "https://vnexpress.net/91-nganh-nghe-duoc-mien-100-hoc-phi-5159842.html",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
-      "titleEn": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
-      "summary": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
-      "summaryEn": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
-      "href": "https://dantri.com.vn/giao-duc/bo-truong-hoang-minh-son-neu-huong-giai-quyet-tinh-trang-thieu-cho-hoc-20261224091738958.htm",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
-      "titleEn": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
-      "summary": "Trước lo ngại 'vừa đá bóng vừa thổi còi' khi trường đại học tự xét, bổ nhiệm giáo sư, phó giáo sư, đại diện Bộ GD-ĐT cho biết Thông tư 116 đã đặt ra 5 lớp cơ chế kiểm soát, chặn",
-      "summaryEn": "Trước lo ngại 'vừa đá bóng vừa thổi còi' khi trường đại học tự xét, bổ nhiệm giáo sư, phó giáo sư, đại diện Bộ GD-ĐT cho biết Thông tư 116 đã đặt ra 5 lớp cơ chế kiểm soát, chặn",
-      "href": "https://thanhnien.vn/chan-chay-phieu-khi-giao-truong-dai-hoc-tu-xet-giao-su-pho-giao-su-185261224174210222.htm",
       "publishedAt": "2026-12-24"
     },
     {
@@ -87,6 +87,57 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Một năm AI khuấy đảo giới toán học",
+      "titleEn": "Một năm AI khuấy đảo giới toán học",
+      "summary": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026, buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?",
+      "summaryEn": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026, buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?",
+      "href": "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "titleEn": "Bộ trưởng Hoàng Minh Sơn nêu hướng giải quyết tình trạng thiếu chỗ học",
+      "summary": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
+      "summaryEn": "(Dân trí) - Chia sẻ tại Hội nghị tổng kết năm 2026, Bộ trưởng Bộ GD&ĐT Hoàng Minh Sơn, cho biết nếu chậm dành đất xây trường thì dù thay đổi cách tuyển sinh, học sinh vẫn thiếu",
+      "href": "https://dantri.com.vn/giao-duc/bo-truong-hoang-minh-son-neu-huong-giai-quyet-tinh-trang-thieu-cho-hoc-20261224091738958.htm",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
+      "titleEn": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
+      "summary": "Trước lo ngại 'vừa đá bóng vừa thổi còi' khi trường đại học tự xét, bổ nhiệm giáo sư, phó giáo sư, đại diện Bộ GD-ĐT cho biết Thông tư 116 đã đặt ra 5 lớp cơ chế kiểm soát, chặn",
+      "summaryEn": "Trước lo ngại 'vừa đá bóng vừa thổi còi' khi trường đại học tự xét, bổ nhiệm giáo sư, phó giáo sư, đại diện Bộ GD-ĐT cho biết Thông tư 116 đã đặt ra 5 lớp cơ chế kiểm soát, chặn",
+      "href": "https://thanhnien.vn/chan-chay-phieu-khi-giao-truong-dai-hoc-tu-xet-giao-su-pho-giao-su-185261224174210222.htm",
+      "publishedAt": "2026-12-24"
+    },
+    {
       "id": "ext-ted-talks-2",
       "sourceId": "ted-talks",
       "kind": "extended",
@@ -102,57 +153,6 @@
       "summaryEn": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
       "href": "http://go.ted.com/mayahiga",
       "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
-      "titleEn": "Chàng trai mồ côi tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự",
-      "summary": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự",
-      "summaryEn": "Mồ côi bố mẹ từ lớp 5, thấy anh cả vất vả làm đủ nghề để nuôi mình và ba anh chị em khác, Thạch quyết tâm đỗ đại học, nay trở thành thủ khoa Học viện Kỹ thuật quân sự",
-      "href": "https://vnexpress.net/chang-trai-mo-coi-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-5158967.html",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Giỏi lý thuyết, thiếu thực tế: Sinh viên bị doanh nghiệp \"loại thẳng\"",
-      "titleEn": "Giỏi lý thuyết, thiếu thực tế: Sinh viên bị doanh nghiệp \"loại thẳng\"",
-      "summary": "(Dân trí) - Chủ hãng luật chia sẻ nhiều sinh viên có hồ sơ ấn tượng, tiếng Anh tốt vẫn rớt phỏng vấn vì thiếu thực tế, trong khi không ít người học ở trường bình thường nhưng cầu",
-      "summaryEn": "(Dân trí) - Chủ hãng luật chia sẻ nhiều sinh viên có hồ sơ ấn tượng, tiếng Anh tốt vẫn rớt phỏng vấn vì thiếu thực tế, trong khi không ít người học ở trường bình thường nhưng cầu",
-      "href": "https://dantri.com.vn/giao-duc/gioi-ly-thuyet-thieu-thuc-te-sinh-vien-bi-doanh-nghiep-loai-thang-20261223085015806.htm",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Hai học viện đổi tên thành trường đại học",
-      "titleEn": "Hai học viện đổi tên thành trường đại học",
-      "summary": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
-      "summaryEn": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
-      "href": "https://thanhnien.vn/hai-hoc-vien-doi-ten-thanh-truong-dai-hoc-185261224160810147.htm",
-      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,57 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "91 ngành, nghề được miễn 100% học phí",
+      "titleEn": "91 ngành, nghề được miễn 100% học phí",
+      "summary": "Sinh viên ở những ngành, nghề khó tuyển nhưng xã hội có nhu cầu như Y, Quốc phòng, Kỹ thuật, Nghệ thuật... thuộc hệ trung cấp, cao đẳng được miễn 100% học phí",
+      "summaryEn": "Sinh viên ở những ngành, nghề khó tuyển nhưng xã hội có nhu cầu như Y, Quốc phòng, Kỹ thuật, Nghệ thuật... thuộc hệ trung cấp, cao đẳng được miễn 100% học phí",
+      "href": "https://vnexpress.net/91-nganh-nghe-duoc-mien-100-hoc-phi-5159842.html",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Giỏi lý thuyết, thiếu thực tế: Sinh viên bị doanh nghiệp \"loại thẳng\"",
+      "titleEn": "Giỏi lý thuyết, thiếu thực tế: Sinh viên bị doanh nghiệp \"loại thẳng\"",
+      "summary": "(Dân trí) - Chủ hãng luật chia sẻ nhiều sinh viên có hồ sơ ấn tượng, tiếng Anh tốt vẫn rớt phỏng vấn vì thiếu thực tế, trong khi không ít người học ở trường bình thường nhưng cầu",
+      "summaryEn": "(Dân trí) - Chủ hãng luật chia sẻ nhiều sinh viên có hồ sơ ấn tượng, tiếng Anh tốt vẫn rớt phỏng vấn vì thiếu thực tế, trong khi không ít người học ở trường bình thường nhưng cầu",
+      "href": "https://dantri.com.vn/giao-duc/gioi-ly-thuyet-thieu-thuc-te-sinh-vien-bi-doanh-nghiep-loai-thang-20261223085015806.htm",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Hai học viện đổi tên thành trường đại học",
+      "titleEn": "Hai học viện đổi tên thành trường đại học",
+      "summary": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
+      "summaryEn": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
+      "href": "https://thanhnien.vn/hai-hoc-vien-doi-ten-thanh-truong-dai-hoc-185261224160810147.htm",
+      "publishedAt": "2026-12-24"
+    },
+    {
       "id": "ext-ted-talks-3",
       "sourceId": "ted-talks",
       "kind": "extended",
@@ -187,57 +238,6 @@
       "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
       "href": "http://go.ted.com/markrober",
       "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đổi tên Học viện Báo chí và Tuyên truyền",
-      "titleEn": "Đổi tên Học viện Báo chí và Tuyên truyền",
-      "summary": "Học viện Báo chí và Tuyên truyền được đổi tên thành trường Đại học Báo chí và Tuyên truyền từ 1/1/2027, theo quyết định của Bộ Chính trị",
-      "summaryEn": "Học viện Báo chí và Tuyên truyền được đổi tên thành trường Đại học Báo chí và Tuyên truyền từ 1/1/2027, theo quyết định của Bộ Chính trị",
-      "href": "https://vnexpress.net/doi-ten-hoc-vien-bao-chi-va-tuyen-truyen-5159730.html",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "SCG Sharing The Dream: Gần 20 năm chắp cánh ước mơ, tiếp sức thế hệ trẻ Việt Nam",
-      "titleEn": "SCG Sharing The Dream: Gần 20 năm chắp cánh ước mơ, tiếp sức thế hệ trẻ Việt Nam",
-      "summary": "(Dân trí) - Khởi xướng từ năm 2007 với mong muốn giúp học sinh, sinh viên có thêm điều kiện đến trường, học bổng SCG Sharing The Dream của tập đoàn SCG đã đi qua hai thập kỷ với",
-      "summaryEn": "(Dân trí) - Khởi xướng từ năm 2007 với mong muốn giúp học sinh, sinh viên có thêm điều kiện đến trường, học bổng SCG Sharing The Dream của tập đoàn SCG đã đi qua hai thập kỷ với",
-      "href": "https://dantri.com.vn/giao-duc/scg-sharing-the-dream-gan-20-nam-chap-canh-uoc-mo-tiep-suc-the-he-tre-viet-nam-20261224150639527.htm",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Sử dụng AI trong học tập: Làm sao để không đánh mất tư duy phản biện?",
-      "titleEn": "Sử dụng AI trong học tập: Làm sao để không đánh mất tư duy phản biện?",
-      "summary": "Khi sử dụng AI, chỉ cần vài giây là có lời giải cho một bài tập hay giải thích một vấn đề phức tạp. Nhưng khi câu trả lời ngày càng dễ tiếp cận, liệu sinh viên có còn dành thời",
-      "summaryEn": "Khi sử dụng AI, chỉ cần vài giây là có lời giải cho một bài tập hay giải thích một vấn đề phức tạp. Nhưng khi câu trả lời ngày càng dễ tiếp cận, liệu sinh viên có còn dành thời",
-      "href": "https://thanhnien.vn/su-dung-ai-trong-hoc-tap-lam-sao-de-khong-danh-mat-tu-duy-phan-bien-185261223215022953.htm",
-      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-ted-blog-3",
