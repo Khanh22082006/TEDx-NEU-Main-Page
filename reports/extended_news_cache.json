@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:59:06+07:00",
+  "updatedAt": "2026-12-26T00:12:01+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "'Trả lại sân chơi' khoa học kỹ thuật cho học sinh phổ thông",
-      "titleEn": "'Trả lại sân chơi' khoa học kỹ thuật cho học sinh phổ thông",
-      "summary": "Cuộc thi nghiên cứu khoa học, kỹ thuật dành cho học sinh phổ thông sẽ ưu tiên mục tiêu quốc gia thay vì chạy theo giải quốc tế, nhằm hạn chế đề tài vượt sức, tên gọi xa lạ",
-      "summaryEn": "Cuộc thi nghiên cứu khoa học, kỹ thuật dành cho học sinh phổ thông sẽ ưu tiên mục tiêu quốc gia thay vì chạy theo giải quốc tế, nhằm hạn chế đề tài vượt sức, tên gọi xa lạ",
-      "href": "https://vnexpress.net/tra-lai-san-choi-khoa-hoc-ky-thuat-cho-hoc-sinh-pho-thong-5160207.html",
+      "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
+      "titleEn": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
+      "summary": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
+      "summaryEn": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
+      "href": "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
+      "titleEn": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
+      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
+      "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
+      "href": "http://go.ted.com/allyouneedislove",
       "publishedAt": "2026-12-25"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Nhà trường phải dạy học sinh cách xử lý khi bị đe dọa, đòi tiền",
-      "titleEn": "Nhà trường phải dạy học sinh cách xử lý khi bị đe dọa, đòi tiền",
-      "summary": "(Dân trí) - Sở GD&ĐT TPHCM yêu cầu các trường hướng dẫn học sinh cách ứng xử khi bị chặn đường, đòi tiền, đe dọa hoặc bị rủ rê đánh nhau; đồng thời trang bị kỹ năng báo tin, tìm",
-      "summaryEn": "(Dân trí) - Sở GD&ĐT TPHCM yêu cầu các trường hướng dẫn học sinh cách ứng xử khi bị chặn đường, đòi tiền, đe dọa hoặc bị rủ rê đánh nhau; đồng thời trang bị kỹ năng báo tin, tìm",
-      "href": "https://dantri.com.vn/giao-duc/nha-truong-phai-day-hoc-sinh-cach-xu-ly-khi-bi-de-doa-doi-tien-20261225144807334.htm",
+      "title": "Trường ĐH Tài chính Marketing dự kiến tuyển 9.700 chỉ tiêu, điểm sàn từ 16",
+      "titleEn": "Trường ĐH Tài chính Marketing dự kiến tuyển 9.700 chỉ tiêu, điểm sàn từ 16",
+      "summary": "(Dân trí) - Trường Đại học Tài chính – Marketing (UFM) dự kiến tuyển theo 4 phương thức, điểm sàn từ 16 điểm, theo thang điểm 30 đối với các phương thức sử dụng điểm xét tuyển",
+      "summaryEn": "(Dân trí) - Trường Đại học Tài chính – Marketing (UFM) dự kiến tuyển theo 4 phương thức, điểm sàn từ 16 điểm, theo thang điểm 30 đối với các phương thức sử dụng điểm xét tuyển",
+      "href": "https://dantri.com.vn/giao-duc/truong-dh-tai-chinh-marketing-du-kien-tuyen-9700-chi-tieu-diem-san-tu-16-20261225173947150.htm",
       "publishedAt": "2026-12-25"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Quy định mới bổ nhiệm GS, PGS: Từ quản lý nhân sự đến quản trị học thuật",
-      "titleEn": "Quy định mới bổ nhiệm GS, PGS: Từ quản lý nhân sự đến quản trị học thuật",
-      "summary": "Khi bổ nhiệm giáo sư, phó giáo sư, trường đại học đang tìm người cho một vị trí việc làm hay tìm người có thể mở ra một hướng phát triển học thuật mới?",
-      "summaryEn": "Khi bổ nhiệm giáo sư, phó giáo sư, trường đại học đang tìm người cho một vị trí việc làm hay tìm người có thể mở ra một hướng phát triển học thuật mới?",
-      "href": "https://thanhnien.vn/quy-dinh-moi-bo-nhiem-gs-pgs-tu-quan-ly-nhan-su-den-quan-tri-hoc-thuat-18526122509372276.htm",
+      "title": "Gần đến hạn cuối, trường nào đã công bố phương thức xét tuyển ĐH 2027?",
+      "titleEn": "Gần đến hạn cuối, trường nào đã công bố phương thức xét tuyển ĐH 2027?",
+      "summary": "Đến ngày 25.12, hàng chục cơ sở giáo dục đại học (ĐH) trên cả nước đã công bố thông tin tuyển sinh, trong đó có các phương thức xét tuyển năm nay",
+      "summaryEn": "Đến ngày 25.12, hàng chục cơ sở giáo dục đại học (ĐH) trên cả nước đã công bố thông tin tuyển sinh, trong đó có các phương thức xét tuyển năm nay",
+      "href": "https://thanhnien.vn/gan-den-han-cuoi-truong-nao-da-cong-bo-phuong-thuc-xet-tuyen-dh-2027-185261218124513453.htm",
       "publishedAt": "2026-12-25"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-      "titleEn": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
-      "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
-      "href": "http://go.ted.com/christianbusch",
-      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-ted-blog-1",
@@ -104,6 +104,23 @@
       "publishedAt": "2026-12-25"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+      "titleEn": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
+      "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
+      "href": "http://go.ted.com/christianbusch",
+      "publishedAt": "2026-12-24"
+    },
+    {
       "id": "ext-dantri-edu-2",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -113,11 +130,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Học viện Báo chí và Tuyên truyền công bố phương thức tuyển sinh năm 2027",
-      "titleEn": "Học viện Báo chí và Tuyên truyền công bố phương thức tuyển sinh năm 2027",
-      "summary": "(Dân trí) - Học viện Báo chí và Tuyên truyền dự kiến tuyển 2.350 sinh viên đại học chính quy năm 2027, với 3 phương thức xét tuyển",
-      "summaryEn": "(Dân trí) - Học viện Báo chí và Tuyên truyền dự kiến tuyển 2.350 sinh viên đại học chính quy năm 2027, với 3 phương thức xét tuyển",
-      "href": "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm",
+      "title": "Nhà trường phải dạy học sinh cách xử lý khi bị đe dọa, đòi tiền",
+      "titleEn": "Nhà trường phải dạy học sinh cách xử lý khi bị đe dọa, đòi tiền",
+      "summary": "(Dân trí) - Sở GD&ĐT TPHCM yêu cầu các trường hướng dẫn học sinh cách ứng xử khi bị chặn đường, đòi tiền, đe dọa hoặc bị rủ rê đánh nhau; đồng thời trang bị kỹ năng báo tin, tìm",
+      "summaryEn": "(Dân trí) - Sở GD&ĐT TPHCM yêu cầu các trường hướng dẫn học sinh cách ứng xử khi bị chặn đường, đòi tiền, đe dọa hoặc bị rủ rê đánh nhau; đồng thời trang bị kỹ năng báo tin, tìm",
+      "href": "https://dantri.com.vn/giao-duc/nha-truong-phai-day-hoc-sinh-cach-xu-ly-khi-bi-de-doa-doi-tien-20261225144807334.htm",
       "publishedAt": "2026-12-25"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
-      "titleEn": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
-      "summary": "Trước lo ngại 'vừa đá bóng vừa thổi còi' khi trường đại học tự xét, bổ nhiệm giáo sư, phó giáo sư, đại diện Bộ GD-ĐT cho biết Thông tư 116 đã đặt ra 5 lớp cơ chế kiểm soát, chặn",
-      "summaryEn": "Trước lo ngại 'vừa đá bóng vừa thổi còi' khi trường đại học tự xét, bổ nhiệm giáo sư, phó giáo sư, đại diện Bộ GD-ĐT cho biết Thông tư 116 đã đặt ra 5 lớp cơ chế kiểm soát, chặn",
-      "href": "https://thanhnien.vn/chan-chay-phieu-khi-giao-truong-dai-hoc-tu-xet-giao-su-pho-giao-su-185261224174210222.htm",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "titleEn": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
-      "summaryEn": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
-      "href": "http://go.ted.com/mayahiga",
-      "publishedAt": "2026-12-23"
+      "title": "Trường ĐH Tài chính – Marketing dự kiến mở 5 ngành mới, 8 đợt thi V-SAT",
+      "titleEn": "Trường ĐH Tài chính – Marketing dự kiến mở 5 ngành mới, 8 đợt thi V-SAT",
+      "summary": "Năm 2027, Trường ĐH Tài chính – Marketing dự kiến mở mới 5 ngành học, nâng tổng quy mô lên 24 ngành đào tạo với 9.700 chỉ tiêu đại học chính quy trên toàn hệ thống",
+      "summaryEn": "Năm 2027, Trường ĐH Tài chính – Marketing dự kiến mở mới 5 ngành học, nâng tổng quy mô lên 24 ngành đào tạo với 9.700 chỉ tiêu đại học chính quy trên toàn hệ thống",
+      "href": "https://thanhnien.vn/truong-dh-tai-chinh-marketing-du-kien-mo-5-nganh-moi-8-dot-thi-v-sat-185261225172323407.htm",
+      "publishedAt": "2026-12-25"
     },
     {
       "id": "ext-ted-blog-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Một năm AI khuấy đảo giới toán học",
-      "titleEn": "Một năm AI khuấy đảo giới toán học",
-      "summary": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026 buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?",
-      "summaryEn": "Bốn bài toán triệu USD bị AI \"nhúng tay\" năm 2026 buộc giới toán học đối mặt câu hỏi khắc nghiệt nhất lịch sử: nếu máy móc làm hết, họ còn có thể làm gì?",
-      "href": "https://vnexpress.net/mot-nam-ai-khuay-dao-gioi-toan-hoc-5159077.html",
+      "title": "'Trả lại sân chơi' khoa học kỹ thuật cho học sinh phổ thông",
+      "titleEn": "'Trả lại sân chơi' khoa học kỹ thuật cho học sinh phổ thông",
+      "summary": "Cuộc thi nghiên cứu khoa học, kỹ thuật dành cho học sinh phổ thông sẽ ưu tiên mục tiêu quốc gia thay vì chạy theo giải quốc tế, nhằm hạn chế đề tài vượt sức, tên gọi xa lạ",
+      "summaryEn": "Cuộc thi nghiên cứu khoa học, kỹ thuật dành cho học sinh phổ thông sẽ ưu tiên mục tiêu quốc gia thay vì chạy theo giải quốc tế, nhằm hạn chế đề tài vượt sức, tên gọi xa lạ",
+      "href": "https://vnexpress.net/tra-lai-san-choi-khoa-hoc-ky-thuat-cho-hoc-sinh-pho-thong-5160207.html",
       "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+      "titleEn": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+      "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
+      "summaryEn": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
+      "href": "http://go.ted.com/mayahiga",
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -198,11 +215,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Vì sao Đại học Sư phạm Huế tháo bỏ hơn 100m tường rào mặt tiền?",
-      "titleEn": "Vì sao Đại học Sư phạm Huế tháo bỏ hơn 100m tường rào mặt tiền?",
-      "summary": "(Dân trí) - Hơn 100m tường rào bê tông của Trường Đại học Sư phạm, Đại học Huế đang được tháo dỡ để mở rộng không gian xanh, gắn kết môi trường giáo dục với đời sống cộng đồng",
-      "summaryEn": "(Dân trí) - Hơn 100m tường rào bê tông của Trường Đại học Sư phạm, Đại học Huế đang được tháo dỡ để mở rộng không gian xanh, gắn kết môi trường giáo dục với đời sống cộng đồng",
-      "href": "https://dantri.com.vn/giao-duc/vi-sao-dai-hoc-su-pham-hue-thao-bo-hon-100m-tuong-rao-mat-tien-20261224222118962.htm",
+      "title": "Học viện Báo chí và Tuyên truyền công bố phương thức tuyển sinh năm 2027",
+      "titleEn": "Học viện Báo chí và Tuyên truyền công bố phương thức tuyển sinh năm 2027",
+      "summary": "(Dân trí) - Học viện Báo chí và Tuyên truyền dự kiến tuyển 2.350 sinh viên đại học chính quy năm 2027, với 3 phương thức xét tuyển",
+      "summaryEn": "(Dân trí) - Học viện Báo chí và Tuyên truyền dự kiến tuyển 2.350 sinh viên đại học chính quy năm 2027, với 3 phương thức xét tuyển",
+      "href": "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm",
       "publishedAt": "2026-12-25"
     },
     {
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Hai học viện đổi tên thành trường đại học",
-      "titleEn": "Hai học viện đổi tên thành trường đại học",
-      "summary": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
-      "summaryEn": "Từ 1.1.2027, Học viện Báo chí và Tuyên truyền sẽ đổi tên thành Trường đại học Báo chí và Tuyên truyền; Học viện Hành chính và Quản trị công đổi tên thành Trường đại học Hành chính",
-      "href": "https://thanhnien.vn/hai-hoc-vien-doi-ten-thanh-truong-dai-hoc-185261224160810147.htm",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "My $60 million science experiment | Mark Rober (re-release)",
-      "titleEn": "My $60 million science experiment | Mark Rober (re-release)",
-      "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
-      "summaryEn": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the",
-      "href": "http://go.ted.com/markrober",
-      "publishedAt": "2026-12-22"
+      "title": "Quy định mới bổ nhiệm GS, PGS: Từ quản lý nhân sự đến quản trị học thuật",
+      "titleEn": "Quy định mới bổ nhiệm GS, PGS: Từ quản lý nhân sự đến quản trị học thuật",
+      "summary": "Khi bổ nhiệm giáo sư, phó giáo sư, trường đại học đang tìm người cho một vị trí việc làm hay tìm người có thể mở ra một hướng phát triển học thuật mới?",
+      "summaryEn": "Khi bổ nhiệm giáo sư, phó giáo sư, trường đại học đang tìm người cho một vị trí việc làm hay tìm người có thể mở ra một hướng phát triển học thuật mới?",
+      "href": "https://thanhnien.vn/quy-dinh-moi-bo-nhiem-gs-pgs-tu-quan-ly-nhan-su-den-quan-tri-hoc-thuat-18526122509372276.htm",
+      "publishedAt": "2026-12-25"
     },
     {
       "id": "ext-ted-blog-3",
