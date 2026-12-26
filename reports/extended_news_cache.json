@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:32:59+07:00",
+  "updatedAt": "2026-12-26T16:31:44+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
-      "titleEn": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
-      "summary": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
-      "summaryEn": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
-      "href": "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html",
+      "title": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
+      "titleEn": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
+      "summary": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
+      "summaryEn": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
+      "href": "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "48 sinh viên khoác áo blouse trắng trong ngày đặc biệt",
+      "titleEn": "48 sinh viên khoác áo blouse trắng trong ngày đặc biệt",
+      "summary": "(Dân trí) - 48 sinh viên Trường Đại học Cửu Long khoác áo blouse trắng trong lễ kỷ niệm 10 năm đào tạo khối ngành Khoa học Sức khỏe, đánh dấu bước trưởng thành trên hành trình",
+      "summaryEn": "(Dân trí) - 48 sinh viên Trường Đại học Cửu Long khoác áo blouse trắng trong lễ kỷ niệm 10 năm đào tạo khối ngành Khoa học Sức khỏe, đánh dấu bước trưởng thành trên hành trình",
+      "href": "https://dantri.com.vn/giao-duc/48-sinh-vien-khoac-ao-blouse-trang-trong-ngay-dac-biet-20261226150813645.htm",
       "publishedAt": "2026-12-26"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Thầy giáo truyền cảm hứng sáng tạo từ những giờ học hóa",
-      "titleEn": "Thầy giáo truyền cảm hứng sáng tạo từ những giờ học hóa",
-      "summary": "Không chỉ đổi mới phương pháp giảng dạy, thầy Hồ Thanh Tùng, 35 tuổi, giáo viên hóa học Trường THCS Võ Thị Sáu (P.Bạc Liêu, Cà Mau), còn nghiên cứu nhiều học liệu, sản phẩm sáng",
-      "summaryEn": "Không chỉ đổi mới phương pháp giảng dạy, thầy Hồ Thanh Tùng, 35 tuổi, giáo viên hóa học Trường THCS Võ Thị Sáu (P.Bạc Liêu, Cà Mau), còn nghiên cứu nhiều học liệu, sản phẩm sáng",
-      "href": "https://thanhnien.vn/thay-giao-truyen-cam-hung-sang-tao-tu-nhung-gio-hoc-hoa-185261225212637237.htm",
+      "title": "Nhiều trường Mỹ bắt đầu dùng AI để xét tuyển đại học",
+      "titleEn": "Nhiều trường Mỹ bắt đầu dùng AI để xét tuyển đại học",
+      "summary": "Đại học (ĐH) Syracuse (New York) là trường Mỹ mới nhất ứng dụng trí tuệ nhân tạo (AI) trong khâu tuyển sinh, với lý do rút ngắn thời gian làm tác vụ hành chính",
+      "summaryEn": "Đại học (ĐH) Syracuse (New York) là trường Mỹ mới nhất ứng dụng trí tuệ nhân tạo (AI) trong khâu tuyển sinh, với lý do rút ngắn thời gian làm tác vụ hành chính",
+      "href": "https://thanhnien.vn/nhieu-truong-my-bat-dau-dung-ai-de-xet-tuyen-dai-hoc-18526122614412343.htm",
       "publishedAt": "2026-12-26"
     },
     {
@@ -50,23 +67,6 @@
       "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
       "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
       "href": "http://go.ted.com/allyouneedislove",
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Trường ĐH Tài chính Marketing dự kiến tuyển 9.700 chỉ tiêu, điểm sàn từ 16",
-      "titleEn": "Trường ĐH Tài chính Marketing dự kiến tuyển 9.700 chỉ tiêu, điểm sàn từ 16",
-      "summary": "(Dân trí) - Trường Đại học Tài chính – Marketing (UFM) dự kiến tuyển theo 4 phương thức, điểm sàn từ 16 điểm, theo thang điểm 30 đối với các phương thức sử dụng điểm xét tuyển",
-      "summaryEn": "(Dân trí) - Trường Đại học Tài chính – Marketing (UFM) dự kiến tuyển theo 4 phương thức, điểm sàn từ 16 điểm, theo thang điểm 30 đối với các phương thức sử dụng điểm xét tuyển",
-      "href": "https://dantri.com.vn/giao-duc/truong-dh-tai-chinh-marketing-du-kien-tuyen-9700-chi-tieu-diem-san-tu-16-20261225173947150.htm",
       "publishedAt": "2026-12-25"
     },
     {
@@ -96,11 +96,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
-      "titleEn": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
-      "summary": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
-      "summaryEn": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
-      "href": "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html",
+      "title": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
+      "titleEn": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
+      "summary": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
+      "summaryEn": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
+      "href": "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Đại học Quốc gia Hà Nội điều chỉnh lịch thi đánh giá năng lực, giảm lệ phí",
+      "titleEn": "Đại học Quốc gia Hà Nội điều chỉnh lịch thi đánh giá năng lực, giảm lệ phí",
+      "summary": "(Dân trí) - Năm 2027, lịch thi đánh giá năng lực của Đại học Quốc gia Hà Nội sẽ diễn ra muộn hơn một tuần so với năm 2026. Kỳ thi giảm cả quy mô và lệ phí",
+      "summaryEn": "(Dân trí) - Năm 2027, lịch thi đánh giá năng lực của Đại học Quốc gia Hà Nội sẽ diễn ra muộn hơn một tuần so với năm 2026. Kỳ thi giảm cả quy mô và lệ phí",
+      "href": "https://dantri.com.vn/giao-duc/dai-hoc-quoc-gia-ha-noi-dieu-chinh-lich-thi-danh-gia-nang-luc-giam-le-phi-20261226125753232.htm",
       "publishedAt": "2026-12-26"
     },
     {
@@ -113,12 +130,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Gần đến hạn cuối, trường nào đã công bố phương thức xét tuyển ĐH 2027?",
-      "titleEn": "Gần đến hạn cuối, trường nào đã công bố phương thức xét tuyển ĐH 2027?",
-      "summary": "Đến ngày 25.12, hàng chục cơ sở giáo dục đại học (ĐH) trên cả nước đã công bố thông tin tuyển sinh, trong đó có các phương thức xét tuyển năm nay",
-      "summaryEn": "Đến ngày 25.12, hàng chục cơ sở giáo dục đại học (ĐH) trên cả nước đã công bố thông tin tuyển sinh, trong đó có các phương thức xét tuyển năm nay",
-      "href": "https://thanhnien.vn/gan-den-han-cuoi-truong-nao-da-cong-bo-phuong-thuc-xet-tuyen-dh-2027-185261218124513453.htm",
-      "publishedAt": "2026-12-25"
+      "title": "Thầy giáo truyền cảm hứng sáng tạo từ những giờ học hóa",
+      "titleEn": "Thầy giáo truyền cảm hứng sáng tạo từ những giờ học hóa",
+      "summary": "Không chỉ đổi mới phương pháp giảng dạy, thầy Hồ Thanh Tùng, 35 tuổi, giáo viên hóa học Trường THCS Võ Thị Sáu (P.Bạc Liêu, Cà Mau), còn nghiên cứu nhiều học liệu, sản phẩm sáng",
+      "summaryEn": "Không chỉ đổi mới phương pháp giảng dạy, thầy Hồ Thanh Tùng, 35 tuổi, giáo viên hóa học Trường THCS Võ Thị Sáu (P.Bạc Liêu, Cà Mau), còn nghiên cứu nhiều học liệu, sản phẩm sáng",
+      "href": "https://thanhnien.vn/thay-giao-truyen-cam-hung-sang-tao-tu-nhung-gio-hoc-hoa-185261225212637237.htm",
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-ted-talks-2",
@@ -136,23 +153,6 @@
       "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
       "href": "http://go.ted.com/christianbusch",
       "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Nhà trường phải dạy học sinh cách xử lý khi bị đe dọa, đòi tiền",
-      "titleEn": "Nhà trường phải dạy học sinh cách xử lý khi bị đe dọa, đòi tiền",
-      "summary": "(Dân trí) - Sở GD&ĐT TPHCM yêu cầu các trường hướng dẫn học sinh cách ứng xử khi bị chặn đường, đòi tiền, đe dọa hoặc bị rủ rê đánh nhau; đồng thời trang bị kỹ năng báo tin, tìm",
-      "summaryEn": "(Dân trí) - Sở GD&ĐT TPHCM yêu cầu các trường hướng dẫn học sinh cách ứng xử khi bị chặn đường, đòi tiền, đe dọa hoặc bị rủ rê đánh nhau; đồng thời trang bị kỹ năng báo tin, tìm",
-      "href": "https://dantri.com.vn/giao-duc/nha-truong-phai-day-hoc-sinh-cach-xu-ly-khi-bi-de-doa-doi-tien-20261225144807334.htm",
-      "publishedAt": "2026-12-25"
     },
     {
       "id": "ext-ted-blog-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
-      "titleEn": "Nam sinh 'ẵm' 25.000 USD tiền thưởng của Microsoft",
-      "summary": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD",
-      "summaryEn": "Không học chuyên ngành Công nghệ thông tin nhưng Quốc Việt phát hiện hai lỗ hổng bảo mật riêng biệt, được Microsoft trao thưởng tổng cộng 25.000 USD",
-      "href": "https://vnexpress.net/nam-sinh-am-25-000-usd-tien-thuong-cua-microsoft-5159918.html",
-      "publishedAt": "2026-12-25"
+      "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
+      "titleEn": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
+      "summary": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
+      "summaryEn": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
+      "href": "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Người học có thể tra cứu học bạ, bằng cấp trên VNeID",
+      "titleEn": "Người học có thể tra cứu học bạ, bằng cấp trên VNeID",
+      "summary": "(Dân trí) - Hồ sơ học tập suốt đời của mỗi người sẽ lưu giữ thông tin từ phổ thông đến đại học, giáo dục nghề nghiệp, có thể tra cứu qua VNeID",
+      "summaryEn": "(Dân trí) - Hồ sơ học tập suốt đời của mỗi người sẽ lưu giữ thông tin từ phổ thông đến đại học, giáo dục nghề nghiệp, có thể tra cứu qua VNeID",
+      "href": "https://dantri.com.vn/giao-duc/nguoi-hoc-co-the-tra-cuu-hoc-ba-bang-cap-tren-vneid-20261225224510786.htm",
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -198,11 +215,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Trường ĐH Tài chính – Marketing dự kiến mở 5 ngành mới, 8 đợt thi V-SAT",
-      "titleEn": "Trường ĐH Tài chính – Marketing dự kiến mở 5 ngành mới, 8 đợt thi V-SAT",
-      "summary": "Năm 2027, Trường ĐH Tài chính – Marketing dự kiến mở mới 5 ngành học, nâng tổng quy mô lên 24 ngành đào tạo với 9.700 chỉ tiêu đại học chính quy trên toàn hệ thống",
-      "summaryEn": "Năm 2027, Trường ĐH Tài chính – Marketing dự kiến mở mới 5 ngành học, nâng tổng quy mô lên 24 ngành đào tạo với 9.700 chỉ tiêu đại học chính quy trên toàn hệ thống",
-      "href": "https://thanhnien.vn/truong-dh-tai-chinh-marketing-du-kien-mo-5-nganh-moi-8-dot-thi-v-sat-185261225172323407.htm",
+      "title": "Gần đến hạn cuối, trường nào đã công bố phương thức xét tuyển ĐH 2027?",
+      "titleEn": "Gần đến hạn cuối, trường nào đã công bố phương thức xét tuyển ĐH 2027?",
+      "summary": "Đến ngày 25.12, hàng chục cơ sở giáo dục đại học (ĐH) trên cả nước đã công bố thông tin tuyển sinh, trong đó có các phương thức xét tuyển năm nay",
+      "summaryEn": "Đến ngày 25.12, hàng chục cơ sở giáo dục đại học (ĐH) trên cả nước đã công bố thông tin tuyển sinh, trong đó có các phương thức xét tuyển năm nay",
+      "href": "https://thanhnien.vn/gan-den-han-cuoi-truong-nao-da-cong-bo-phuong-thuc-xet-tuyen-dh-2027-185261218124513453.htm",
       "publishedAt": "2026-12-25"
     },
     {
@@ -221,23 +238,6 @@
       "summaryEn": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched",
       "href": "http://go.ted.com/mayahiga",
       "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Học viện Báo chí và Tuyên truyền công bố phương thức tuyển sinh năm 2027",
-      "titleEn": "Học viện Báo chí và Tuyên truyền công bố phương thức tuyển sinh năm 2027",
-      "summary": "(Dân trí) - Học viện Báo chí và Tuyên truyền dự kiến tuyển 2.350 sinh viên đại học chính quy năm 2027, với 3 phương thức xét tuyển",
-      "summaryEn": "(Dân trí) - Học viện Báo chí và Tuyên truyền dự kiến tuyển 2.350 sinh viên đại học chính quy năm 2027, với 3 phương thức xét tuyển",
-      "href": "https://dantri.com.vn/giao-duc/hoc-vien-bao-chi-va-tuyen-truyen-cong-bo-phuong-thuc-tuyen-sinh-nam-2027-20261225122104443.htm",
-      "publishedAt": "2026-12-25"
     },
     {
       "id": "ext-ted-blog-3",
