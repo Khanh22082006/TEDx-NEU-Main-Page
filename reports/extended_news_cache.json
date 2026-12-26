@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T02:59:15+07:00",
+  "updatedAt": "2026-12-27T06:33:23+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Cặp song sinh 'chớp' học bổng tiến sĩ Mỹ trước ngày tốt nghiệp",
+      "titleEn": "Cặp song sinh 'chớp' học bổng tiến sĩ Mỹ trước ngày tốt nghiệp",
+      "summary": "Trước khi cầm bằng xuất sắc của Bách khoa TP HCM, Trung và Hiếu đã giành suất học bổng tiến sĩ toàn phần ngành Kỹ thuật máy tính ở Đại học Houston, Mỹ",
+      "summaryEn": "Trước khi cầm bằng xuất sắc của Bách khoa TP HCM, Trung và Hiếu đã giành suất học bổng tiến sĩ toàn phần ngành Kỹ thuật máy tính ở Đại học Houston, Mỹ",
+      "href": "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html",
+      "publishedAt": "2026-12-27"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -16,23 +33,6 @@
       "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
       "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
       "href": "http://go.ted.com/tomsullam",
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
-      "titleEn": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
-      "summary": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
-      "summaryEn": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
-      "href": "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html",
       "publishedAt": "2026-12-26"
     },
     {
@@ -87,23 +87,6 @@
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
-      "titleEn": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
-      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
-      "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
-      "href": "http://go.ted.com/allyouneedislove",
-      "publishedAt": "2026-12-25"
-    },
-    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -119,6 +102,23 @@
       "summaryEn": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
       "href": "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html",
       "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
+      "titleEn": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
+      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
+      "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
+      "href": "http://go.ted.com/allyouneedislove",
+      "publishedAt": "2026-12-25"
     },
     {
       "id": "ext-dantri-edu-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
+      "titleEn": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
+      "summary": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
+      "summaryEn": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
+      "href": "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
       "id": "ext-ted-talks-3",
       "sourceId": "ted-talks",
       "kind": "extended",
@@ -187,23 +204,6 @@
       "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
       "href": "http://go.ted.com/christianbusch",
       "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
-      "titleEn": "Sinh viên Mỹ rộ mốt cúp học, đi làm ở Thung lũng Silicon",
-      "summary": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
-      "summaryEn": "Sợ bị bỏ lại trước làn sóng AI, một số sinh viên vắng mặt cả kỳ, đi làm ở Thung lũng Silicon và chỉ bay về trường khi đến mùa thi",
-      "href": "https://vnexpress.net/sinh-vien-my-ro-mot-cup-hoc-di-lam-o-thung-lung-silicon-5159209.html",
-      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-dantri-edu-3",
