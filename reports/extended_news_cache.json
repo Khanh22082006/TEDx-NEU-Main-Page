@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T18:38:34+07:00",
+  "updatedAt": "2026-12-28T00:52:30+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+      "titleEn": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+      "summary": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
+      "summaryEn": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
+      "href": "http://go.ted.com/billmckibben",
+      "publishedAt": "2026-12-27"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Nhặt được 50 triệu đồng khi đi gia sư về, nữ sinh viên trình báo công an",
-      "titleEn": "Nhặt được 50 triệu đồng khi đi gia sư về, nữ sinh viên trình báo công an",
-      "summary": "(Dân trí) - Trên đường đi gia sư về nhà trọ, Nguyễn Thị Ngọc Trâm, sinh viên Học viện Tài chính, nhặt được cọc tiền 50 triệu đồng",
-      "summaryEn": "(Dân trí) - Trên đường đi gia sư về nhà trọ, Nguyễn Thị Ngọc Trâm, sinh viên Học viện Tài chính, nhặt được cọc tiền 50 triệu đồng",
-      "href": "https://dantri.com.vn/giao-duc/nhat-duoc-50-trieu-dong-khi-di-gia-su-ve-nu-sinh-vien-trinh-bao-cong-an-20261227171045239.htm",
+      "title": "Công bố Sinh viên 5 tốt cấp Trung ương và Sao Tháng Giêng 2026",
+      "titleEn": "Công bố Sinh viên 5 tốt cấp Trung ương và Sao Tháng Giêng 2026",
+      "summary": "(Dân trí) - Năm 2026, Trung ương Hội Sinh viên Việt Nam vinh danh 335 sinh viên, 43 tập thể đạt danh hiệu “Sinh viên 5 tốt” cấp Trung ương và trao Giải thưởng “Sao Tháng Giêng”",
+      "summaryEn": "(Dân trí) - Năm 2026, Trung ương Hội Sinh viên Việt Nam vinh danh 335 sinh viên, 43 tập thể đạt danh hiệu “Sinh viên 5 tốt” cấp Trung ương và trao Giải thưởng “Sao Tháng Giêng”",
+      "href": "https://dantri.com.vn/giao-duc/cong-bo-sinh-vien-5-tot-cap-trung-uong-va-sao-thang-gieng-2026-20261227205406144.htm",
       "publishedAt": "2026-12-27"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "SV ĐH Duy Tân giành giải Nhì tại Samsung Innovation Campus (SIC) năm 2026",
-      "titleEn": "SV ĐH Duy Tân giành giải Nhì tại Samsung Innovation Campus (SIC) năm 2026",
-      "summary": "Vượt qua 6 trận đấu liên tiếp để tiến vào Chung kết, đội tuyển sinh viên Đại học (ĐH) Duy Tân đã xuất sắc giành giải Nhì tại Cuộc thi Innovation Tech Challenge 2026 (sau 3 năm",
-      "summaryEn": "Vượt qua 6 trận đấu liên tiếp để tiến vào Chung kết, đội tuyển sinh viên Đại học (ĐH) Duy Tân đã xuất sắc giành giải Nhì tại Cuộc thi Innovation Tech Challenge 2026 (sau 3 năm",
-      "href": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-nhi-tai-samsung-innovation-campus-sic-nam-2026-185261227142416087.htm",
+      "title": "Thủ khoa Nguyễn Ngọc Thạch dự kiến về công tác tại viện nghiên cứu đầu ngành quân đội",
+      "titleEn": "Thủ khoa Nguyễn Ngọc Thạch dự kiến về công tác tại viện nghiên cứu đầu ngành quân đội",
+      "summary": "Trung úy Nguyễn Ngọc Thạch, thủ khoa tốt nghiệp Học viện Kỹ thuật quân sự, dự kiến được bố trí công tác tại Viện Hóa học môi trường quân sự ở Hà Nội, phù hợp với năng lực, sở",
+      "summaryEn": "Trung úy Nguyễn Ngọc Thạch, thủ khoa tốt nghiệp Học viện Kỹ thuật quân sự, dự kiến được bố trí công tác tại Viện Hóa học môi trường quân sự ở Hà Nội, phù hợp với năng lực, sở",
+      "href": "https://thanhnien.vn/thu-khoa-nguyen-ngoc-thach-du-kien-ve-cong-tac-tai-vien-nghien-cuu-dau-nganh-quan-doi-185261227191354426.htm",
       "publishedAt": "2026-12-27"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "titleEn": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
-      "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
-      "href": "http://go.ted.com/tomsullam",
-      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-ted-blog-1",
@@ -85,6 +85,23 @@
       "summaryEn": "WASHINGTON, D.C. / NEW YORK — December 16, 2026 — NPR and TED are thrilled to announce Dan Harris and Emily Kwong as the new cohosts of the acclaimed TED Radio Hour. Reimagined as",
       "href": "https://www.ted.com/blog/two-distinct-journalistic-voices-team-up-to-tackle/",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "titleEn": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
+      "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
+      "href": "http://go.ted.com/tomsullam",
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-vnexpress-edu-2",
@@ -113,11 +130,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Những ngành, nghề đào tạo nào sinh viên được miễn 100% học phí từ năm 2027?",
-      "titleEn": "Những ngành, nghề đào tạo nào sinh viên được miễn 100% học phí từ năm 2027?",
-      "summary": "(Dân trí) - Theo quy định của Bộ GD&ĐT, ở nhiều bậc đào tạo, sinh viên theo học các ngành, nghề khó tuyển sinh nhưng xã hội có nhu cầu sẽ thuộc diện được miễn 100% học phí",
-      "summaryEn": "(Dân trí) - Theo quy định của Bộ GD&ĐT, ở nhiều bậc đào tạo, sinh viên theo học các ngành, nghề khó tuyển sinh nhưng xã hội có nhu cầu sẽ thuộc diện được miễn 100% học phí",
-      "href": "https://dantri.com.vn/giao-duc/nhung-nganh-nghe-dao-tao-nao-sinh-vien-duoc-mien-100-hoc-phi-tu-nam-2027-20261227115418423.htm",
+      "title": "Nhặt được 50 triệu đồng khi đi gia sư về, nữ sinh viên trình báo công an",
+      "titleEn": "Nhặt được 50 triệu đồng khi đi gia sư về, nữ sinh viên trình báo công an",
+      "summary": "(Dân trí) - Trên đường đi gia sư về nhà trọ, Nguyễn Thị Ngọc Trâm, sinh viên Học viện Tài chính, nhặt được cọc tiền 50 triệu đồng",
+      "summaryEn": "(Dân trí) - Trên đường đi gia sư về nhà trọ, Nguyễn Thị Ngọc Trâm, sinh viên Học viện Tài chính, nhặt được cọc tiền 50 triệu đồng",
+      "href": "https://dantri.com.vn/giao-duc/nhat-duoc-50-trieu-dong-khi-di-gia-su-ve-nu-sinh-vien-trinh-bao-cong-an-20261227171045239.htm",
       "publishedAt": "2026-12-27"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
-      "titleEn": "Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
-      "summary": "Ngày 26.12, Trường ĐH Giao thông vận tải TP.HCM (UTH) phối hợp Hội Vô tuyến - Điện tử Việt Nam (REV) tổ chức hội thảo Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
-      "summaryEn": "Ngày 26.12, Trường ĐH Giao thông vận tải TP.HCM (UTH) phối hợp Hội Vô tuyến - Điện tử Việt Nam (REV) tổ chức hội thảo Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
-      "href": "https://thanhnien.vn/ha-tang-thong-tin-va-he-thong-5g-6g-cho-duong-sat-toc-do-cao-185261226211308354.htm",
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
-      "titleEn": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
-      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
-      "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
-      "href": "http://go.ted.com/allyouneedislove",
-      "publishedAt": "2026-12-25"
+      "title": "SV ĐH Duy Tân giành giải Nhì tại Samsung Innovation Campus (SIC) năm 2026",
+      "titleEn": "SV ĐH Duy Tân giành giải Nhì tại Samsung Innovation Campus (SIC) năm 2026",
+      "summary": "Vượt qua 6 trận đấu liên tiếp để tiến vào Chung kết, đội tuyển sinh viên Đại học (ĐH) Duy Tân đã xuất sắc giành giải Nhì tại Cuộc thi Innovation Tech Challenge 2026 (sau 3 năm",
+      "summaryEn": "Vượt qua 6 trận đấu liên tiếp để tiến vào Chung kết, đội tuyển sinh viên Đại học (ĐH) Duy Tân đã xuất sắc giành giải Nhì tại Cuộc thi Innovation Tech Challenge 2026 (sau 3 năm",
+      "href": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-nhi-tai-samsung-innovation-campus-sic-nam-2026-185261227142416087.htm",
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "ext-ted-blog-2",
@@ -170,6 +170,23 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
+      "titleEn": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music",
+      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
+      "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
+      "href": "http://go.ted.com/allyouneedislove",
+      "publishedAt": "2026-12-25"
     },
     {
       "id": "ext-vnexpress-edu-3",
@@ -198,11 +215,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Đại học Duy Tân thu hồi, hủy bỏ văn bằng không thuộc diện thu hồi",
-      "titleEn": "Đại học Duy Tân thu hồi, hủy bỏ văn bằng không thuộc diện thu hồi",
-      "summary": "(Dân trí) - Đại học Duy Tân thu hồi, hủy bỏ văn bằng không thuộc diện thu hồi, chỉnh sửa văn bằng không đúng thủ tục. Đại học Phenikaa có quyết định thu hồi văn bằng không nêu rõ",
-      "summaryEn": "(Dân trí) - Đại học Duy Tân thu hồi, hủy bỏ văn bằng không thuộc diện thu hồi, chỉnh sửa văn bằng không đúng thủ tục. Đại học Phenikaa có quyết định thu hồi văn bằng không nêu rõ",
-      "href": "https://dantri.com.vn/thoi-su/dai-hoc-duy-tan-thu-hoi-huy-bo-van-bang-khong-thuoc-dien-thu-hoi-20261227105203281.htm",
+      "title": "Những ngành, nghề đào tạo nào sinh viên được miễn 100% học phí từ năm 2027?",
+      "titleEn": "Những ngành, nghề đào tạo nào sinh viên được miễn 100% học phí từ năm 2027?",
+      "summary": "(Dân trí) - Theo quy định của Bộ GD&ĐT, ở nhiều bậc đào tạo, sinh viên theo học các ngành, nghề khó tuyển sinh nhưng xã hội có nhu cầu sẽ thuộc diện được miễn 100% học phí",
+      "summaryEn": "(Dân trí) - Theo quy định của Bộ GD&ĐT, ở nhiều bậc đào tạo, sinh viên theo học các ngành, nghề khó tuyển sinh nhưng xã hội có nhu cầu sẽ thuộc diện được miễn 100% học phí",
+      "href": "https://dantri.com.vn/giao-duc/nhung-nganh-nghe-dao-tao-nao-sinh-vien-duoc-mien-100-hoc-phi-tu-nam-2027-20261227115418423.htm",
       "publishedAt": "2026-12-27"
     },
     {
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Nhiều trường Mỹ bắt đầu dùng AI để xét tuyển đại học",
-      "titleEn": "Nhiều trường Mỹ bắt đầu dùng AI để xét tuyển đại học",
-      "summary": "Đại học (ĐH) Syracuse (New York) là trường Mỹ mới nhất ứng dụng trí tuệ nhân tạo (AI) trong khâu tuyển sinh, với lý do rút ngắn thời gian làm tác vụ hành chính",
-      "summaryEn": "Đại học (ĐH) Syracuse (New York) là trường Mỹ mới nhất ứng dụng trí tuệ nhân tạo (AI) trong khâu tuyển sinh, với lý do rút ngắn thời gian làm tác vụ hành chính",
-      "href": "https://thanhnien.vn/nhieu-truong-my-bat-dau-dung-ai-de-xet-tuyen-dai-hoc-18526122614412343.htm",
+      "title": "Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
+      "titleEn": "Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
+      "summary": "Ngày 26.12, Trường ĐH Giao thông vận tải TP.HCM (UTH) phối hợp Hội Vô tuyến - Điện tử Việt Nam (REV) tổ chức hội thảo Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
+      "summaryEn": "Ngày 26.12, Trường ĐH Giao thông vận tải TP.HCM (UTH) phối hợp Hội Vô tuyến - Điện tử Việt Nam (REV) tổ chức hội thảo Hạ tầng thông tin và hệ thống 5G/6G cho đường sắt tốc độ cao",
+      "href": "https://thanhnien.vn/ha-tang-thong-tin-va-he-thong-5g-6g-cho-duong-sat-toc-do-cao-185261226211308354.htm",
       "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-      "titleEn": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
-      "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
-      "href": "http://go.ted.com/christianbusch",
-      "publishedAt": "2026-12-24"
     },
     {
       "id": "ext-ted-blog-3",
