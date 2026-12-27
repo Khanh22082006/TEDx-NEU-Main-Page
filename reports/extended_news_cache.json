@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:33:23+07:00",
+  "updatedAt": "2026-12-27T11:46:22+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Cặp song sinh 'chớp' học bổng tiến sĩ Mỹ trước ngày tốt nghiệp",
-      "titleEn": "Cặp song sinh 'chớp' học bổng tiến sĩ Mỹ trước ngày tốt nghiệp",
-      "summary": "Trước khi cầm bằng xuất sắc của Bách khoa TP HCM, Trung và Hiếu đã giành suất học bổng tiến sĩ toàn phần ngành Kỹ thuật máy tính ở Đại học Houston, Mỹ",
-      "summaryEn": "Trước khi cầm bằng xuất sắc của Bách khoa TP HCM, Trung và Hiếu đã giành suất học bổng tiến sĩ toàn phần ngành Kỹ thuật máy tính ở Đại học Houston, Mỹ",
-      "href": "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html",
+      "title": "Người học tiến sĩ tăng vọt, đại học vẫn chưa 'lấp đầy' chỉ tiêu",
+      "titleEn": "Người học tiến sĩ tăng vọt, đại học vẫn chưa 'lấp đầy' chỉ tiêu",
+      "summary": "Gần 5.700 người trúng tuyển chương trình nghiên cứu sinh tiến sĩ, tăng gần 40% so với năm ngoái nhưng chỉ lấp đầy được khoảng 2/3 số chỗ học",
+      "summaryEn": "Gần 5.700 người trúng tuyển chương trình nghiên cứu sinh tiến sĩ, tăng gần 40% so với năm ngoái nhưng chỉ lấp đầy được khoảng 2/3 số chỗ học",
+      "href": "https://vnexpress.net/nguoi-hoc-tien-si-tang-vot-dai-hoc-van-chua-lap-day-chi-tieu-5159600.html",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Công bố loạt vi phạm tại Đại học Duy Tân, Phenikaa, Nguyễn Tất Thành",
+      "titleEn": "Công bố loạt vi phạm tại Đại học Duy Tân, Phenikaa, Nguyễn Tất Thành",
+      "summary": "(Dân trí) - Thanh tra Chính phủ chỉ ra loạt vi phạm trong xác định chỉ tiêu, tuyển sinh, mở ngành, tổ chức đào tạo, liên kết đào tạo tại Đại học Phenikaa, Đại học Duy Tân, Trường",
+      "summaryEn": "(Dân trí) - Thanh tra Chính phủ chỉ ra loạt vi phạm trong xác định chỉ tiêu, tuyển sinh, mở ngành, tổ chức đào tạo, liên kết đào tạo tại Đại học Phenikaa, Đại học Duy Tân, Trường",
+      "href": "https://dantri.com.vn/thoi-su/cong-bo-loat-vi-pham-tai-dai-hoc-duy-tan-phenikaa-nguyen-tat-thanh-20261227094345541.htm",
       "publishedAt": "2026-12-27"
     },
     {
@@ -33,23 +50,6 @@
       "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
       "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
       "href": "http://go.ted.com/tomsullam",
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "48 sinh viên khoác áo blouse trắng trong ngày đặc biệt",
-      "titleEn": "48 sinh viên khoác áo blouse trắng trong ngày đặc biệt",
-      "summary": "(Dân trí) - 48 sinh viên Trường Đại học Cửu Long khoác áo blouse trắng trong lễ kỷ niệm 10 năm đào tạo khối ngành Khoa học Sức khỏe, đánh dấu bước trưởng thành trên hành trình",
-      "summaryEn": "(Dân trí) - 48 sinh viên Trường Đại học Cửu Long khoác áo blouse trắng trong lễ kỷ niệm 10 năm đào tạo khối ngành Khoa học Sức khỏe, đánh dấu bước trưởng thành trên hành trình",
-      "href": "https://dantri.com.vn/giao-duc/48-sinh-vien-khoac-ao-blouse-trang-trong-ngay-dac-biet-20261226150813645.htm",
       "publishedAt": "2026-12-26"
     },
     {
@@ -96,12 +96,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
-      "titleEn": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
-      "summary": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
-      "summaryEn": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
-      "href": "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html",
-      "publishedAt": "2026-12-26"
+      "title": "Cặp song sinh 'chớp' học bổng tiến sĩ Mỹ trước ngày tốt nghiệp",
+      "titleEn": "Cặp song sinh 'chớp' học bổng tiến sĩ Mỹ trước ngày tốt nghiệp",
+      "summary": "Trước khi cầm bằng xuất sắc của Bách khoa TP HCM, Trung và Hiếu đã giành suất học bổng tiến sĩ toàn phần ngành Kỹ thuật máy tính ở Đại học Houston, Mỹ",
+      "summaryEn": "Trước khi cầm bằng xuất sắc của Bách khoa TP HCM, Trung và Hiếu đã giành suất học bổng tiến sĩ toàn phần ngành Kỹ thuật máy tính ở Đại học Houston, Mỹ",
+      "href": "https://vnexpress.net/cap-song-sinh-chop-hoc-bong-tien-si-my-truoc-ngay-tot-nghiep-5157617.html",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Hơn 30 trường đại học công bố phương thức xét tuyển năm 2027",
+      "titleEn": "Hơn 30 trường đại học công bố phương thức xét tuyển năm 2027",
+      "summary": "(Dân trí) - Hiện có hơn 30 trường đại học trên cả nước đã công bố phương thức tuyển sinh dự kiến năm 2027. Trong đó, riêng các học viện khối Công an nhân dân có 6 đơn vị",
+      "summaryEn": "(Dân trí) - Hiện có hơn 30 trường đại học trên cả nước đã công bố phương thức tuyển sinh dự kiến năm 2027. Trong đó, riêng các học viện khối Công an nhân dân có 6 đơn vị",
+      "href": "https://dantri.com.vn/giao-duc/hon-30-truong-dai-hoc-cong-bo-phuong-thuc-xet-tuyen-nam-2027-20261226211514780.htm",
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "ext-ted-talks-2",
@@ -119,23 +136,6 @@
       "summaryEn": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces",
       "href": "http://go.ted.com/allyouneedislove",
       "publishedAt": "2026-12-25"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Đại học Quốc gia Hà Nội điều chỉnh lịch thi đánh giá năng lực, giảm lệ phí",
-      "titleEn": "Đại học Quốc gia Hà Nội điều chỉnh lịch thi đánh giá năng lực, giảm lệ phí",
-      "summary": "(Dân trí) - Năm 2027, lịch thi đánh giá năng lực của Đại học Quốc gia Hà Nội sẽ diễn ra muộn hơn một tuần so với năm 2026. Kỳ thi giảm cả quy mô và lệ phí",
-      "summaryEn": "(Dân trí) - Năm 2027, lịch thi đánh giá năng lực của Đại học Quốc gia Hà Nội sẽ diễn ra muộn hơn một tuần so với năm 2026. Kỳ thi giảm cả quy mô và lệ phí",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-quoc-gia-ha-noi-dieu-chinh-lich-thi-danh-gia-nang-luc-giam-le-phi-20261226125753232.htm",
-      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-thanhnien-edu-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
-      "titleEn": "Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực 2027",
-      "summary": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
-      "summaryEn": "5 đợt thi đánh giá năng lực HSA diễn ra vào tháng 3-5/2027, giảm so với năm ngoái",
-      "href": "https://vnexpress.net/dai-hoc-quoc-gia-ha-noi-cong-bo-lich-thi-danh-gia-nang-luc-2027-5160486.html",
+      "title": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
+      "titleEn": "Bảng điểm toàn A, nam sinh Nghệ An nhận học bổng 9,6 tỷ đồng",
+      "summary": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
+      "summaryEn": "Là đội trưởng đội bóng của trường, cùng bảng điểm toàn A và niềm đam mê máy bay, Nguyễn Hữu Khoa giành vé vào Đại học Notre Dame ở vòng tuyển sinh sớm kèm khoản hỗ trợ",
+      "href": "https://vnexpress.net/bang-diem-toan-a-nam-sinh-nghe-an-nhan-hoc-bong-9-6-ty-dong-5158518.html",
       "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Nam sinh kiếm hơn 330 triệu từ nghiên cứu AI, trúng tuyển đào tạo nhân tài",
+      "titleEn": "Nam sinh kiếm hơn 330 triệu từ nghiên cứu AI, trúng tuyển đào tạo nhân tài",
+      "summary": "(Dân trí) - Từng không có thành tích nổi bật ở năm nhất đại học, Trương Lợi Vĩ sau đó sở hữu 10 công bố quốc tế, nhận hơn 330 triệu tiền thưởng và trúng tuyển chương trình đào tạo",
+      "summaryEn": "(Dân trí) - Từng không có thành tích nổi bật ở năm nhất đại học, Trương Lợi Vĩ sau đó sở hữu 10 công bố quốc tế, nhận hơn 330 triệu tiền thưởng và trúng tuyển chương trình đào tạo",
+      "href": "https://dantri.com.vn/giao-duc/nam-sinh-kiem-hon-330-trieu-tu-nghien-cuu-ai-trung-tuyen-dao-tao-nhan-tai-20261226195239128.htm",
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "ext-ted-talks-3",
@@ -204,23 +221,6 @@
       "summaryEn": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design",
       "href": "http://go.ted.com/christianbusch",
       "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Người học có thể tra cứu học bạ, bằng cấp trên VNeID",
-      "titleEn": "Người học có thể tra cứu học bạ, bằng cấp trên VNeID",
-      "summary": "(Dân trí) - Hồ sơ học tập suốt đời của mỗi người sẽ lưu giữ thông tin từ phổ thông đến đại học, giáo dục nghề nghiệp, có thể tra cứu qua VNeID",
-      "summaryEn": "(Dân trí) - Hồ sơ học tập suốt đời của mỗi người sẽ lưu giữ thông tin từ phổ thông đến đại học, giáo dục nghề nghiệp, có thể tra cứu qua VNeID",
-      "href": "https://dantri.com.vn/giao-duc/nguoi-hoc-co-the-tra-cuu-hoc-ba-bang-cap-tren-vneid-20261225224510786.htm",
-      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-thanhnien-edu-3",
