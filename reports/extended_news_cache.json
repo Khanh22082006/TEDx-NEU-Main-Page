@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-29T10:31:15+07:00",
+  "updatedAt": "2026-12-29T19:05:18+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
+      "titleEn": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
+      "summary": "Trường Đại học Y Hà Nội (HMU) lần đầu xét kết hợp điểm thi tốt nghiệp THPT với điểm SAT vào năm 2027, chỉ tiêu dự kiến tăng gần 200 so với năm nay",
+      "summaryEn": "Trường Đại học Y Hà Nội (HMU) lần đầu xét kết hợp điểm thi tốt nghiệp THPT với điểm SAT vào năm 2027, chỉ tiêu dự kiến tăng gần 200 so với năm nay",
+      "href": "https://vnexpress.net/chi-tieu-phuong-thuc-to-hop-xet-tuyen-dai-hoc-y-ha-noi-nam-2027-cap-nhat-nhat-5161412.html",
+      "publishedAt": "2026-12-29"
+    },
     {
       "id": "ext-dantri-edu-1",
       "sourceId": "dantri-edu",
@@ -11,11 +28,28 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Thêm nhiều trường đại học ở TPHCM cho sinh viên ở nhà đón Tết hơn 1 tháng",
-      "titleEn": "Thêm nhiều trường đại học ở TPHCM cho sinh viên ở nhà đón Tết hơn 1 tháng",
-      "summary": "(Dân trí) - Tính đến thời điểm này, có khoảng 10 trường đại học ở TPHCM cho sinh viên nghỉ Tết Nguyên đán hoặc kết hợp học online để không phải đến trường từ 3 đến 7 tuần",
-      "summaryEn": "(Dân trí) - Tính đến thời điểm này, có khoảng 10 trường đại học ở TPHCM cho sinh viên nghỉ Tết Nguyên đán hoặc kết hợp học online để không phải đến trường từ 3 đến 7 tuần",
-      "href": "https://dantri.com.vn/giao-duc/them-nhieu-truong-dai-hoc-o-tphcm-cho-sinh-vien-o-nha-don-tet-hon-1-thang-20261228211656645.htm",
+      "title": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
+      "titleEn": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
+      "summary": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
+      "summaryEn": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
+      "href": "https://dantri.com.vn/giao-duc/dai-hoc-kinh-te-tphcm-tang-phuong-thuc-xet-tuyen-doi-cach-tinh-diem-ielts-20261229171534544.htm",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Tiến sĩ ngành báo chí phải có ít nhất 2 bài báo WoS hoặc Scopus",
+      "titleEn": "Tiến sĩ ngành báo chí phải có ít nhất 2 bài báo WoS hoặc Scopus",
+      "summary": "Bộ GD-ĐT vừa ban hành Chuẩn chương trình đào tạo lĩnh vực báo chí và thông tin trình độ thạc sĩ, tiến sĩ, trong đó đặt ra yêu cầu đáng chú ý về công bố khoa học, năng lực ngoại",
+      "summaryEn": "Bộ GD-ĐT vừa ban hành Chuẩn chương trình đào tạo lĩnh vực báo chí và thông tin trình độ thạc sĩ, tiến sĩ, trong đó đặt ra yêu cầu đáng chú ý về công bố khoa học, năng lực ngoại",
+      "href": "https://thanhnien.vn/tien-si-nganh-bao-chi-phai-co-it-nhat-2-bai-bao-wos-hoac-scopus-185261229143059037.htm",
       "publishedAt": "2026-12-29"
     },
     {
@@ -36,40 +70,6 @@
       "publishedAt": "2026-12-28"
     },
     {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Ba đại học Việt vào danh sách cộng điểm visa lao động Singapore",
-      "titleEn": "Ba đại học Việt vào danh sách cộng điểm visa lao động Singapore",
-      "summary": "Sinh viên tốt nghiệp từ ba đại học của Việt Nam được cộng 20 trong tổng số 40 điểm cần đạt khi xét duyệt visa lao động tại Singapore",
-      "summaryEn": "Sinh viên tốt nghiệp từ ba đại học của Việt Nam được cộng 20 trong tổng số 40 điểm cần đạt khi xét duyệt visa lao động tại Singapore",
-      "href": "https://vnexpress.net/ba-dai-hoc-viet-vao-danh-sach-cong-diem-visa-lao-dong-singapore-5161011.html",
-      "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "HUTECH 2026 - Một thế hệ tài năng, muôn hành trình tỏa sáng",
-      "titleEn": "HUTECH 2026 - Một thế hệ tài năng, muôn hành trình tỏa sáng",
-      "summary": "Một năm miệt mài nghiên cứu hạt đậu đen xanh lòng, hai năm ấp ủ một bộ phim về nghề làm muối, những tháng ngày bền bỉ trên sàn tập,… Mỗi sinh viên Trường Đại học Công nghệ TP.HCM",
-      "summaryEn": "Một năm miệt mài nghiên cứu hạt đậu đen xanh lòng, hai năm ấp ủ một bộ phim về nghề làm muối, những tháng ngày bền bỉ trên sàn tập,… Mỗi sinh viên Trường Đại học Công nghệ TP.HCM",
-      "href": "https://thanhnien.vn/hutech-2026-mot-the-he-tai-nang-muon-hanh-trinh-toa-sang-185261228144043587.htm",
-      "publishedAt": "2026-12-28"
-    },
-    {
       "id": "ext-ted-blog-1",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Ba đại học Việt vào danh sách cộng điểm visa lao động Singapore",
+      "titleEn": "Ba đại học Việt vào danh sách cộng điểm visa lao động Singapore",
+      "summary": "Sinh viên tốt nghiệp từ ba đại học của Việt Nam được cộng 20 trong tổng số 40 điểm cần đạt khi xét duyệt visa lao động tại Singapore",
+      "summaryEn": "Sinh viên tốt nghiệp từ ba đại học của Việt Nam được cộng 20 trong tổng số 40 điểm cần đạt khi xét duyệt visa lao động tại Singapore",
+      "href": "https://vnexpress.net/ba-dai-hoc-viet-vao-danh-sach-cong-diem-visa-lao-dong-singapore-5161011.html",
+      "publishedAt": "2026-12-28"
+    },
+    {
       "id": "ext-dantri-edu-2",
       "sourceId": "dantri-edu",
       "kind": "extended",
@@ -96,12 +113,29 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Việt Nam cần chuẩn bị nhân lực điện hạt nhân ngay từ hôm nay",
-      "titleEn": "Việt Nam cần chuẩn bị nhân lực điện hạt nhân ngay từ hôm nay",
-      "summary": "(Dân trí) - Hướng tới vận hành hai nhà máy điện hạt nhân vào năm 2035, Thứ trưởng Bộ Khoa học và Công nghệ nhấn mạnh Việt Nam phải chuẩn bị nhân lực bài bản ngay từ hôm nay",
-      "summaryEn": "(Dân trí) - Hướng tới vận hành hai nhà máy điện hạt nhân vào năm 2035, Thứ trưởng Bộ Khoa học và Công nghệ nhấn mạnh Việt Nam phải chuẩn bị nhân lực bài bản ngay từ hôm nay",
-      "href": "https://dantri.com.vn/giao-duc/viet-nam-can-chuan-bi-nhan-luc-dien-hat-nhan-ngay-tu-hom-nay-20261228183412658.htm",
-      "publishedAt": "2026-12-28"
+      "title": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
+      "titleEn": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
+      "summary": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
+      "summaryEn": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
+      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-bang-quy-doi-diem-ielts-cua-loat-truong-tu-50-20261229135627373.htm",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "SV ĐH Duy Tân giành giải quốc tế với Phim Hoạt hình 3D về Hát Bội",
+      "titleEn": "SV ĐH Duy Tân giành giải quốc tế với Phim Hoạt hình 3D về Hát Bội",
+      "summary": "Phim hoạt hình 3D lấy cảm hứng từ nghệ thuật Hát Bội truyền thống của Việt Nam - 'Hồi tích Bội' (Echoes of Hat Boi) của Nguyễn Thị Cẩm Nhung, ngành Thiết kế Đồ họa, Đại học (ĐH)",
+      "summaryEn": "Phim hoạt hình 3D lấy cảm hứng từ nghệ thuật Hát Bội truyền thống của Việt Nam - 'Hồi tích Bội' (Echoes of Hat Boi) của Nguyễn Thị Cẩm Nhung, ngành Thiết kế Đồ họa, Đại học (ĐH)",
+      "href": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-quoc-te-voi-phim-hoat-hinh-3d-ve-hat-boi-185261229100745343.htm",
+      "publishedAt": "2026-12-29"
     },
     {
       "id": "ext-ted-talks-2",
@@ -121,40 +155,6 @@
       "publishedAt": "2026-12-27"
     },
     {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đường đưa nữ sinh Bách khoa đến các hội nghị AI top đầu thế giới",
-      "titleEn": "Đường đưa nữ sinh Bách khoa đến các hội nghị AI top đầu thế giới",
-      "summary": "Tò mò về ChatGPT, Bình Anh rẽ hướng từ chuyên Lý sang AI, công bố ba bài báo ở các hội nghị hạng A*, thuộc diện hiếm thấy với sinh viên Bách khoa Hà Nội",
-      "summaryEn": "Tò mò về ChatGPT, Bình Anh rẽ hướng từ chuyên Lý sang AI, công bố ba bài báo ở các hội nghị hạng A*, thuộc diện hiếm thấy với sinh viên Bách khoa Hà Nội",
-      "href": "https://vnexpress.net/duong-dua-nu-sinh-bach-khoa-den-cac-hoi-nghi-ai-top-dau-the-gioi-5155853.html",
-      "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Đề xuất cho học sinh Việt Nam học chương trình nước ngoài từ lớp 1 đến lớp 12",
-      "titleEn": "Đề xuất cho học sinh Việt Nam học chương trình nước ngoài từ lớp 1 đến lớp 12",
-      "summary": "Nhiều ý kiến tại hội thảo tham vấn do Bộ GD-ĐT tổ chức đề xuất cho phép học sinh Việt Nam học chương trình giáo dục nước ngoài đã được phê duyệt ở mọi cấp học, kết hợp với các nội",
-      "summaryEn": "Nhiều ý kiến tại hội thảo tham vấn do Bộ GD-ĐT tổ chức đề xuất cho phép học sinh Việt Nam học chương trình giáo dục nước ngoài đã được phê duyệt ở mọi cấp học, kết hợp với các nội",
-      "href": "https://thanhnien.vn/de-xuat-cho-hoc-sinh-viet-nam-hoc-chuong-trinh-nuoc-ngoai-tu-lop-1-den-lop-12-185261228085451145.htm",
-      "publishedAt": "2026-12-28"
-    },
-    {
       "id": "ext-ted-blog-2",
       "sourceId": "ted-blog",
       "kind": "extended",
@@ -170,40 +170,6 @@
       "summaryEn": "TED Fellows Films are back! Fusing traditional TED Talks with short-form documentary, each film transports you into the labs, studios and communities where eight fearless Fellows",
       "href": "https://www.ted.com/blog/ted-fellows-films-are-back-fusing-traditional-ted-/",
       "publishedAt": "2026-12-11"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Sinh viên báo chí ra trường phải đạt trình độ ngoại ngữ thế nào?",
-      "titleEn": "Sinh viên báo chí ra trường phải đạt trình độ ngoại ngữ thế nào?",
-      "summary": "(Dân trí) - Chuẩn chương trình đào tạo đại học lĩnh vực Báo chí và thông tin đặt ra yêu cầu cụ thể về ngoại ngữ, kỹ năng số và năng lực sử dụng AI",
-      "summaryEn": "(Dân trí) - Chuẩn chương trình đào tạo đại học lĩnh vực Báo chí và thông tin đặt ra yêu cầu cụ thể về ngoại ngữ, kỹ năng số và năng lực sử dụng AI",
-      "href": "https://dantri.com.vn/giao-duc/sinh-vien-bao-chi-ra-truong-phai-dat-trinh-do-ngoai-ngu-the-nao-20261228104455717.htm",
-      "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "titleEn": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
-      "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
-      "href": "http://go.ted.com/tomsullam",
-      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-vnexpress-edu-3",
@@ -223,6 +189,23 @@
       "publishedAt": "2026-12-28"
     },
     {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Đại học Y Hà Nội thay đổi phương thức xét tuyển, lần đầu kết hợp SAT",
+      "titleEn": "Đại học Y Hà Nội thay đổi phương thức xét tuyển, lần đầu kết hợp SAT",
+      "summary": "(Dân trí) - Năm 2027, Trường Đại học Y Hà Nội lần đầu sử dụng chứng chỉ SAT kết hợp với điểm thi tốt nghiệp THPT để xét tuyển",
+      "summaryEn": "(Dân trí) - Năm 2027, Trường Đại học Y Hà Nội lần đầu sử dụng chứng chỉ SAT kết hợp với điểm thi tốt nghiệp THPT để xét tuyển",
+      "href": "https://dantri.com.vn/giao-duc/dai-hoc-y-ha-noi-thay-doi-phuong-thuc-xet-tuyen-lan-dau-ket-hop-sat-20261229131959238.htm",
+      "publishedAt": "2026-12-29"
+    },
+    {
       "id": "ext-thanhnien-edu-3",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
@@ -232,12 +215,29 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Những nhóm ngành nào đông người học nhất ở trung cấp, cao đẳng?",
-      "titleEn": "Những nhóm ngành nào đông người học nhất ở trung cấp, cao đẳng?",
-      "summary": "Kỹ thuật điện, điện tử và viễn thông dẫn đầu ở trung cấp với hơn 83.000 người học, còn công nghệ kỹ thuật cơ khí đứng đầu ở cao đẳng với hơn 54.000 người. Chỉ 20 nhóm ngành đã tập",
-      "summaryEn": "Kỹ thuật điện, điện tử và viễn thông dẫn đầu ở trung cấp với hơn 83.000 người học, còn công nghệ kỹ thuật cơ khí đứng đầu ở cao đẳng với hơn 54.000 người. Chỉ 20 nhóm ngành đã tập",
-      "href": "https://thanhnien.vn/nhung-nhom-nganh-nao-dong-nguoi-hoc-nhat-o-trung-cap-cao-dang-185261224125751964.htm",
+      "title": "HUTECH 2026 - Một thế hệ tài năng, muôn hành trình tỏa sáng",
+      "titleEn": "HUTECH 2026 - Một thế hệ tài năng, muôn hành trình tỏa sáng",
+      "summary": "Một năm miệt mài nghiên cứu hạt đậu đen xanh lòng, hai năm ấp ủ một bộ phim về nghề làm muối, những tháng ngày bền bỉ trên sàn tập,… Mỗi sinh viên Trường Đại học Công nghệ TP.HCM",
+      "summaryEn": "Một năm miệt mài nghiên cứu hạt đậu đen xanh lòng, hai năm ấp ủ một bộ phim về nghề làm muối, những tháng ngày bền bỉ trên sàn tập,… Mỗi sinh viên Trường Đại học Công nghệ TP.HCM",
+      "href": "https://thanhnien.vn/hutech-2026-mot-the-he-tai-nang-muon-hanh-trinh-toa-sang-185261228144043587.htm",
       "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "titleEn": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
+      "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
+      "href": "http://go.ted.com/tomsullam",
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-ted-blog-3",
