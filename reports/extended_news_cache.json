@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:05:18+07:00",
+  "updatedAt": "2026-12-30T03:19:01+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
-      "titleEn": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
-      "summary": "Trường Đại học Y Hà Nội (HMU) lần đầu xét kết hợp điểm thi tốt nghiệp THPT với điểm SAT vào năm 2027, chỉ tiêu dự kiến tăng gần 200 so với năm nay",
-      "summaryEn": "Trường Đại học Y Hà Nội (HMU) lần đầu xét kết hợp điểm thi tốt nghiệp THPT với điểm SAT vào năm 2027, chỉ tiêu dự kiến tăng gần 200 so với năm nay",
-      "href": "https://vnexpress.net/chi-tieu-phuong-thuc-to-hop-xet-tuyen-dai-hoc-y-ha-noi-nam-2027-cap-nhat-nhat-5161412.html",
+      "title": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
+      "titleEn": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
+      "summary": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh",
+      "summaryEn": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh",
+      "href": "https://vnexpress.net/nam-sinh-xay-dung-vo-oa-nhan-thuong-150-trieu-dong-5161599.html",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "titleEn": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
+      "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
+      "href": "http://go.ted.com/milestaylor",
       "publishedAt": "2026-12-29"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
-      "titleEn": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
-      "summary": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
-      "summaryEn": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-kinh-te-tphcm-tang-phuong-thuc-xet-tuyen-doi-cach-tinh-diem-ielts-20261229171534544.htm",
+      "title": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
+      "titleEn": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
+      "summary": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
+      "summaryEn": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
+      "href": "https://dantri.com.vn/giao-duc/pho-thu-tuong-dua-khoa-hoc-vao-san-xuat-de-nang-thu-nhap-cho-nong-dan-20261229203605479.htm",
       "publishedAt": "2026-12-29"
     },
     {
@@ -51,23 +68,6 @@
       "summaryEn": "Bộ GD-ĐT vừa ban hành Chuẩn chương trình đào tạo lĩnh vực báo chí và thông tin trình độ thạc sĩ, tiến sĩ, trong đó đặt ra yêu cầu đáng chú ý về công bố khoa học, năng lực ngoại",
       "href": "https://thanhnien.vn/tien-si-nganh-bao-chi-phai-co-it-nhat-2-bai-bao-wos-hoac-scopus-185261229143059037.htm",
       "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "titleEn": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
-      "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
-      "href": "http://go.ted.com/sandramatz",
-      "publishedAt": "2026-12-28"
     },
     {
       "id": "ext-ted-blog-1",
@@ -96,11 +96,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Ba đại học Việt vào danh sách cộng điểm visa lao động Singapore",
-      "titleEn": "Ba đại học Việt vào danh sách cộng điểm visa lao động Singapore",
-      "summary": "Sinh viên tốt nghiệp từ ba đại học của Việt Nam được cộng 20 trong tổng số 40 điểm cần đạt khi xét duyệt visa lao động tại Singapore",
-      "summaryEn": "Sinh viên tốt nghiệp từ ba đại học của Việt Nam được cộng 20 trong tổng số 40 điểm cần đạt khi xét duyệt visa lao động tại Singapore",
-      "href": "https://vnexpress.net/ba-dai-hoc-viet-vao-danh-sach-cong-diem-visa-lao-dong-singapore-5161011.html",
+      "title": "Đại học Kinh tế TP HCM bỏ cộng điểm IELTS",
+      "titleEn": "Đại học Kinh tế TP HCM bỏ cộng điểm IELTS",
+      "summary": "Đại học Kinh tế TP HCM (UEH) quy đổi IELTS từ 5.5 trở lên sang điểm thi môn tiếng Anh, thay vì cộng tối đa 5/100 điểm khuyến khích như năm nay",
+      "summaryEn": "Đại học Kinh tế TP HCM (UEH) quy đổi IELTS từ 5.5 trở lên sang điểm thi môn tiếng Anh, thay vì cộng tối đa 5/100 điểm khuyến khích như năm nay",
+      "href": "https://vnexpress.net/chi-tiet-phuong-an-tuyen-sinh-nam-2027-cua-dai-hoc-kinh-te-tp-hcm-5161582.html",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+      "titleEn": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
+      "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
+      "href": "http://go.ted.com/sandramatz",
       "publishedAt": "2026-12-28"
     },
     {
@@ -113,11 +130,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
-      "titleEn": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
-      "summary": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
-      "summaryEn": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
-      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-bang-quy-doi-diem-ielts-cua-loat-truong-tu-50-20261229135627373.htm",
+      "title": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
+      "titleEn": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
+      "summary": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
+      "summaryEn": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
+      "href": "https://dantri.com.vn/giao-duc/dai-hoc-kinh-te-tphcm-tang-phuong-thuc-xet-tuyen-doi-cach-tinh-diem-ielts-20261229171534544.htm",
       "publishedAt": "2026-12-29"
     },
     {
@@ -136,23 +153,6 @@
       "summaryEn": "Phim hoạt hình 3D lấy cảm hứng từ nghệ thuật Hát Bội truyền thống của Việt Nam - 'Hồi tích Bội' (Echoes of Hat Boi) của Nguyễn Thị Cẩm Nhung, ngành Thiết kế Đồ họa, Đại học (ĐH)",
       "href": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-quoc-te-voi-phim-hoat-hinh-3d-ve-hat-boi-185261229100745343.htm",
       "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
-      "titleEn": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
-      "summary": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
-      "summaryEn": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
-      "href": "http://go.ted.com/billmckibben",
-      "publishedAt": "2026-12-27"
     },
     {
       "id": "ext-ted-blog-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Lịch sơ tuyển vào 23 trường quân đội năm 2027",
-      "titleEn": "Lịch sơ tuyển vào 23 trường quân đội năm 2027",
-      "summary": "23 trường quân đội tuyển sinh quân sự hệ chính quy năm 2027, trong đó 17 trường tuyển hệ đại học, bắt đầu sơ tuyển từ ngày 15/1",
-      "summaryEn": "23 trường quân đội tuyển sinh quân sự hệ chính quy năm 2027, trong đó 17 trường tuyển hệ đại học, bắt đầu sơ tuyển từ ngày 15/1",
-      "href": "https://vnexpress.net/lich-so-tuyen-dieu-kien-so-tuyen-23-truong-quan-doi-nam-2027-chi-tiet-nhat-5160947.html",
-      "publishedAt": "2026-12-28"
+      "title": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
+      "titleEn": "Đại học Y Hà Nội tăng chỉ tiêu, thêm phương thức xét tuyển",
+      "summary": "Trường Đại học Y Hà Nội (HMU) lần đầu xét kết hợp điểm thi tốt nghiệp THPT với điểm SAT vào năm 2027, chỉ tiêu dự kiến tăng gần 200 so với năm nay",
+      "summaryEn": "Trường Đại học Y Hà Nội (HMU) lần đầu xét kết hợp điểm thi tốt nghiệp THPT với điểm SAT vào năm 2027, chỉ tiêu dự kiến tăng gần 200 so với năm nay",
+      "href": "https://vnexpress.net/chi-tieu-phuong-thuc-to-hop-xet-tuyen-dai-hoc-y-ha-noi-nam-2027-cap-nhat-nhat-5161412.html",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+      "titleEn": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+      "summary": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
+      "summaryEn": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
+      "href": "http://go.ted.com/billmckibben",
+      "publishedAt": "2026-12-27"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -198,11 +215,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Đại học Y Hà Nội thay đổi phương thức xét tuyển, lần đầu kết hợp SAT",
-      "titleEn": "Đại học Y Hà Nội thay đổi phương thức xét tuyển, lần đầu kết hợp SAT",
-      "summary": "(Dân trí) - Năm 2027, Trường Đại học Y Hà Nội lần đầu sử dụng chứng chỉ SAT kết hợp với điểm thi tốt nghiệp THPT để xét tuyển",
-      "summaryEn": "(Dân trí) - Năm 2027, Trường Đại học Y Hà Nội lần đầu sử dụng chứng chỉ SAT kết hợp với điểm thi tốt nghiệp THPT để xét tuyển",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-y-ha-noi-thay-doi-phuong-thuc-xet-tuyen-lan-dau-ket-hop-sat-20261229131959238.htm",
+      "title": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
+      "titleEn": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
+      "summary": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
+      "summaryEn": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
+      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-bang-quy-doi-diem-ielts-cua-loat-truong-tu-50-20261229135627373.htm",
       "publishedAt": "2026-12-29"
     },
     {
@@ -221,23 +238,6 @@
       "summaryEn": "Một năm miệt mài nghiên cứu hạt đậu đen xanh lòng, hai năm ấp ủ một bộ phim về nghề làm muối, những tháng ngày bền bỉ trên sàn tập,… Mỗi sinh viên Trường Đại học Công nghệ TP.HCM",
       "href": "https://thanhnien.vn/hutech-2026-mot-the-he-tai-nang-muon-hanh-trinh-toa-sang-185261228144043587.htm",
       "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "titleEn": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
-      "summaryEn": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance",
-      "href": "http://go.ted.com/tomsullam",
-      "publishedAt": "2026-12-26"
     },
     {
       "id": "ext-ted-blog-3",
