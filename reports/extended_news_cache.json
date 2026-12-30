@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:28:59+07:00",
+  "updatedAt": "2026-12-30T15:29:46+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -15,7 +15,24 @@
       "titleEn": "Gần 20 đại học công bố mức quy đổi IELTS năm 2027",
       "summary": "5 đại học quy đổi IELTS từ 4.0 thành 6,5-8 điểm môn Tiếng Anh để tuyển sinh, trong khi IELTS 7.0 giúp thí sinh được 10 điểm ở nhiều trường",
       "summaryEn": "5 đại học quy đổi IELTS từ 4.0 thành 6,5-8 điểm môn Tiếng Anh để tuyển sinh, trong khi IELTS 7.0 giúp thí sinh được 10 điểm ở nhiều trường",
-      "href": "https://vnexpress.net/gan-20-dai-hoc-cong-bo-muc-quy-doi-ielts-nam-2027-5161503.html",
+      "href": "https://vnexpress.net/bang-quy-doi-ielts-nam-2027-cua-gan-20-dai-hoc-cap-nhat-5161503.html",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "27 thầy cô được phong tặng danh hiệu Nhà giáo nhân dân",
+      "titleEn": "27 thầy cô được phong tặng danh hiệu Nhà giáo nhân dân",
+      "summary": "(Dân trí) - Nhiều nhà giáo thuộc các cơ sở giáo dục đại học lớn như Đại học Quốc gia Hà Nội, Đại học Cần Thơ, Đại học Huế và Đại học Quốc gia TPHCM được phong tặng danh hiệu Nhà",
+      "summaryEn": "(Dân trí) - Nhiều nhà giáo thuộc các cơ sở giáo dục đại học lớn như Đại học Quốc gia Hà Nội, Đại học Cần Thơ, Đại học Huế và Đại học Quốc gia TPHCM được phong tặng danh hiệu Nhà",
+      "href": "https://dantri.com.vn/giao-duc/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-20261230112249102.htm",
       "publishedAt": "2026-12-30"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "SV Trường ĐH Nguyễn Tất Thành giành Quán quân toàn quốc Sinh viên Kinh doanh số 2026",
-      "titleEn": "SV Trường ĐH Nguyễn Tất Thành giành Quán quân toàn quốc Sinh viên Kinh doanh số 2026",
-      "summary": "Đội LOGITOP của Trường ĐH Nguyễn Tất Thành (NTTU) đã đăng quang Quán quân cuộc thi Sinh viên Kinh doanh số 2026, sân chơi có 631 đội thi đến từ 110 trường trên cả nước. Dự án biến",
-      "summaryEn": "Đội LOGITOP của Trường ĐH Nguyễn Tất Thành (NTTU) đã đăng quang Quán quân cuộc thi Sinh viên Kinh doanh số 2026, sân chơi có 631 đội thi đến từ 110 trường trên cả nước. Dự án biến",
-      "href": "https://thanhnien.vn/sv-truong-dh-nguyen-tat-thanh-gianh-quan-quan-toan-quoc-sinh-vien-kinh-doanh-so-2026-18526122922501424.htm",
+      "title": "SV Duy Tân giành giải Nhất Cuộc thi Hùng biện tiếng Trung Toàn quốc 2026",
+      "titleEn": "SV Duy Tân giành giải Nhất Cuộc thi Hùng biện tiếng Trung Toàn quốc 2026",
+      "summary": "Với các tiếp cận vấn đề mang tính hiện đại, giàu cảm xúc cùng mong muốn dùng ngôn ngữ để kết nối văn hóa, sinh viên Khoa Tiếng Trung, Trường Ngôn ngữ - Xã hội Nhân văn (LHSS), Đại",
+      "summaryEn": "Với các tiếp cận vấn đề mang tính hiện đại, giàu cảm xúc cùng mong muốn dùng ngôn ngữ để kết nối văn hóa, sinh viên Khoa Tiếng Trung, Trường Ngôn ngữ - Xã hội Nhân văn (LHSS), Đại",
+      "href": "https://thanhnien.vn/sv-duy-tan-gianh-giai-nhat-cuoc-thi-hung-bien-tieng-trung-toan-quoc-2026-18526123014260493.htm",
       "publishedAt": "2026-12-30"
     },
     {
@@ -50,23 +67,6 @@
       "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
       "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
       "href": "http://go.ted.com/milestaylor",
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
-      "titleEn": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
-      "summary": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
-      "summaryEn": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
-      "href": "https://dantri.com.vn/giao-duc/pho-thu-tuong-dua-khoa-hoc-vao-san-xuat-de-nang-thu-nhap-cho-nong-dan-20261229203605479.htm",
       "publishedAt": "2026-12-29"
     },
     {
@@ -104,6 +104,23 @@
       "publishedAt": "2026-12-30"
     },
     {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Sinh viên Đại học Duy Tân giành giải nhất cuộc thi AI4Industry Challenge 2026",
+      "titleEn": "Sinh viên Đại học Duy Tân giành giải nhất cuộc thi AI4Industry Challenge 2026",
+      "summary": "(Dân trí) - Đội Duy Tân T1 gồm 5 sinh viên của Trường Trí tuệ Nhân tạo & Thông tin (SDA), Đại học Duy Tân đã giành giải nhất cuộc thi AI4Industry Challenge 2026",
+      "summaryEn": "(Dân trí) - Đội Duy Tân T1 gồm 5 sinh viên của Trường Trí tuệ Nhân tạo & Thông tin (SDA), Đại học Duy Tân đã giành giải nhất cuộc thi AI4Industry Challenge 2026",
+      "href": "https://dantri.com.vn/giao-duc/sinh-vien-dai-hoc-duy-tan-gianh-giai-nhat-cuoc-thi-ai4industry-challenge-2026-20261230102426925.htm",
+      "publishedAt": "2026-12-30"
+    },
+    {
       "id": "ext-thanhnien-edu-2",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
@@ -113,11 +130,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Sắp xếp để hệ thống đại học mạnh hơn",
-      "titleEn": "Sắp xếp để hệ thống đại học mạnh hơn",
-      "summary": "Sắp xếp hệ thống đại học công lập là chuyện cần thiết và là cơ hội phát huy thực chất quyền tự chủ, xây dựng những đại học mạnh hơn cho đất nước",
-      "summaryEn": "Sắp xếp hệ thống đại học công lập là chuyện cần thiết và là cơ hội phát huy thực chất quyền tự chủ, xây dựng những đại học mạnh hơn cho đất nước",
-      "href": "https://thanhnien.vn/sap-xep-de-he-thong-dai-hoc-manh-hon-185261229163208546.htm",
+      "title": "Đề thi học sinh giỏi quốc gia môn văn: Có chiều sâu nhưng chưa sắc bén",
+      "titleEn": "Đề thi học sinh giỏi quốc gia môn văn: Có chiều sâu nhưng chưa sắc bén",
+      "summary": "Đề thi chọn học sinh giỏi quốc gia môn ngữ văn giàu tính nhân văn, có chiều sâu triết lý, mang hơi thở thời đại và có khả năng phân hóa tốt. Tuy nhiên, với tầm vóc của một kỳ thi",
+      "summaryEn": "Đề thi chọn học sinh giỏi quốc gia môn ngữ văn giàu tính nhân văn, có chiều sâu triết lý, mang hơi thở thời đại và có khả năng phân hóa tốt. Tuy nhiên, với tầm vóc của một kỳ thi",
+      "href": "https://thanhnien.vn/de-thi-hoc-sinh-gioi-quoc-gia-mon-van-co-chieu-sau-nhung-chua-sac-ben-185261230133801858.htm",
       "publishedAt": "2026-12-30"
     },
     {
@@ -136,23 +153,6 @@
       "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
       "href": "http://go.ted.com/sandramatz",
       "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
-      "titleEn": "Đại học Kinh tế TPHCM tăng phương thức xét tuyển, đổi cách tính điểm IELTS",
-      "summary": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
-      "summaryEn": "(Dân trí) - Năm 2027, Đại học Kinh tế TPHCM áp dụng 4 phương thức tuyển sinh đại học, đồng thời quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm môn tiếng Anh đối với các tổ hợp",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-kinh-te-tphcm-tang-phuong-thuc-xet-tuyen-doi-cach-tinh-diem-ielts-20261229171534544.htm",
-      "publishedAt": "2026-12-29"
     },
     {
       "id": "ext-ted-blog-2",
@@ -189,6 +189,23 @@
       "publishedAt": "2026-12-29"
     },
     {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
+      "titleEn": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
+      "summary": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
+      "summaryEn": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
+      "href": "https://dantri.com.vn/giao-duc/pho-thu-tuong-dua-khoa-hoc-vao-san-xuat-de-nang-thu-nhap-cho-nong-dan-20261229203605479.htm",
+      "publishedAt": "2026-12-29"
+    },
+    {
       "id": "ext-thanhnien-edu-3",
       "sourceId": "thanhnien-edu",
       "kind": "extended",
@@ -198,12 +215,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Tiến sĩ ngành báo chí phải có ít nhất 2 bài báo WoS hoặc Scopus",
-      "titleEn": "Tiến sĩ ngành báo chí phải có ít nhất 2 bài báo WoS hoặc Scopus",
-      "summary": "Bộ GD-ĐT vừa ban hành Chuẩn chương trình đào tạo lĩnh vực báo chí và thông tin trình độ thạc sĩ, tiến sĩ, trong đó đặt ra yêu cầu đáng chú ý về công bố khoa học, năng lực ngoại",
-      "summaryEn": "Bộ GD-ĐT vừa ban hành Chuẩn chương trình đào tạo lĩnh vực báo chí và thông tin trình độ thạc sĩ, tiến sĩ, trong đó đặt ra yêu cầu đáng chú ý về công bố khoa học, năng lực ngoại",
-      "href": "https://thanhnien.vn/tien-si-nganh-bao-chi-phai-co-it-nhat-2-bai-bao-wos-hoac-scopus-185261229143059037.htm",
-      "publishedAt": "2026-12-29"
+      "title": "SV Trường ĐH Nguyễn Tất Thành giành Quán quân toàn quốc Sinh viên Kinh doanh số 2026",
+      "titleEn": "SV Trường ĐH Nguyễn Tất Thành giành Quán quân toàn quốc Sinh viên Kinh doanh số 2026",
+      "summary": "Đội LOGITOP của Trường ĐH Nguyễn Tất Thành (NTTU) đã đăng quang Quán quân cuộc thi Sinh viên Kinh doanh số 2026, sân chơi có 631 đội thi đến từ 110 trường trên cả nước. Dự án biến",
+      "summaryEn": "Đội LOGITOP của Trường ĐH Nguyễn Tất Thành (NTTU) đã đăng quang Quán quân cuộc thi Sinh viên Kinh doanh số 2026, sân chơi có 631 đội thi đến từ 110 trường trên cả nước. Dự án biến",
+      "href": "https://thanhnien.vn/sv-truong-dh-nguyen-tat-thanh-gianh-quan-quan-toan-quoc-sinh-vien-kinh-doanh-so-2026-18526122922501424.htm",
+      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-ted-talks-3",
@@ -221,23 +238,6 @@
       "summaryEn": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
       "href": "http://go.ted.com/billmckibben",
       "publishedAt": "2026-12-27"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
-      "titleEn": "Tuyển sinh đại học 2027: Bảng quy đổi điểm IELTS của loạt trường từ 5.0",
-      "summary": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
-      "summaryEn": "(Dân trí) - Trong mùa tuyển sinh năm 2027, nhiều trường đại học quy đổi chứng chỉ ngoại ngữ quốc tế như IELTS sang điểm môn tiếng Anh",
-      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-bang-quy-doi-diem-ielts-cua-loat-truong-tu-50-20261229135627373.htm",
-      "publishedAt": "2026-12-29"
     },
     {
       "id": "ext-ted-blog-3",
