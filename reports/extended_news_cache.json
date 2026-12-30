@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-30T15:29:46+07:00",
+  "updatedAt": "2026-12-30T23:28:05+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "titleEn": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
+      "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
+      "href": "http://go.ted.com/alexrosenthal26",
+      "publishedAt": "2026-12-30"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -11,11 +28,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Gần 20 đại học công bố mức quy đổi IELTS năm 2027",
-      "titleEn": "Gần 20 đại học công bố mức quy đổi IELTS năm 2027",
-      "summary": "5 đại học quy đổi IELTS từ 4.0 thành 6,5-8 điểm môn Tiếng Anh để tuyển sinh, trong khi IELTS 7.0 giúp thí sinh được 10 điểm ở nhiều trường",
-      "summaryEn": "5 đại học quy đổi IELTS từ 4.0 thành 6,5-8 điểm môn Tiếng Anh để tuyển sinh, trong khi IELTS 7.0 giúp thí sinh được 10 điểm ở nhiều trường",
-      "href": "https://vnexpress.net/bang-quy-doi-ielts-nam-2027-cua-gan-20-dai-hoc-cap-nhat-5161503.html",
+      "title": "Thêm hai đại học sáp nhập",
+      "titleEn": "Thêm hai đại học sáp nhập",
+      "summary": "Trường Đại học Tiền Giang sáp nhập vào Trường Đại học Đồng Tháp, trực thuộc Bộ Giáo dục và Đào tạo, theo công bố ngày 30/12",
+      "summaryEn": "Trường Đại học Tiền Giang sáp nhập vào Trường Đại học Đồng Tháp, trực thuộc Bộ Giáo dục và Đào tạo, theo công bố ngày 30/12",
+      "href": "https://vnexpress.net/sap-nhap-truong-dai-hoc-dong-thap-va-truong-dai-hoc-tien-giang-5161992.html",
       "publishedAt": "2026-12-30"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "27 thầy cô được phong tặng danh hiệu Nhà giáo nhân dân",
-      "titleEn": "27 thầy cô được phong tặng danh hiệu Nhà giáo nhân dân",
-      "summary": "(Dân trí) - Nhiều nhà giáo thuộc các cơ sở giáo dục đại học lớn như Đại học Quốc gia Hà Nội, Đại học Cần Thơ, Đại học Huế và Đại học Quốc gia TPHCM được phong tặng danh hiệu Nhà",
-      "summaryEn": "(Dân trí) - Nhiều nhà giáo thuộc các cơ sở giáo dục đại học lớn như Đại học Quốc gia Hà Nội, Đại học Cần Thơ, Đại học Huế và Đại học Quốc gia TPHCM được phong tặng danh hiệu Nhà",
-      "href": "https://dantri.com.vn/giao-duc/27-thay-co-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-20261230112249102.htm",
+      "title": "Gần 50 đại học công bố phương án tuyển sinh năm 2027",
+      "titleEn": "Gần 50 đại học công bố phương án tuyển sinh năm 2027",
+      "summary": "(Dân trí) - Đến ngày 30/12, hàng loạt trường đại học trên cả nước đã công bố phương án tuyển sinh dự kiến năm 2027",
+      "summaryEn": "(Dân trí) - Đến ngày 30/12, hàng loạt trường đại học trên cả nước đã công bố phương án tuyển sinh dự kiến năm 2027",
+      "href": "https://dantri.com.vn/giao-duc/gan-50-dai-hoc-cong-bo-phuong-an-tuyen-sinh-nam-2027-20261230211845762.htm",
       "publishedAt": "2026-12-30"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "SV Duy Tân giành giải Nhất Cuộc thi Hùng biện tiếng Trung Toàn quốc 2026",
-      "titleEn": "SV Duy Tân giành giải Nhất Cuộc thi Hùng biện tiếng Trung Toàn quốc 2026",
-      "summary": "Với các tiếp cận vấn đề mang tính hiện đại, giàu cảm xúc cùng mong muốn dùng ngôn ngữ để kết nối văn hóa, sinh viên Khoa Tiếng Trung, Trường Ngôn ngữ - Xã hội Nhân văn (LHSS), Đại",
-      "summaryEn": "Với các tiếp cận vấn đề mang tính hiện đại, giàu cảm xúc cùng mong muốn dùng ngôn ngữ để kết nối văn hóa, sinh viên Khoa Tiếng Trung, Trường Ngôn ngữ - Xã hội Nhân văn (LHSS), Đại",
-      "href": "https://thanhnien.vn/sv-duy-tan-gianh-giai-nhat-cuoc-thi-hung-bien-tieng-trung-toan-quoc-2026-18526123014260493.htm",
+      "title": "Từ nữ sinh học rất bình thường đến thủ khoa ĐH Dược: Rực rỡ theo cách của riêng mình",
+      "titleEn": "Từ nữ sinh học rất bình thường đến thủ khoa ĐH Dược: Rực rỡ theo cách của riêng mình",
+      "summary": "'Nếu cả đời không rực rỡ thì sao? Em nghĩ rằng cũng chẳng sao cả', đó là chia chia sẻ của tân nữ sinh viên là thủ khoa Trường ĐH Dược Hà Nội, ngôi trường 124 năm truyền thống",
+      "summaryEn": "'Nếu cả đời không rực rỡ thì sao? Em nghĩ rằng cũng chẳng sao cả', đó là chia chia sẻ của tân nữ sinh viên là thủ khoa Trường ĐH Dược Hà Nội, ngôi trường 124 năm truyền thống",
+      "href": "https://thanhnien.vn/tu-nu-sinh-hoc-rat-binh-thuong-den-thu-khoa-dh-duoc-ruc-ro-theo-cach-cua-rieng-minh-185261230210050064.htm",
       "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
-      "titleEn": "The rising cost of dissent in America | Miles Taylor (re-release)",
-      "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
-      "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
-      "href": "http://go.ted.com/milestaylor",
-      "publishedAt": "2026-12-29"
     },
     {
       "id": "ext-ted-blog-1",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "titleEn": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
+      "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
+      "href": "http://go.ted.com/milestaylor",
+      "publishedAt": "2026-12-29"
+    },
+    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
-      "titleEn": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
-      "summary": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh",
-      "summaryEn": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh",
-      "href": "https://vnexpress.net/nam-sinh-xay-dung-vo-oa-nhan-thuong-150-trieu-dong-5161599.html",
+      "title": "Tiến sĩ không dạy, trường vẫn 'trả lương' 240 triệu đồng",
+      "titleEn": "Tiến sĩ không dạy, trường vẫn 'trả lương' 240 triệu đồng",
+      "summary": "Một tiến sĩ đứng tên giảng dạy và nhận thù lao khoảng 240 triệu đồng nhưng thực tế công việc do giảng viên khác của Trường Đại học Đồng Nai đảm nhận",
+      "summaryEn": "Một tiến sĩ đứng tên giảng dạy và nhận thù lao khoảng 240 triệu đồng nhưng thực tế công việc do giảng viên khác của Trường Đại học Đồng Nai đảm nhận",
+      "href": "https://vnexpress.net/thuc-hu-thong-tin-tien-si-dai-hoc-dong-nai-khong-di-day-van-nhan-luong-thang-20-trieu-dong-5161924.html",
       "publishedAt": "2026-12-30"
     },
     {
@@ -113,11 +130,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Sinh viên Đại học Duy Tân giành giải nhất cuộc thi AI4Industry Challenge 2026",
-      "titleEn": "Sinh viên Đại học Duy Tân giành giải nhất cuộc thi AI4Industry Challenge 2026",
-      "summary": "(Dân trí) - Đội Duy Tân T1 gồm 5 sinh viên của Trường Trí tuệ Nhân tạo & Thông tin (SDA), Đại học Duy Tân đã giành giải nhất cuộc thi AI4Industry Challenge 2026",
-      "summaryEn": "(Dân trí) - Đội Duy Tân T1 gồm 5 sinh viên của Trường Trí tuệ Nhân tạo & Thông tin (SDA), Đại học Duy Tân đã giành giải nhất cuộc thi AI4Industry Challenge 2026",
-      "href": "https://dantri.com.vn/giao-duc/sinh-vien-dai-hoc-duy-tan-gianh-giai-nhat-cuoc-thi-ai4industry-challenge-2026-20261230102426925.htm",
+      "title": "Trường Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu, tăng học phí",
+      "titleEn": "Trường Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu, tăng học phí",
+      "summary": "(Dân trí) - Trường Đại học Khoa học Xã hội và Nhân văn dự kiến tuyển 2.450 sinh viên chính quy năm 2027, giảm 200 chỉ tiêu so với năm trước. Học phí dự kiến dao động 22-38 triệu",
+      "summaryEn": "(Dân trí) - Trường Đại học Khoa học Xã hội và Nhân văn dự kiến tuyển 2.450 sinh viên chính quy năm 2027, giảm 200 chỉ tiêu so với năm trước. Học phí dự kiến dao động 22-38 triệu",
+      "href": "https://dantri.com.vn/giao-duc/truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-giam-chi-tieu-tang-hoc-phi-20261230205356547.htm",
       "publishedAt": "2026-12-30"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Đề thi học sinh giỏi quốc gia môn văn: Có chiều sâu nhưng chưa sắc bén",
-      "titleEn": "Đề thi học sinh giỏi quốc gia môn văn: Có chiều sâu nhưng chưa sắc bén",
-      "summary": "Đề thi chọn học sinh giỏi quốc gia môn ngữ văn giàu tính nhân văn, có chiều sâu triết lý, mang hơi thở thời đại và có khả năng phân hóa tốt. Tuy nhiên, với tầm vóc của một kỳ thi",
-      "summaryEn": "Đề thi chọn học sinh giỏi quốc gia môn ngữ văn giàu tính nhân văn, có chiều sâu triết lý, mang hơi thở thời đại và có khả năng phân hóa tốt. Tuy nhiên, với tầm vóc của một kỳ thi",
-      "href": "https://thanhnien.vn/de-thi-hoc-sinh-gioi-quoc-gia-mon-van-co-chieu-sau-nhung-chua-sac-ben-185261230133801858.htm",
+      "title": "Gần 58% doanh nghiệp IT giảm tuyển người 0-2 năm kinh nghiệm",
+      "titleEn": "Gần 58% doanh nghiệp IT giảm tuyển người 0-2 năm kinh nghiệm",
+      "summary": "57,9% doanh nghiệp công nghệ thông tin (IT) tham gia khảo sát của TopCV cho biết sẽ giảm tuyển người có từ 0 đến 2 năm kinh nghiệm. Trong khi đó, 71,1% doanh nghiệp IT sẵn sàng",
+      "summaryEn": "57,9% doanh nghiệp công nghệ thông tin (IT) tham gia khảo sát của TopCV cho biết sẽ giảm tuyển người có từ 0 đến 2 năm kinh nghiệm. Trong khi đó, 71,1% doanh nghiệp IT sẵn sàng",
+      "href": "https://thanhnien.vn/gan-58-doanh-nghiep-it-giam-tuyen-nguoi-0-2-nam-kinh-nghiem-185261230193939718.htm",
       "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "titleEn": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
-      "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
-      "href": "http://go.ted.com/sandramatz",
-      "publishedAt": "2026-12-28"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+      "titleEn": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
+      "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
+      "href": "http://go.ted.com/sandramatz",
+      "publishedAt": "2026-12-28"
+    },
+    {
       "id": "ext-vnexpress-edu-3",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Kinh tế TP HCM bỏ cộng điểm IELTS",
-      "titleEn": "Đại học Kinh tế TP HCM bỏ cộng điểm IELTS",
-      "summary": "Đại học Kinh tế TP HCM (UEH) quy đổi IELTS từ 5.5 trở lên sang điểm thi môn tiếng Anh, thay vì cộng tối đa 5/100 điểm khuyến khích như năm nay",
-      "summaryEn": "Đại học Kinh tế TP HCM (UEH) quy đổi IELTS từ 5.5 trở lên sang điểm thi môn tiếng Anh, thay vì cộng tối đa 5/100 điểm khuyến khích như năm nay",
-      "href": "https://vnexpress.net/chi-tiet-phuong-an-tuyen-sinh-nam-2027-cua-dai-hoc-kinh-te-tp-hcm-5161582.html",
-      "publishedAt": "2026-12-29"
+      "title": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
+      "titleEn": "Nam sinh Xây dựng vỡ òa nhận thưởng 150 triệu đồng",
+      "summary": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh",
+      "summaryEn": "Được đánh giá là \"xuất sắc của xuất sắc\", Nguyễn Việt Hùng vỡ òa khi nhận giải thưởng 150 triệu đồng của Trường Đại học Xây dựng Hà Nội - kỷ lục với sinh",
+      "href": "https://vnexpress.net/nam-sinh-xay-dung-vo-oa-nhan-thuong-150-trieu-dong-5161599.html",
+      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -198,12 +215,12 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
-      "titleEn": "Phó Thủ tướng: Đưa khoa học vào sản xuất để nâng thu nhập cho nông dân",
-      "summary": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
-      "summaryEn": "(Dân trí) - Phó Thủ tướng Hồ Quốc Dũng đề nghị Học viện Nông nghiệp xây dựng chiến lược phát triển dài hạn, gắn nghiên cứu khoa học với các bài toán thực tiễn của ngành nông",
-      "href": "https://dantri.com.vn/giao-duc/pho-thu-tuong-dua-khoa-hoc-vao-san-xuat-de-nang-thu-nhap-cho-nong-dan-20261229203605479.htm",
-      "publishedAt": "2026-12-29"
+      "title": "Trường Đại học Sư phạm \"quay xe\", cho sinh viên về quê đón Tết đến 37 ngày",
+      "titleEn": "Trường Đại học Sư phạm \"quay xe\", cho sinh viên về quê đón Tết đến 37 ngày",
+      "summary": "(Dân trí) - So với kế hoạch do trường ban hành trước đó, tất cả sinh viên được về quê đón Tết Nguyên đán thêm 1 tuần, đến hết tháng 2 và bắt đầu đi học trở lại từ ngày 1/3/2027",
+      "summaryEn": "(Dân trí) - So với kế hoạch do trường ban hành trước đó, tất cả sinh viên được về quê đón Tết Nguyên đán thêm 1 tuần, đến hết tháng 2 và bắt đầu đi học trở lại từ ngày 1/3/2027",
+      "href": "https://dantri.com.vn/giao-duc/truong-dai-hoc-su-pham-quay-xe-cho-sinh-vien-ve-que-don-tet-den-37-ngay-20261230172238939.htm",
+      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "SV Trường ĐH Nguyễn Tất Thành giành Quán quân toàn quốc Sinh viên Kinh doanh số 2026",
-      "titleEn": "SV Trường ĐH Nguyễn Tất Thành giành Quán quân toàn quốc Sinh viên Kinh doanh số 2026",
-      "summary": "Đội LOGITOP của Trường ĐH Nguyễn Tất Thành (NTTU) đã đăng quang Quán quân cuộc thi Sinh viên Kinh doanh số 2026, sân chơi có 631 đội thi đến từ 110 trường trên cả nước. Dự án biến",
-      "summaryEn": "Đội LOGITOP của Trường ĐH Nguyễn Tất Thành (NTTU) đã đăng quang Quán quân cuộc thi Sinh viên Kinh doanh số 2026, sân chơi có 631 đội thi đến từ 110 trường trên cả nước. Dự án biến",
-      "href": "https://thanhnien.vn/sv-truong-dh-nguyen-tat-thanh-gianh-quan-quan-toan-quoc-sinh-vien-kinh-doanh-so-2026-18526122922501424.htm",
+      "title": "Hơn 310 chuyên gia từ 6 quốc gia bàn về kinh tế số trong kỷ nguyên AI",
+      "titleEn": "Hơn 310 chuyên gia từ 6 quốc gia bàn về kinh tế số trong kỷ nguyên AI",
+      "summary": "Hơn 310 nhà khoa học, chuyên gia từ 6 quốc gia quy tụ tại Đà Nẵng, thảo luận xu hướng, cơ hội và thách thức của kinh tế số, đổi mới công nghệ tài chính trong kỷ nguyên trí tuệ",
+      "summaryEn": "Hơn 310 nhà khoa học, chuyên gia từ 6 quốc gia quy tụ tại Đà Nẵng, thảo luận xu hướng, cơ hội và thách thức của kinh tế số, đổi mới công nghệ tài chính trong kỷ nguyên trí tuệ",
+      "href": "https://thanhnien.vn/hon-310-chuyen-gia-tu-6-quoc-gia-ban-ve-kinh-te-so-trong-ky-nguyen-ai-1852612301612542.htm",
       "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
-      "titleEn": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
-      "summary": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
-      "summaryEn": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price",
-      "href": "http://go.ted.com/billmckibben",
-      "publishedAt": "2026-12-27"
     },
     {
       "id": "ext-ted-blog-3",
