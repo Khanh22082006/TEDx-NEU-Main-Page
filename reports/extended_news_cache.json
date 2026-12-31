@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2027-01-01T01:02:44+07:00",
+  "updatedAt": "2027-01-01T06:50:26+07:00",
   "items": [
+    {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "titleEn": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "summary": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
+      "summaryEn": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
+      "href": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Những đổi mới về giáo dục đáng chú ý năm 2027",
+      "titleEn": "Những đổi mới về giáo dục đáng chú ý năm 2027",
+      "summary": "(Dân trí) - Hàng loạt quy định mới về tuyển sinh đầu cấp, đại học, nghiên cứu khoa học... trong năm 2027, mở ra năm bản lề cho những chuyển dịch lớn của giáo dục Việt Nam",
+      "summaryEn": "(Dân trí) - Hàng loạt quy định mới về tuyển sinh đầu cấp, đại học, nghiên cứu khoa học... trong năm 2027, mở ra năm bản lề cho những chuyển dịch lớn của giáo dục Việt Nam",
+      "href": "https://dantri.com.vn/giao-duc/nhung-doi-moi-ve-giao-duc-dang-chu-y-nam-2027-20261231011705307.htm",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Phương thức tuyển sinh ĐH 2027: Những xu hướng đáng chú ý",
+      "titleEn": "Phương thức tuyển sinh ĐH 2027: Những xu hướng đáng chú ý",
+      "summary": "Đến sáng 1.1.2027, hàng loạt trường đại học trên cả nước đã công bố thông tin tuyển sinh dự kiến năm 2027 với nhiều điều chỉnh đáng chú ý về phương thức xét tuyển",
+      "summaryEn": "Đến sáng 1.1.2027, hàng loạt trường đại học trên cả nước đã công bố thông tin tuyển sinh dự kiến năm 2027 với nhiều điều chỉnh đáng chú ý về phương thức xét tuyển",
+      "href": "https://thanhnien.vn/phuong-thuc-tuyen-sinh-dh-2027-nhung-xu-huong-dang-chu-y-185261231225813974.htm",
+      "publishedAt": "2027-01-01"
+    },
     {
       "id": "ext-ted-talks-1",
       "sourceId": "ted-talks",
@@ -16,57 +67,6 @@
       "summary": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
       "summaryEn": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
       "href": "http://go.ted.com/kekepalmer",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "href": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
-      "titleEn": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
-      "summary": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
-      "summaryEn": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
-      "href": "https://dantri.com.vn/giao-duc/kiem-tra-ngay-nganh-suc-khoe-luat-su-pham-sau-dai-hoc-tren-ca-nuoc-20261231191243525.htm",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
-      "titleEn": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
-      "summary": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
-      "summaryEn": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
-      "href": "https://thanhnien.vn/tuyen-sinh-2027-them-mot-dai-hoc-cong-lap-khong-xet-hoc-ba-18526123121211048.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -87,6 +87,57 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-vnexpress-edu-2",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
+      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
+      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
+      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
+      "href": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
+      "titleEn": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
+      "summary": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
+      "summaryEn": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
+      "href": "https://dantri.com.vn/giao-duc/kiem-tra-ngay-nganh-suc-khoe-luat-su-pham-sau-dai-hoc-tren-ca-nuoc-20261231191243525.htm",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
+      "titleEn": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
+      "summary": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
+      "summaryEn": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-them-mot-dai-hoc-cong-lap-khong-xet-hoc-ba-18526123121211048.htm",
+      "publishedAt": "2026-12-31"
+    },
+    {
       "id": "ext-ted-talks-2",
       "sourceId": "ted-talks",
       "kind": "extended",
@@ -102,57 +153,6 @@
       "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
       "href": "http://go.ted.com/alexrosenthal26",
       "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ext-vnexpress-edu-2",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
-      "titleEn": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
-      "summary": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
-      "summaryEn": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
-      "href": "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
-      "titleEn": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
-      "summary": "(Dân trí) - Năm 2027 là năm thứ hai Trường Đại học Khoa học Xã hội và Nhân văn ở TPHCM tuyển sinh theo phương thức kết hợp và xét tuyển theo 3 nhóm thí sinh",
-      "summaryEn": "(Dân trí) - Năm 2027 là năm thứ hai Trường Đại học Khoa học Xã hội và Nhân văn ở TPHCM tuyển sinh theo phương thức kết hợp và xét tuyển theo 3 nhóm thí sinh",
-      "href": "https://dantri.com.vn/giao-duc/truong-dh-khxhnv-tphcm-tuyen-hon-4400-chi-tieu-2-phuong-thuc-xet-tuyen-20261231191604847.htm",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
-      "titleEn": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
-      "summary": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp",
-      "summaryEn": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp",
-      "href": "https://thanhnien.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-khong-xet-hoc-ba-khong-cong-diem-185261231183258998.htm",
-      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,57 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-vnexpress-edu-3",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "title": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
+      "titleEn": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
+      "summary": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
+      "summaryEn": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
+      "href": "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
+      "titleEn": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
+      "summary": "(Dân trí) - Năm 2027 là năm thứ hai Trường Đại học Khoa học Xã hội và Nhân văn ở TPHCM tuyển sinh theo phương thức kết hợp và xét tuyển theo 3 nhóm thí sinh",
+      "summaryEn": "(Dân trí) - Năm 2027 là năm thứ hai Trường Đại học Khoa học Xã hội và Nhân văn ở TPHCM tuyển sinh theo phương thức kết hợp và xét tuyển theo 3 nhóm thí sinh",
+      "href": "https://dantri.com.vn/giao-duc/truong-dh-khxhnv-tphcm-tuyen-hon-4400-chi-tieu-2-phuong-thuc-xet-tuyen-20261231191604847.htm",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
+      "titleEn": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
+      "summary": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp",
+      "summaryEn": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-khong-xet-hoc-ba-khong-cong-diem-185261231183258998.htm",
+      "publishedAt": "2026-12-31"
+    },
+    {
       "id": "ext-ted-talks-3",
       "sourceId": "ted-talks",
       "kind": "extended",
@@ -187,57 +238,6 @@
       "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
       "href": "http://go.ted.com/milestaylor",
       "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "ext-vnexpress-edu-3",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "title": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
-      "titleEn": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
-      "summary": "Trường Đại học Giao thông vận tải (UTC) quy đổi chứng chỉ IELTS từ 5.0 sang điểm môn tiếng Anh cho thí sinh, sau một năm bỏ quy định này",
-      "summaryEn": "Trường Đại học Giao thông vận tải (UTC) quy đổi chứng chỉ IELTS từ 5.0 sang điểm môn tiếng Anh cho thí sinh, sau một năm bỏ quy định này",
-      "href": "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Thêm 2 trường đại học ở TPHCM công bố tuyển sinh 2027, mở nhiều ngành mới",
-      "titleEn": "Thêm 2 trường đại học ở TPHCM công bố tuyển sinh 2027, mở nhiều ngành mới",
-      "summary": "(Dân trí) - Thực hiện theo quy định mới của Bộ GD&ĐT, các trường đại học đều giới hạn phương thức xét tuyển, xét điểm thi tốt nghiệp THPT năm 2027 từ mức 15 điểm theo tổ hợp 3 môn",
-      "summaryEn": "(Dân trí) - Thực hiện theo quy định mới của Bộ GD&ĐT, các trường đại học đều giới hạn phương thức xét tuyển, xét điểm thi tốt nghiệp THPT năm 2027 từ mức 15 điểm theo tổ hợp 3 môn",
-      "href": "https://dantri.com.vn/giao-duc/them-2-truong-dai-hoc-o-tphcm-cong-bo-tuyen-sinh-2027-mo-nhieu-nganh-moi-20261231183959213.htm",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Robot diệt cỏ bằng laser của sinh viên Đà Nẵng",
-      "titleEn": "Robot diệt cỏ bằng laser của sinh viên Đà Nẵng",
-      "summary": "Robot diệt cỏ bằng tia laser và hệ thống AI chuyển tiếng nói thành ngôn ngữ ký hiệu 3D là hai sản phẩm công nghệ nổi bật do sinh viên Đà Nẵng phát triển, giành nhiều giải thưởng",
-      "summaryEn": "Robot diệt cỏ bằng tia laser và hệ thống AI chuyển tiếng nói thành ngôn ngữ ký hiệu 3D là hai sản phẩm công nghệ nổi bật do sinh viên Đà Nẵng phát triển, giành nhiều giải thưởng",
-      "href": "https://thanhnien.vn/robot-diet-co-bang-laser-cua-sinh-vien-da-nang-185261231175226485.htm",
-      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-ted-blog-3",

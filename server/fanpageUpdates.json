@@ -1,7 +1,7 @@
 {
   "source": "fanpage-auto-sync",
   "pageUrl": "https://www.facebook.com/tedxneu",
-  "updatedAt": "2027-01-01T01:03:10+07:00",
+  "updatedAt": "2027-01-01T06:50:53+07:00",
   "ticketStatus": {
     "phase": "awaiting-general",
     "tier": "general",
@@ -10,7 +10,7 @@
     "closesAt": "",
     "postUrl": "",
     "publishedAt": "",
-    "detectedAt": "2027-01-01T01:03:10+07:00"
+    "detectedAt": "2027-01-01T06:50:53+07:00"
   },
   "ticker": [
     {
@@ -25,26 +25,26 @@
       "live": true
     },
     {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "text": "TED TALKS || How I set myself free | Keke Palmer (re-release)",
-      "textEn": "TED TALKS || How I set myself free | Keke Palmer (re-release)",
-      "href": "http://go.ted.com/kekepalmer",
-      "publishedAt": "2026-12-31"
-    },
-    {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
       "tag": "VNEXPRESS",
       "tagEn": "VNEXPRESS",
-      "text": "VNEXPRESS || Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "textEn": "VNEXPRESS || Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "href": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
-      "publishedAt": "2026-12-31"
+      "text": "VNEXPRESS || Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "textEn": "VNEXPRESS || Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "href": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "text": "DÂN TRÍ || Những đổi mới về giáo dục đáng chú ý năm 2027",
+      "textEn": "DÂN TRÍ || Những đổi mới về giáo dục đáng chú ý năm 2027",
+      "href": "https://dantri.com.vn/giao-duc/nhung-doi-moi-ve-giao-duc-dang-chu-y-nam-2027-20261231011705307.htm",
+      "publishedAt": "2027-01-01"
     },
     {
       "id": "eco-eec-neu",
@@ -93,6 +93,60 @@
   "posts": [],
   "extendedPosts": [
     {
+      "id": "ext-vnexpress-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "vnexpress-edu",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "title": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "titleEn": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "summary": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
+      "summaryEn": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
+      "url": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "dantri-edu",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "title": "Những đổi mới về giáo dục đáng chú ý năm 2027",
+      "titleEn": "Những đổi mới về giáo dục đáng chú ý năm 2027",
+      "summary": "(Dân trí) - Hàng loạt quy định mới về tuyển sinh đầu cấp, đại học, nghiên cứu khoa học... trong năm 2027, mở ra năm bản lề cho những chuyển dịch lớn của giáo dục Việt Nam",
+      "summaryEn": "(Dân trí) - Hàng loạt quy định mới về tuyển sinh đầu cấp, đại học, nghiên cứu khoa học... trong năm 2027, mở ra năm bản lề cho những chuyển dịch lớn của giáo dục Việt Nam",
+      "url": "https://dantri.com.vn/giao-duc/nhung-doi-moi-ve-giao-duc-dang-chu-y-nam-2027-20261231011705307.htm",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "thanhnien-edu",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "title": "Phương thức tuyển sinh ĐH 2027: Những xu hướng đáng chú ý",
+      "titleEn": "Phương thức tuyển sinh ĐH 2027: Những xu hướng đáng chú ý",
+      "summary": "Đến sáng 1.1.2027, hàng loạt trường đại học trên cả nước đã công bố thông tin tuyển sinh dự kiến năm 2027 với nhiều điều chỉnh đáng chú ý về phương thức xét tuyển",
+      "summaryEn": "Đến sáng 1.1.2027, hàng loạt trường đại học trên cả nước đã công bố thông tin tuyển sinh dự kiến năm 2027 với nhiều điều chỉnh đáng chú ý về phương thức xét tuyển",
+      "url": "https://thanhnien.vn/phuong-thuc-tuyen-sinh-dh-2027-nhung-xu-huong-dang-chu-y-185261231225813974.htm",
+      "publishedAt": "2027-01-01"
+    },
+    {
       "id": "ext-ted-talks-1",
       "postId": "",
       "kind": "extended",
@@ -108,60 +162,6 @@
       "summary": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
       "summaryEn": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
       "url": "http://go.ted.com/kekepalmer",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "vnexpress-edu",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "url": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "dantri-edu",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "title": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
-      "titleEn": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
-      "summary": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
-      "summaryEn": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
-      "url": "https://dantri.com.vn/giao-duc/kiem-tra-ngay-nganh-suc-khoe-luat-su-pham-sau-dai-hoc-tren-ca-nuoc-20261231191243525.htm",
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "thanhnien-edu",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "title": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
-      "titleEn": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
-      "summary": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
-      "summaryEn": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
-      "url": "https://thanhnien.vn/tuyen-sinh-2027-them-mot-dai-hoc-cong-lap-khong-xet-hoc-ba-18526123121211048.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -183,22 +183,22 @@
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "ext-ted-talks-2",
+      "id": "ext-vnexpress-edu-2",
       "postId": "",
       "kind": "extended",
-      "sourceId": "ted-talks",
+      "sourceId": "vnexpress-edu",
       "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
       },
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
-      "titleEn": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
-      "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
-      "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
-      "url": "http://go.ted.com/alexrosenthal26",
-      "publishedAt": "2026-12-30"
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
+      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
+      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
+      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
+      "url": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
+      "publishedAt": "2026-12-31"
     }
   ],
   "ecosystemLinks": [
