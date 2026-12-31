@@ -1,7 +1,7 @@
 # Báo cáo Phân tích Chuyên sâu Fanpage TEDx NEU (Tiếng Việt)
 
 - **Nguồn dữ liệu**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Chỉ số trang tại thời điểm cào (`2026-12-30T14:37:54Z`)**: `15.039 người theo dõi · 967 người đang nói về điều này`
+- **Chỉ số trang tại thời điểm cào (`2026-12-31T02:54:47Z`)**: `15.041 người theo dõi · 839 người đang nói về điều này`
 - **Phạm vi thời gian công khai thu thập được**: `2023-04-20 19:59:55` → `2026-12-30 21:00:12` (`UTC+7`)
 - **Tổng số bài đưa vào thống kê**: **386** bài viết (từ 410 bài công khai thu thập từ `116` lô GraphQL, `0` trùng lặp; loại trừ `2` bài ngoại lệ tương tác đột biến)
 - **Phương thức & giới hạn truy cập**: Tổng hợp 386 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 361 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến. Mốc bắt đầu toàn trang từ 24/10/2022 (riêng Fanpage TEDx NEU từ 20/04/2023).
@@ -10,11 +10,11 @@
 | Chỉ số | Giá trị thực tế |
 |---|---:|
 | Tổng bài viết công khai (`24/10/2022 – 30/12/2026`) | **386** |
-| Tổng Reactions (Cảm xúc) | **77,062** |
+| Tổng Reactions (Cảm xúc) | **77,063** |
 | Tổng Comments (Bình luận) | **22,432** |
 | Tổng Shares (Chia sẻ) | **7,680** |
-| **Tổng tương tác (`Reactions + Comments + Shares`)** | **107,174** |
-| Tương tác trung bình / bài (`Avg`) | **277.65** |
+| **Tổng tương tác (`Reactions + Comments + Shares`)** | **107,175** |
+| Tương tác trung bình / bài (`Avg`) | **277.66** |
 | Tương tác trung vị / bài (`Median`) | **210.0** |
 | Tổng bài Video / Reels | **51** (`39` Video + `12` Reels) |
 | Tổng lượt xem Video (`video_view_count`) | **206,197** |
@@ -23,7 +23,7 @@
 ### Phân bổ theo Năm (2023 – 2026)
 | Năm | Số bài | Reactions | Bình luận | Chia sẻ | Tổng tương tác | TB / bài |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2022 | 25 | 19,352 | 1,662 | 1,392 | **22,406** | 896.24 |
+| 2022 | 25 | 19,353 | 1,662 | 1,392 | **22,407** | 896.28 |
 | 2023 | 70 | 14,827 | 4,423 | 1,675 | **20,925** | 298.93 |
 | 2024 | 110 | 17,339 | 5,446 | 1,717 | **24,502** | 222.75 |
 | 2025 | 94 | 15,117 | 6,284 | 1,784 | **23,185** | 246.65 |
@@ -33,20 +33,20 @@
 | Định dạng | Số bài | Tỷ trọng | Tổng tương tác | TB / bài | Ghi chú |
 |---|---:|---:|---:|---:|---|
 | Photo | 172 | 44.6% | 58,315 | 339.04 | Ảnh / Album / Văn bản |
-| Album | 161 | 41.7% | 32,615 | 202.58 | Ảnh / Album / Văn bản |
+| Album | 161 | 41.7% | 32,616 | 202.58 | Ảnh / Album / Văn bản |
 | Video | 39 | 10.1% | 13,441 | 344.64 | 175,909 video views |
 | Reel | 12 | 3.1% | 2,401 | 200.08 | 30,288 video views |
 | Text | 2 | 0.5% | 402 | 201.00 | Ảnh / Album / Văn bản |
 
 ### Phân bổ Cảm xúc (`reaction_breakdown`)
 - Yêu thích (`love`): **39,550** (51.3%)
-- Thích (`like`): **32,679** (42.4%)
+- Thích (`like`): **32,680** (42.4%)
 - Buồn (`sad`): **346** | Thương thương (`care`): **2,168** | Haha: **100** | Wow: **2,219** | Phẫn nộ (`angry`): **0**
 
 ## 2. Cột mốc Lịch sử Đáng chú ý
 | Giai đoạn lịch sử | Số bài | Tổng tương tác | TB / bài | Bài viết neo tiêu biểu |
 |---|---:|---:|---:|---|
-| **Năm 1 • 2022 (Hội Sinh viên NEU)** — Năm thứ nhất: Khởi phát mùa đầu tiên 'Dauntless – Ready to take off' | 25 | 22,406 | 896.24 | [`5605206646253497`](https://www.facebook.com/HoiSinhVienNeu/posts/pfbid037yk1DK7oHrGotKGZLRok2H4mxnQmndG829EwMDcfmtTxYExGY66irLZnR6Yso1rLl) (2022-11-06, 694 tương tác) |
+| **Năm 1 • 2022 (Hội Sinh viên NEU)** — Năm thứ nhất: Khởi phát mùa đầu tiên 'Dauntless – Ready to take off' | 25 | 22,407 | 896.28 | [`5605206646253497`](https://www.facebook.com/HoiSinhVienNeu/posts/pfbid037yk1DK7oHrGotKGZLRok2H4mxnQmndG829EwMDcfmtTxYExGY66irLZnR6Yso1rLl) (2022-11-06, 694 tương tác) |
 | **20/04/2023 – 09/05/2026** — Các năm trước: Xây dựng dấu ấn & cộng đồng (Năm 2 – Năm 4) | 280 | 69,046 | 246.59 | [`110300862043517`](https://www.facebook.com/tedxneu/posts/289914776692765:289914776692765) (2023-04-20, 249 tương tác) |
 | **10/05/2026** — Cột mốc đầu tiên mùa sự kiện 2026: Công bố chủ đề tuyển thành viên MetamorphiX | 2 | 492 | 246.00 | [`924660887274173`](https://www.facebook.com/tedxneu/posts/924660887274173:1507018887570878) (2026-05-10, 393 tương tác) |
 | **10/05/2026 – 25/06/2026** — Bộ nhận diện Tuyển thành viên: MetamorphiX (17 bài gồm ngày mở màn) | 17 | 2,956 | 173.88 | [`964130139993914`](https://www.facebook.com/tedxneu/posts/pfbid0ALNrneMuDHkz6dQ23ECb4vaMDQCBZMBqnZwDoHodRedqNzdH8nm4by7eqWZuU5CDl) (2026-06-25, 392 tương tác) |
@@ -69,17 +69,17 @@
 - **Lý do nổi bật**: Đạt 923 tương tác (486 cảm xúc, 291 bình luận, 146 chia sẻ) — bài viết định hình toàn bộ thế giới quan APORIA và Triển lãm "RẠN".
 
 ### 2. Creative Album: Ariadne Thread (TEDx NEU 2026) (`2026-08-29`)
-- **Phân loại**: Album sáng tạo • 26/7–nay | **ID**: `1019255874481340` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0nikefmDhBtTLZHCS4NmAJTW1mcXAkTuVrfqsXE2c6s9JGyQXJQMDBQb7oA6b7hgyl)
+- **Phân loại**: Album sáng tạo • 26/7–nay | **ID**: `1019255874481340` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid02r6EqHnaKDV2YV9R8DZmaV1FBrm8sfDLdEz65RS14hvMY6Kept75ZHZnpZ2uP3n9Yl)
 - **Chỉ số thực tế**: **596** tổng tương tác (`338` reactions, `211` bình luận, `47` chia sẻ)
 - **Lý do nổi bật**: Đạt 596 tương tác (338 cảm xúc, 211 bình luận), kết nối mạch kể chuyện thị giác dẫn lối vào mê cung nhận thức của APORIA.
 
 ### 3. [Card Reveal #1] THE EGO — Khởi đầu từ bản thể cá nhân (`2026-08-08`)
-- **Phân loại**: Chuỗi giải mã • Card Reveal #1 | **ID**: `1001242356282692` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid027jzdCMC5RCD7WHFazdhZb29mWB9nDLKZWn5XHGNboWssd16CRN3vzdmc3WU314Ekl)
+- **Phân loại**: Chuỗi giải mã • Card Reveal #1 | **ID**: `1001242356282692` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid04CMSHBZiZzS4Zx2exyvbpZEBokfHGFjFswfoVotQSM9Ynm3VVrbMtubvTPVCUUpYl)
 - **Chỉ số thực tế**: **479** tổng tương tác (`227` reactions, `209` bình luận, `43` chia sẻ)
 - **Lý do nổi bật**: Thu hút 479 tương tác (209 bình luận thảo luận sâu), mở màn bộ ba lá bài ý niệm THE EGO – THE RIFT – THE GRACE.
 
 ### 4. [TEDx Ideabox #4] Conflicting Opinions — Từ chia rẽ đến kết nối (`2026-09-09`)
-- **Phân loại**: Chuyên mục TEDx Ideabox #4 | **ID**: `1028633386876922` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid02Yp1yrfjTjJyrdgzseq1FZ6wRaYMoeMKSK8k57Ej4HwEVmzqTJHuKWBw9njQGPQ4Kl)
+- **Phân loại**: Chuyên mục TEDx Ideabox #4 | **ID**: `1028633386876922` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0VGNnwW76t5vmbTUxL52Ci2Tr5SL5WsgpbGtCB8msnADYePvQqShSUcovMsJjHQSul)
 - **Chỉ số thực tế**: **468** tổng tương tác (`364` reactions, `101` bình luận, `3` chia sẻ)
 - **Lý do nổi bật**: Ghi nhận 468 tương tác (364 cảm xúc, 101 bình luận), bóc tách góc nhìn đa chiều về xung đột quan điểm và sự thấu cảm.
 

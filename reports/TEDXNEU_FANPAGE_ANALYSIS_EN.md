@@ -1,7 +1,7 @@
 # TEDx NEU Facebook Fanpage Deep Analysis Report (English)
 
 - **Source**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Observed Page Metric at Scrape Time (`2026-12-30T14:37:54Z`)**: `15.039 người theo dõi · 967 người đang nói về điều này` (~`15,039` followers)
+- **Observed Page Metric at Scrape Time (`2026-12-31T02:54:47Z`)**: `15.041 người theo dõi · 839 người đang nói về điều này` (~`15,041` followers)
 - **Public Timeline Coverage (`UTC+7`)**: `2023-04-20 19:59:55` → `2026-12-30 21:00:12`
 - **Analyzed Posts**: **386** posts (out of 410 public posts across `116` GraphQL batches, `0` duplicates; excluded `2` disproportionate high-engagement outlier posts)
 - **Access Mechanism & Limitations**: Aggregated 386 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 361 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts. Dataset spans from Oct 24, 2022 (TEDx NEU page from Apr 20, 2023).
@@ -10,11 +10,11 @@
 | Metric | Exact Dataset Value |
 |---|---:|
 | Total Public Posts (`2022-10-24` to `2026-12-30`) | **386** |
-| Total Reactions | **77,062** |
+| Total Reactions | **77,063** |
 | Total Comments | **22,432** |
 | Total Shares | **7,680** |
-| **Total Engagement (`Reactions + Comments + Shares`)** | **107,174** |
-| Mean Engagement / Post (`Avg`) | **277.65** |
+| **Total Engagement (`Reactions + Comments + Shares`)** | **107,175** |
+| Mean Engagement / Post (`Avg`) | **277.66** |
 | Median Engagement / Post (`Median`) | **210.0** |
 | Total Video / Reel Posts | **51** (`39` Videos + `12` Reels) |
 | Total Video Views (`video_view_count`) | **206,197** |
@@ -23,7 +23,7 @@
 ### Breakdown by Year (2023 – 2026)
 | Year | Posts | Reactions | Comments | Shares | Total Engagement | Avg / Post |
 |---:|---:|---:|---:|---:|---:|---:|
-| 2022 | 25 | 19,352 | 1,662 | 1,392 | **22,406** | 896.24 |
+| 2022 | 25 | 19,353 | 1,662 | 1,392 | **22,407** | 896.28 |
 | 2023 | 70 | 14,827 | 4,423 | 1,675 | **20,925** | 298.93 |
 | 2024 | 110 | 17,339 | 5,446 | 1,717 | **24,502** | 222.75 |
 | 2025 | 94 | 15,117 | 6,284 | 1,784 | **23,185** | 246.65 |
@@ -33,20 +33,20 @@
 | Format | Posts | Share | Total Engagement | Avg / Post | Notes |
 |---|---:|---:|---:|---:|---|
 | Photo | 172 | 44.6% | 58,315 | 339.04 | Static / Multi-photo / Text |
-| Album | 161 | 41.7% | 32,615 | 202.58 | Static / Multi-photo / Text |
+| Album | 161 | 41.7% | 32,616 | 202.58 | Static / Multi-photo / Text |
 | Video | 39 | 10.1% | 13,441 | 344.64 | 175,909 video views |
 | Reel | 12 | 3.1% | 2,401 | 200.08 | 30,288 video views |
 | Text | 2 | 0.5% | 402 | 201.00 | Static / Multi-photo / Text |
 
 ### Reaction Breakdown
 - Love: **39,550** (51.3%)
-- Like: **32,679** (42.4%)
+- Like: **32,680** (42.4%)
 - Sad: **346** | Care: **2,168** | Haha: **100** | Wow: **2,219** | Angry: **0**
 
 ## 2. Key Historical Milestones
 | Historical Phase | Posts | Total Engagement | Avg / Post | Anchor Post |
 |---|---:|---:|---:|---|
-| **Season 1 • 2022 (HSV NEU)** — Season 1: Inaugural Edition 'Dauntless – Ready to take off' | 25 | 22,406 | 896.24 | [`5605206646253497`](https://www.facebook.com/HoiSinhVienNeu/posts/pfbid037yk1DK7oHrGotKGZLRok2H4mxnQmndG829EwMDcfmtTxYExGY66irLZnR6Yso1rLl) (2022-11-06, 694 eng.) |
+| **Season 1 • 2022 (HSV NEU)** — Season 1: Inaugural Edition 'Dauntless – Ready to take off' | 25 | 22,407 | 896.28 | [`5605206646253497`](https://www.facebook.com/HoiSinhVienNeu/posts/pfbid037yk1DK7oHrGotKGZLRok2H4mxnQmndG829EwMDcfmtTxYExGY66irLZnR6Yso1rLl) (2022-11-06, 694 eng.) |
 | **Apr 20, 2023 – May 09, 2026** — Prior Seasons: Brand Footprint & Community Building (Seasons 2–4) | 280 | 69,046 | 246.59 | [`110300862043517`](https://www.facebook.com/tedxneu/posts/289914776692765:289914776692765) (2023-04-20, 249 eng.) |
 | **May 10, 2026** — First 2026 Season Milestone: Recruitment Theme Reveal 'MetamorphiX' | 2 | 492 | 246.00 | [`924660887274173`](https://www.facebook.com/tedxneu/posts/924660887274173:1507018887570878) (2026-05-10, 393 eng.) |
 | **May 10 – Jun 25, 2026** — Recruitment Identity Phase: MetamorphiX (17 posts incl. kickoff) | 17 | 2,956 | 173.88 | [`964130139993914`](https://www.facebook.com/tedxneu/posts/pfbid0ALNrneMuDHkz6dQ23ECb4vaMDQCBZMBqnZwDoHodRedqNzdH8nm4by7eqWZuU5CDl) (2026-06-25, 392 eng.) |
@@ -69,17 +69,17 @@
 - **Why It Stands Out**: Ranked #1 in the official phase with 923 engagements (486 reactions, 291 comments, 146 shares), anchoring the visual and conceptual world of APORIA and "RẠN" Exhibition.
 
 ### 2. Creative Album: Ariadne Thread (TEDx NEU 2026) (`2026-08-29`)
-- **Category**: Creative Album • Official Phase | **ID**: `1019255874481340` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0nikefmDhBtTLZHCS4NmAJTW1mcXAkTuVrfqsXE2c6s9JGyQXJQMDBQb7oA6b7hgyl)
+- **Category**: Creative Album • Official Phase | **ID**: `1019255874481340` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid02r6EqHnaKDV2YV9R8DZmaV1FBrm8sfDLdEz65RS14hvMY6Kept75ZHZnpZ2uP3n9Yl)
 - **Verified Metrics**: **596** total engagement (`338` reactions, `211` comments, `47` shares)
 - **Why It Stands Out**: Reached 596 engagements (338 reactions, 211 comments), deepening APORIA visual storytelling through mythic thread symbolism.
 
 ### 3. [Card Reveal #1] THE EGO — Beginning from Self-Identity (`2026-08-08`)
-- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid027jzdCMC5RCD7WHFazdhZb29mWB9nDLKZWn5XHGNboWssd16CRN3vzdmc3WU314Ekl)
+- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid04CMSHBZiZzS4Zx2exyvbpZEBokfHGFjFswfoVotQSM9Ynm3VVrbMtubvTPVCUUpYl)
 - **Verified Metrics**: **479** total engagement (`227` reactions, `209` comments, `43` shares)
 - **Why It Stands Out**: Sparked 479 engagements (209 comments), opening the conceptual trilogy THE EGO – THE RIFT – THE GRACE.
 
 ### 4. [TEDx Ideabox #4] Conflicting Opinions — From Rift to Connection (`2026-09-09`)
-- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid02Yp1yrfjTjJyrdgzseq1FZ6wRaYMoeMKSK8k57Ej4HwEVmzqTJHuKWBw9njQGPQ4Kl)
+- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0VGNnwW76t5vmbTUxL52Ci2Tr5SL5WsgpbGtCB8msnADYePvQqShSUcovMsJjHQSul)
 - **Verified Metrics**: **468** total engagement (`364` reactions, `101` comments, `3` shares)
 - **Why It Stands Out**: Generated 468 engagements (364 reactions, 101 comments), unpacking contrasting viewpoints and empathy.
 

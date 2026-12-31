@@ -3,9 +3,9 @@
     "pageUrl": "https://www.facebook.com/tedxneu",
     "pageId": "100091908103987",
     "pageName": "TEDx NEU",
-    "followersText": "15.039 người theo dõi · 967 người đang nói về điều này",
-    "followersCount": 15039,
-    "scrapedAtUtc": "2026-12-30T14:37:54Z",
+    "followersText": "15.041 người theo dõi · 839 người đang nói về điều này",
+    "followersCount": 15041,
+    "scrapedAtUtc": "2026-12-31T02:54:47Z",
     "dateRange": {
       "earliestDate": "2022-10-24",
       "latestDate": "2026-12-30",
@@ -27,18 +27,18 @@
   },
   "overviewStats": {
     "totalPosts": 386,
-    "totalReactions": 77062,
+    "totalReactions": 77063,
     "totalComments": 22432,
     "totalShares": 7680,
-    "totalEngagement": 107174,
-    "avgEngagementPerPost": 277.65,
+    "totalEngagement": 107175,
+    "avgEngagementPerPost": 277.66,
     "medianEngagement": 210.0,
     "videoPostCount": 51,
     "totalVideoViews": 206197,
     "totalPlayCount": 568097,
     "reactionBreakdown": {
       "love": 39550,
-      "like": 32679,
+      "like": 32680,
       "wow": 2219,
       "care": 2168,
       "sad": 346,
@@ -48,11 +48,11 @@
       {
         "year": 2022,
         "posts": 25,
-        "reactions": 19352,
+        "reactions": 19353,
         "comments": 1662,
         "shares": 1392,
-        "engagement": 22406,
-        "avgEngagement": 896.24
+        "engagement": 22407,
+        "avgEngagement": 896.28
       },
       {
         "year": 2023,
@@ -103,11 +103,11 @@
           "en": "2022"
         },
         "posts": 25,
-        "reactions": 19352,
+        "reactions": 19353,
         "comments": 1662,
         "shares": 1392,
-        "engagement": 22406,
-        "avgEngagement": 896.24
+        "engagement": 22407,
+        "avgEngagement": 896.28
       },
       {
         "seasonNumber": 2,
@@ -258,7 +258,7 @@
         "mediaType": "Album",
         "posts": 161,
         "sharePct": 41.7,
-        "engagement": 32615,
+        "engagement": 32616,
         "avgEngagement": 202.58,
         "videoViews": null
       },
@@ -431,18 +431,18 @@
       },
       "overviewStats": {
         "totalPosts": 386,
-        "totalReactions": 77062,
+        "totalReactions": 77063,
         "totalComments": 22432,
         "totalShares": 7680,
-        "totalEngagement": 107174,
-        "avgEngagementPerPost": 277.65,
+        "totalEngagement": 107175,
+        "avgEngagementPerPost": 277.66,
         "medianEngagement": 210.0,
         "videoPostCount": 51,
         "totalVideoViews": 206197,
         "totalPlayCount": 568097,
         "reactionBreakdown": {
           "love": 39550,
-          "like": 32679,
+          "like": 32680,
           "wow": 2219,
           "care": 2168,
           "sad": 346,
@@ -452,11 +452,11 @@
           {
             "year": 2022,
             "posts": 25,
-            "reactions": 19352,
+            "reactions": 19353,
             "comments": 1662,
             "shares": 1392,
-            "engagement": 22406,
-            "avgEngagement": 896.24
+            "engagement": 22407,
+            "avgEngagement": 896.28
           },
           {
             "year": 2023,
@@ -507,11 +507,11 @@
               "en": "2022"
             },
             "posts": 25,
-            "reactions": 19352,
+            "reactions": 19353,
             "comments": 1662,
             "shares": 1392,
-            "engagement": 22406,
-            "avgEngagement": 896.24
+            "engagement": 22407,
+            "avgEngagement": 896.28
           },
           {
             "seasonNumber": 2,
@@ -662,7 +662,7 @@
             "mediaType": "Album",
             "posts": 161,
             "sharePct": 41.7,
-            "engagement": 32615,
+            "engagement": 32616,
             "avgEngagement": 202.58,
             "videoViews": null
           },
@@ -836,7 +836,7 @@
       "deltaFromNormalized": {
         "posts": 19,
         "engagement": 8704,
-        "avgEngagementPerPost": 8.47,
+        "avgEngagementPerPost": 8.46,
         "medianEngagement": -8.0,
         "reactions": 8140,
         "comments": 324,
@@ -849,10 +849,10 @@
       },
       "overviewStats": {
         "totalPosts": 405,
-        "totalReactions": 85202,
+        "totalReactions": 85203,
         "totalComments": 22756,
         "totalShares": 7920,
-        "totalEngagement": 115878,
+        "totalEngagement": 115879,
         "avgEngagementPerPost": 286.12,
         "medianEngagement": 202.0,
         "videoPostCount": 51,
@@ -860,7 +860,7 @@
         "totalPlayCount": 568097,
         "reactionBreakdown": {
           "love": 40546,
-          "like": 36201,
+          "like": 36202,
           "sad": 2413,
           "wow": 2257,
           "care": 2256,
@@ -871,11 +871,11 @@
           {
             "year": 2022,
             "posts": 25,
-            "reactions": 19352,
+            "reactions": 19353,
             "comments": 1662,
             "shares": 1392,
-            "engagement": 22406,
-            "avgEngagement": 896.24
+            "engagement": 22407,
+            "avgEngagement": 896.28
           },
           {
             "year": 2023,
@@ -926,11 +926,11 @@
               "en": "2022"
             },
             "posts": 25,
-            "reactions": 19352,
+            "reactions": 19353,
             "comments": 1662,
             "shares": 1392,
-            "engagement": 22406,
-            "avgEngagement": 896.24
+            "engagement": 22407,
+            "avgEngagement": 896.28
           },
           {
             "seasonNumber": 2,
@@ -1081,8 +1081,8 @@
             "mediaType": "Album",
             "posts": 162,
             "sharePct": 40.0,
-            "engagement": 32655,
-            "avgEngagement": 201.57,
+            "engagement": 32656,
+            "avgEngagement": 201.58,
             "videoViews": null
           },
           {
@@ -1253,11 +1253,11 @@
       },
       "stats": {
         "posts": 25,
-        "reactions": 19352,
+        "reactions": 19353,
         "comments": 1662,
         "shares": 1392,
-        "engagement": 22406,
-        "avgEngagement": 896.24
+        "engagement": 22407,
+        "avgEngagement": 896.28
       },
       "anchorPost": {
         "postId": "5605206646253497",
@@ -1466,7 +1466,7 @@
       "date": "2026-08-29",
       "mediaType": "Album",
       "spotlight": false,
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid0nikefmDhBtTLZHCS4NmAJTW1mcXAkTuVrfqsXE2c6s9JGyQXJQMDBQb7oA6b7hgyl",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid02r6EqHnaKDV2YV9R8DZmaV1FBrm8sfDLdEz65RS14hvMY6Kept75ZHZnpZ2uP3n9Yl",
       "category": {
         "vi": "Album sáng tạo • 26/7–nay",
         "en": "Creative Album • Official Phase"
@@ -1498,7 +1498,7 @@
       "date": "2026-08-08",
       "mediaType": "Photo",
       "spotlight": false,
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid027jzdCMC5RCD7WHFazdhZb29mWB9nDLKZWn5XHGNboWssd16CRN3vzdmc3WU314Ekl",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid04CMSHBZiZzS4Zx2exyvbpZEBokfHGFjFswfoVotQSM9Ynm3VVrbMtubvTPVCUUpYl",
       "category": {
         "vi": "Chuỗi giải mã • Card Reveal #1",
         "en": "Editorial Series • Card Reveal #1"
@@ -1530,7 +1530,7 @@
       "date": "2026-09-09",
       "mediaType": "Photo",
       "spotlight": false,
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid02Yp1yrfjTjJyrdgzseq1FZ6wRaYMoeMKSK8k57Ej4HwEVmzqTJHuKWBw9njQGPQ4Kl",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid0VGNnwW76t5vmbTUxL52Ci2Tr5SL5WsgpbGtCB8msnADYePvQqShSUcovMsJjHQSul",
       "category": {
         "vi": "Chuyên mục TEDx Ideabox #4",
         "en": "Editorial • TEDx Ideabox #4"
