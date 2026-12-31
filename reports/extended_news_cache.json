@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:57:33+07:00",
+  "updatedAt": "2026-12-31T17:25:19+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "ĐH Y khoa Phạm Ngọc Thạch lần đầu xét tuyển bằng tiếng Trung",
-      "titleEn": "ĐH Y khoa Phạm Ngọc Thạch lần đầu xét tuyển bằng tiếng Trung",
-      "summary": "Trường Đại học Y khoa Phạm Ngọc Thạch thêm tổ hợp D25 (Toán, Hóa, Tiếng Trung), D35 (Toán, Sinh, Tiếng Trung) để tuyển sinh đầu vào, thuộc diện hiếm trong cả nước",
-      "summaryEn": "Trường Đại học Y khoa Phạm Ngọc Thạch thêm tổ hợp D25 (Toán, Hóa, Tiếng Trung), D35 (Toán, Sinh, Tiếng Trung) để tuyển sinh đầu vào, thuộc diện hiếm trong cả nước",
-      "href": "https://vnexpress.net/chi-tieu-ma-nganh-phuong-thuc-va-to-hop-xet-tuyen-dai-hoc-y-khoa-pham-ngoc-thach-2027-chi-tiet-nhat-5162027.html",
+      "title": "Đại học Công thương TP HCM công bố 4 phương thức xét tuyển",
+      "titleEn": "Đại học Công thương TP HCM công bố 4 phương thức xét tuyển",
+      "summary": "Năm 2027, Trường Đại học Công thương TP HCM dùng 4 phương thức tuyển sinh, bỏ điểm đánh giá năng lực chuyên biệt do Đại học Sư phạm TP HCM tổ chức",
+      "summaryEn": "Năm 2027, Trường Đại học Công thương TP HCM dùng 4 phương thức tuyển sinh, bỏ điểm đánh giá năng lực chuyên biệt do Đại học Sư phạm TP HCM tổ chức",
+      "href": "https://vnexpress.net/ma-nganh-phuong-thuc-to-hop-xet-tuyen-dai-hoc-cong-thuong-tp-hcm-2027-chi-tiet-nhat-5162341.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Trường ĐH Kinh tế - Luật: IELTS từ 6.0 được quy đổi thành 10 điểm tiếng Anh",
+      "titleEn": "Trường ĐH Kinh tế - Luật: IELTS từ 6.0 được quy đổi thành 10 điểm tiếng Anh",
+      "summary": "(Dân trí) - Năm 2027, Trường Đại học Kinh tế - Luật tuyển 3.530 sinh viên với 2 phương thức. Đáng chú ý, chứng chỉ IELTS 6.0 trở lên được quy đổi thành 10 điểm môn tiếng Anh, thay",
+      "summaryEn": "(Dân trí) - Năm 2027, Trường Đại học Kinh tế - Luật tuyển 3.530 sinh viên với 2 phương thức. Đáng chú ý, chứng chỉ IELTS 6.0 trở lên được quy đổi thành 10 điểm môn tiếng Anh, thay",
+      "href": "https://dantri.com.vn/giao-duc/truong-dh-kinh-te-luat-ielts-tu-60-duoc-quy-doi-thanh-10-diem-tieng-anh-20261231161543024.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Tuyển sinh 2027: Trường đại học Ngoại thương không cộng điểm chứng chỉ IELTS",
-      "titleEn": "Tuyển sinh 2027: Trường đại học Ngoại thương không cộng điểm chứng chỉ IELTS",
-      "summary": "Năm 2027, Trường đại học Ngoại thương tuyển 4.480 chỉ tiêu cho 30 ngành với 53 chương trình đào tạo. Trường không cộng điểm cho chứng chỉ IELTS, đặt ngưỡng SAT tối thiểu 1.400",
-      "summaryEn": "Năm 2027, Trường đại học Ngoại thương tuyển 4.480 chỉ tiêu cho 30 ngành với 53 chương trình đào tạo. Trường không cộng điểm cho chứng chỉ IELTS, đặt ngưỡng SAT tối thiểu 1.400",
-      "href": "https://thanhnien.vn/tuyen-sinh-2027-truong-dai-hoc-ngoai-thuong-khong-cong-diem-chung-chi-ielts-185261231002255704.htm",
+      "title": "Nữ hiệu trưởng ở TP.HCM bật khóc ở một hội thảo, vì sao?",
+      "titleEn": "Nữ hiệu trưởng ở TP.HCM bật khóc ở một hội thảo, vì sao?",
+      "summary": "Nhắc tới giáo dục hòa nhập, nữ hiệu trưởng trường mầm non ở TP.HCM bật khóc ở một hội thảo khoa học, vừa diễn ra tại Trường ĐH Sài Gòn",
+      "summaryEn": "Nhắc tới giáo dục hòa nhập, nữ hiệu trưởng trường mầm non ở TP.HCM bật khóc ở một hội thảo khoa học, vừa diễn ra tại Trường ĐH Sài Gòn",
+      "href": "https://thanhnien.vn/nu-hieu-truong-o-tphcm-bat-khoc-o-mot-hoi-thao-vi-sao-18526123112542107.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -50,23 +67,6 @@
       "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
       "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
       "href": "http://go.ted.com/alexrosenthal26",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Đại học Ngoại thương không cộng điểm IELTS",
-      "titleEn": "Đại học Ngoại thương không cộng điểm IELTS",
-      "summary": "(Dân trí) - Trường Đại học Ngoại thương dự kiến tuyển 4.480 chỉ tiêu đại học chính quy năm 2027, giảm 70 chỉ tiêu so với năm trước",
-      "summaryEn": "(Dân trí) - Trường Đại học Ngoại thương dự kiến tuyển 4.480 chỉ tiêu đại học chính quy năm 2027, giảm 70 chỉ tiêu so với năm trước",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-ngoai-thuong-khong-cong-diem-ielts-20261230153451587.htm",
       "publishedAt": "2026-12-30"
     },
     {
@@ -96,12 +96,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Ngoại thương nâng sàn SAT, tăng điểm quy đổi IELTS",
-      "titleEn": "Đại học Ngoại thương nâng sàn SAT, tăng điểm quy đổi IELTS",
-      "summary": "Trường Đại học Ngoại thương tăng điểm sàn SAT lên 1400; quy đổi IELTS từ 6.5 thành 8,75 điểm Tiếng Anh thi tốt nghiệp, tăng 0,25 so với năm ngoái",
-      "summaryEn": "Trường Đại học Ngoại thương tăng điểm sàn SAT lên 1400; quy đổi IELTS từ 6.5 thành 8,75 điểm Tiếng Anh thi tốt nghiệp, tăng 0,25 so với năm ngoái",
-      "href": "https://vnexpress.net/phuong-thuc-tuyen-sinh-xet-diem-sat-va-ielts-cua-dai-hoc-ngoai-thuong-2027-chi-tiet-5162003.html",
-      "publishedAt": "2026-12-30"
+      "title": "Đại học Y Dược TP HCM giảm điểm cộng IELTS, SAT",
+      "titleEn": "Đại học Y Dược TP HCM giảm điểm cộng IELTS, SAT",
+      "summary": "Đại học Y Dược TP HCM cộng tối đa 0,5 cho thí sinh có chứng chỉ IELTS, TOEFL hoặc SAT, giảm một so với năm ngoái, tiến tới bỏ điểm cộng vào năm 2028",
+      "summaryEn": "Đại học Y Dược TP HCM cộng tối đa 0,5 cho thí sinh có chứng chỉ IELTS, TOEFL hoặc SAT, giảm một so với năm ngoái, tiến tới bỏ điểm cộng vào năm 2028",
+      "href": "https://vnexpress.net/dai-hoc-y-duoc-tp-hcm-giam-diem-cong-ielts-sat-5162297.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Đại học Công nghệ Kỹ thuật TPHCM đưa ra 3 cách tính điểm xét tuyển năm 2027",
+      "titleEn": "Đại học Công nghệ Kỹ thuật TPHCM đưa ra 3 cách tính điểm xét tuyển năm 2027",
+      "summary": "(Dân trí) - Trong 3 cách tính điểm ở phương thức tuyển sinh kết hợp năm 2027, nhà trường lấy mức điểm học lực cao nhất trong các công thức và tổ hợp xét tuyển để tính điểm xét",
+      "summaryEn": "(Dân trí) - Trong 3 cách tính điểm ở phương thức tuyển sinh kết hợp năm 2027, nhà trường lấy mức điểm học lực cao nhất trong các công thức và tổ hợp xét tuyển để tính điểm xét",
+      "href": "https://dantri.com.vn/giao-duc/dai-hoc-cong-nghe-ky-thuat-tphcm-dua-ra-3-cach-tinh-diem-xet-tuyen-nam-2027-20261231155424300.htm",
+      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-thanhnien-edu-2",
@@ -113,11 +130,11 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Giảng đường ngay tại 'hiện trường'",
-      "titleEn": "Giảng đường ngay tại 'hiện trường'",
-      "summary": "Trong hai năm trở lại đây, Báo Thanh Niên đã tham gia cùng các trường ĐH đào tạo nhiều học phần có tính 'thực chiến' ngay tại tòa soạn nhằm giúp hàng trăm sinh viên ngành truyền",
-      "summaryEn": "Trong hai năm trở lại đây, Báo Thanh Niên đã tham gia cùng các trường ĐH đào tạo nhiều học phần có tính 'thực chiến' ngay tại tòa soạn nhằm giúp hàng trăm sinh viên ngành truyền",
-      "href": "https://thanhnien.vn/giang-duong-ngay-tai-hien-truong-185261230182420055.htm",
+      "title": "UEH: Từ kết quả 2026 tạo nền tảng trở thành ĐH Top 150 châu Á năm 2030",
+      "titleEn": "UEH: Từ kết quả 2026 tạo nền tảng trở thành ĐH Top 150 châu Á năm 2030",
+      "summary": "Năm 2026, Đại học Kinh tế TP.HCM (UEH) có 93 chương trình đạt chuẩn kiểm định quốc tế, hơn một nửa tân sinh viên chính quy học chương trình bằng tiếng Anh, 1.000 chuyên gia thực",
+      "summaryEn": "Năm 2026, Đại học Kinh tế TP.HCM (UEH) có 93 chương trình đạt chuẩn kiểm định quốc tế, hơn một nửa tân sinh viên chính quy học chương trình bằng tiếng Anh, 1.000 chuyên gia thực",
+      "href": "https://thanhnien.vn/ueh-tu-ket-qua-2026-tao-nen-tang-tro-thanh-dh-top-150-chau-a-nam-2030-185261231155327722.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -136,23 +153,6 @@
       "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
       "href": "http://go.ted.com/milestaylor",
       "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Gần 50 đại học công bố phương án tuyển sinh năm 2027",
-      "titleEn": "Gần 50 đại học công bố phương án tuyển sinh năm 2027",
-      "summary": "(Dân trí) - Đến ngày 30/12, hàng loạt trường đại học trên cả nước đã công bố phương án tuyển sinh dự kiến năm 2027",
-      "summaryEn": "(Dân trí) - Đến ngày 30/12, hàng loạt trường đại học trên cả nước đã công bố phương án tuyển sinh dự kiến năm 2027",
-      "href": "https://dantri.com.vn/giao-duc/gan-50-dai-hoc-cong-bo-phuong-an-tuyen-sinh-nam-2027-20261230211845762.htm",
-      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-ted-blog-2",
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Tiến sĩ không dạy, trường vẫn 'trả lương' 240 triệu đồng",
-      "titleEn": "Tiến sĩ không dạy, trường vẫn 'trả lương' 240 triệu đồng",
-      "summary": "Một tiến sĩ đứng tên giảng dạy và nhận thù lao khoảng 240 triệu đồng nhưng thực tế công việc do giảng viên khác của Trường Đại học Đồng Nai đảm nhận",
-      "summaryEn": "Một tiến sĩ đứng tên giảng dạy và nhận thù lao khoảng 240 triệu đồng nhưng thực tế công việc do giảng viên khác của Trường Đại học Đồng Nai đảm nhận",
-      "href": "https://vnexpress.net/thuc-hu-thong-tin-tien-si-dai-hoc-dong-nai-khong-di-day-van-nhan-luong-thang-20-trieu-dong-5161924.html",
-      "publishedAt": "2026-12-30"
+      "title": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
+      "titleEn": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
+      "summary": "Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội (UET) bỏ xét tổ hợp A02 (Toán, Lý, Sinh), giảm 330 chỉ tiêu trong năm 2027",
+      "summaryEn": "Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội (UET) bỏ xét tổ hợp A02 (Toán, Lý, Sinh), giảm 330 chỉ tiêu trong năm 2027",
+      "href": "https://vnexpress.net/chi-tieu-hoc-phi-truong-dai-hoc-cong-nghe-uet-nam-2027-chi-tiet-nhat-5162124.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Đại học Y Dược TPHCM công bố 2 phương thức tuyển sinh năm 2027",
+      "titleEn": "Đại học Y Dược TPHCM công bố 2 phương thức tuyển sinh năm 2027",
+      "summary": "(Dân trí) - Trường Đại học Y Dược TPHCM vừa công bố phương án tuyển sinh đại học chính quy năm 2027 với hai phương thức gồm xét kết quả thi tốt nghiệp THPT năm 2027 và xét tuyển",
+      "summaryEn": "(Dân trí) - Trường Đại học Y Dược TPHCM vừa công bố phương án tuyển sinh đại học chính quy năm 2027 với hai phương thức gồm xét kết quả thi tốt nghiệp THPT năm 2027 và xét tuyển",
+      "href": "https://dantri.com.vn/giao-duc/dai-hoc-y-duoc-tphcm-cong-bo-2-phuong-thuc-tuyen-sinh-nam-2027-20261231151333282.htm",
+      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-thanhnien-edu-3",
@@ -198,12 +215,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Từ nữ sinh học rất bình thường đến thủ khoa ĐH Dược: Rực rỡ theo cách của riêng mình",
-      "titleEn": "Từ nữ sinh học rất bình thường đến thủ khoa ĐH Dược: Rực rỡ theo cách của riêng mình",
-      "summary": "'Nếu cả đời không rực rỡ thì sao? Em nghĩ rằng cũng chẳng sao cả', đó là chia chia sẻ của tân nữ sinh viên là thủ khoa Trường ĐH Dược Hà Nội, ngôi trường 124 năm truyền thống",
-      "summaryEn": "'Nếu cả đời không rực rỡ thì sao? Em nghĩ rằng cũng chẳng sao cả', đó là chia chia sẻ của tân nữ sinh viên là thủ khoa Trường ĐH Dược Hà Nội, ngôi trường 124 năm truyền thống",
-      "href": "https://thanhnien.vn/tu-nu-sinh-hoc-rat-binh-thuong-den-thu-khoa-dh-duoc-ruc-ro-theo-cach-cua-rieng-minh-185261230210050064.htm",
-      "publishedAt": "2026-12-30"
+      "title": "Tuyển sinh ĐH 2027: Trường ĐH Công nghệ thông tin cộng tối đa 1,66/100 điểm",
+      "titleEn": "Tuyển sinh ĐH 2027: Trường ĐH Công nghệ thông tin cộng tối đa 1,66/100 điểm",
+      "summary": "Sáng 31.12, Trường ĐH Công nghệ thông tin (ĐH Quốc gia TP.HCM) công bố thông tin tuyển sinh đại học chính quy năm 2027. Trong đó, trường chủ yếu sử dụng 2 phương thức, gồm tuyển",
+      "summaryEn": "Sáng 31.12, Trường ĐH Công nghệ thông tin (ĐH Quốc gia TP.HCM) công bố thông tin tuyển sinh đại học chính quy năm 2027. Trong đó, trường chủ yếu sử dụng 2 phương thức, gồm tuyển",
+      "href": "https://thanhnien.vn/tuyen-sinh-dh-2027-truong-dh-cong-nghe-thong-tin-cong-toi-da-166-100-diem-18526123110454912.htm",
+      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-ted-talks-3",
@@ -221,23 +238,6 @@
       "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
       "href": "http://go.ted.com/sandramatz",
       "publishedAt": "2026-12-28"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Trường Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu, tăng học phí",
-      "titleEn": "Trường Đại học Khoa học Xã hội và Nhân văn giảm chỉ tiêu, tăng học phí",
-      "summary": "(Dân trí) - Trường Đại học Khoa học Xã hội và Nhân văn dự kiến tuyển 2.450 sinh viên chính quy năm 2027, giảm 200 chỉ tiêu so với năm trước. Học phí dự kiến dao động 22-38 triệu",
-      "summaryEn": "(Dân trí) - Trường Đại học Khoa học Xã hội và Nhân văn dự kiến tuyển 2.450 sinh viên chính quy năm 2027, giảm 200 chỉ tiêu so với năm trước. Học phí dự kiến dao động 22-38 triệu",
-      "href": "https://dantri.com.vn/giao-duc/truong-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-giam-chi-tieu-tang-hoc-phi-20261230205356547.htm",
-      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-ted-blog-3",
