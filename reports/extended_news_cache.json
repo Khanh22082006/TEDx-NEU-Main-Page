@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-31T17:25:19+07:00",
+  "updatedAt": "2027-01-01T01:02:44+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "How I set myself free | Keke Palmer (re-release)",
+      "titleEn": "How I set myself free | Keke Palmer (re-release)",
+      "summary": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
+      "summaryEn": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
+      "href": "http://go.ted.com/kekepalmer",
+      "publishedAt": "2026-12-31"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -11,11 +28,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Công thương TP HCM công bố 4 phương thức xét tuyển",
-      "titleEn": "Đại học Công thương TP HCM công bố 4 phương thức xét tuyển",
-      "summary": "Năm 2027, Trường Đại học Công thương TP HCM dùng 4 phương thức tuyển sinh, bỏ điểm đánh giá năng lực chuyên biệt do Đại học Sư phạm TP HCM tổ chức",
-      "summaryEn": "Năm 2027, Trường Đại học Công thương TP HCM dùng 4 phương thức tuyển sinh, bỏ điểm đánh giá năng lực chuyên biệt do Đại học Sư phạm TP HCM tổ chức",
-      "href": "https://vnexpress.net/ma-nganh-phuong-thuc-to-hop-xet-tuyen-dai-hoc-cong-thuong-tp-hcm-2027-chi-tiet-nhat-5162341.html",
+      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
+      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
+      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
+      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
+      "href": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
       "publishedAt": "2026-12-31"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Trường ĐH Kinh tế - Luật: IELTS từ 6.0 được quy đổi thành 10 điểm tiếng Anh",
-      "titleEn": "Trường ĐH Kinh tế - Luật: IELTS từ 6.0 được quy đổi thành 10 điểm tiếng Anh",
-      "summary": "(Dân trí) - Năm 2027, Trường Đại học Kinh tế - Luật tuyển 3.530 sinh viên với 2 phương thức. Đáng chú ý, chứng chỉ IELTS 6.0 trở lên được quy đổi thành 10 điểm môn tiếng Anh, thay",
-      "summaryEn": "(Dân trí) - Năm 2027, Trường Đại học Kinh tế - Luật tuyển 3.530 sinh viên với 2 phương thức. Đáng chú ý, chứng chỉ IELTS 6.0 trở lên được quy đổi thành 10 điểm môn tiếng Anh, thay",
-      "href": "https://dantri.com.vn/giao-duc/truong-dh-kinh-te-luat-ielts-tu-60-duoc-quy-doi-thanh-10-diem-tieng-anh-20261231161543024.htm",
+      "title": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
+      "titleEn": "Kiểm tra ngay ngành sức khỏe, luật, sư phạm, sau đại học trên cả nước",
+      "summary": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
+      "summaryEn": "(Dân trí) - Bộ GD&ĐT yêu cầu các trường đại học tổng rà soát tất cả chương trình đào tạo, ưu tiên kiểm tra ngay lĩnh vực sức khỏe, pháp luật, đào tạo giáo viên và sau đại học",
+      "href": "https://dantri.com.vn/giao-duc/kiem-tra-ngay-nganh-suc-khoe-luat-su-pham-sau-dai-hoc-tren-ca-nuoc-20261231191243525.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Nữ hiệu trưởng ở TP.HCM bật khóc ở một hội thảo, vì sao?",
-      "titleEn": "Nữ hiệu trưởng ở TP.HCM bật khóc ở một hội thảo, vì sao?",
-      "summary": "Nhắc tới giáo dục hòa nhập, nữ hiệu trưởng trường mầm non ở TP.HCM bật khóc ở một hội thảo khoa học, vừa diễn ra tại Trường ĐH Sài Gòn",
-      "summaryEn": "Nhắc tới giáo dục hòa nhập, nữ hiệu trưởng trường mầm non ở TP.HCM bật khóc ở một hội thảo khoa học, vừa diễn ra tại Trường ĐH Sài Gòn",
-      "href": "https://thanhnien.vn/nu-hieu-truong-o-tphcm-bat-khoc-o-mot-hoi-thao-vi-sao-18526123112542107.htm",
+      "title": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
+      "titleEn": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
+      "summary": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
+      "summaryEn": "Năm 2027, Đại học Công nghiệp Hà Nội dự kiến xét 5 phương thức nhưng không có phương thức nào xét học bạ. Với việc Bộ GD-ĐT khống chế số lượng phương thức, ngày càng có nhiều",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-them-mot-dai-hoc-cong-lap-khong-xet-hoc-ba-18526123121211048.htm",
       "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
-      "titleEn": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
-      "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
-      "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
-      "href": "http://go.ted.com/alexrosenthal26",
-      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-ted-blog-1",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "titleEn": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
+      "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
+      "href": "http://go.ted.com/alexrosenthal26",
+      "publishedAt": "2026-12-30"
+    },
+    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -96,11 +113,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Y Dược TP HCM giảm điểm cộng IELTS, SAT",
-      "titleEn": "Đại học Y Dược TP HCM giảm điểm cộng IELTS, SAT",
-      "summary": "Đại học Y Dược TP HCM cộng tối đa 0,5 cho thí sinh có chứng chỉ IELTS, TOEFL hoặc SAT, giảm một so với năm ngoái, tiến tới bỏ điểm cộng vào năm 2028",
-      "summaryEn": "Đại học Y Dược TP HCM cộng tối đa 0,5 cho thí sinh có chứng chỉ IELTS, TOEFL hoặc SAT, giảm một so với năm ngoái, tiến tới bỏ điểm cộng vào năm 2028",
-      "href": "https://vnexpress.net/dai-hoc-y-duoc-tp-hcm-giam-diem-cong-ielts-sat-5162297.html",
+      "title": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
+      "titleEn": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
+      "summary": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
+      "summaryEn": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
+      "href": "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html",
       "publishedAt": "2026-12-31"
     },
     {
@@ -113,11 +130,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Đại học Công nghệ Kỹ thuật TPHCM đưa ra 3 cách tính điểm xét tuyển năm 2027",
-      "titleEn": "Đại học Công nghệ Kỹ thuật TPHCM đưa ra 3 cách tính điểm xét tuyển năm 2027",
-      "summary": "(Dân trí) - Trong 3 cách tính điểm ở phương thức tuyển sinh kết hợp năm 2027, nhà trường lấy mức điểm học lực cao nhất trong các công thức và tổ hợp xét tuyển để tính điểm xét",
-      "summaryEn": "(Dân trí) - Trong 3 cách tính điểm ở phương thức tuyển sinh kết hợp năm 2027, nhà trường lấy mức điểm học lực cao nhất trong các công thức và tổ hợp xét tuyển để tính điểm xét",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-cong-nghe-ky-thuat-tphcm-dua-ra-3-cach-tinh-diem-xet-tuyen-nam-2027-20261231155424300.htm",
+      "title": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
+      "titleEn": "Trường ĐH KHXH&NV TPHCM tuyển hơn 4.400 chỉ tiêu, 2 phương thức xét tuyển",
+      "summary": "(Dân trí) - Năm 2027 là năm thứ hai Trường Đại học Khoa học Xã hội và Nhân văn ở TPHCM tuyển sinh theo phương thức kết hợp và xét tuyển theo 3 nhóm thí sinh",
+      "summaryEn": "(Dân trí) - Năm 2027 là năm thứ hai Trường Đại học Khoa học Xã hội và Nhân văn ở TPHCM tuyển sinh theo phương thức kết hợp và xét tuyển theo 3 nhóm thí sinh",
+      "href": "https://dantri.com.vn/giao-duc/truong-dh-khxhnv-tphcm-tuyen-hon-4400-chi-tieu-2-phuong-thuc-xet-tuyen-20261231191604847.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "UEH: Từ kết quả 2026 tạo nền tảng trở thành ĐH Top 150 châu Á năm 2030",
-      "titleEn": "UEH: Từ kết quả 2026 tạo nền tảng trở thành ĐH Top 150 châu Á năm 2030",
-      "summary": "Năm 2026, Đại học Kinh tế TP.HCM (UEH) có 93 chương trình đạt chuẩn kiểm định quốc tế, hơn một nửa tân sinh viên chính quy học chương trình bằng tiếng Anh, 1.000 chuyên gia thực",
-      "summaryEn": "Năm 2026, Đại học Kinh tế TP.HCM (UEH) có 93 chương trình đạt chuẩn kiểm định quốc tế, hơn một nửa tân sinh viên chính quy học chương trình bằng tiếng Anh, 1.000 chuyên gia thực",
-      "href": "https://thanhnien.vn/ueh-tu-ket-qua-2026-tao-nen-tang-tro-thanh-dh-top-150-chau-a-nam-2030-185261231155327722.htm",
+      "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
+      "titleEn": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
+      "summary": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp",
+      "summaryEn": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-khong-xet-hoc-ba-khong-cong-diem-185261231183258998.htm",
       "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
-      "titleEn": "The rising cost of dissent in America | Miles Taylor (re-release)",
-      "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
-      "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
-      "href": "http://go.ted.com/milestaylor",
-      "publishedAt": "2026-12-29"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "titleEn": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
+      "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
+      "href": "http://go.ted.com/milestaylor",
+      "publishedAt": "2026-12-29"
+    },
+    {
       "id": "ext-vnexpress-edu-3",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -181,11 +198,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
-      "titleEn": "Trường Đại học Công nghệ giảm tổ hợp xét tuyển",
-      "summary": "Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội (UET) bỏ xét tổ hợp A02 (Toán, Lý, Sinh), giảm 330 chỉ tiêu trong năm 2027",
-      "summaryEn": "Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội (UET) bỏ xét tổ hợp A02 (Toán, Lý, Sinh), giảm 330 chỉ tiêu trong năm 2027",
-      "href": "https://vnexpress.net/chi-tieu-hoc-phi-truong-dai-hoc-cong-nghe-uet-nam-2027-chi-tiet-nhat-5162124.html",
+      "title": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
+      "titleEn": "Đại học Giao thông vận tải quy đổi IELTS trở lại sau một năm bỏ",
+      "summary": "Trường Đại học Giao thông vận tải (UTC) quy đổi chứng chỉ IELTS từ 5.0 sang điểm môn tiếng Anh cho thí sinh, sau một năm bỏ quy định này",
+      "summaryEn": "Trường Đại học Giao thông vận tải (UTC) quy đổi chứng chỉ IELTS từ 5.0 sang điểm môn tiếng Anh cho thí sinh, sau một năm bỏ quy định này",
+      "href": "https://vnexpress.net/dai-hoc-giao-thong-van-tai-quy-doi-ielts-tro-lai-sau-mot-nam-bo-5162445.html",
       "publishedAt": "2026-12-31"
     },
     {
@@ -198,11 +215,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Đại học Y Dược TPHCM công bố 2 phương thức tuyển sinh năm 2027",
-      "titleEn": "Đại học Y Dược TPHCM công bố 2 phương thức tuyển sinh năm 2027",
-      "summary": "(Dân trí) - Trường Đại học Y Dược TPHCM vừa công bố phương án tuyển sinh đại học chính quy năm 2027 với hai phương thức gồm xét kết quả thi tốt nghiệp THPT năm 2027 và xét tuyển",
-      "summaryEn": "(Dân trí) - Trường Đại học Y Dược TPHCM vừa công bố phương án tuyển sinh đại học chính quy năm 2027 với hai phương thức gồm xét kết quả thi tốt nghiệp THPT năm 2027 và xét tuyển",
-      "href": "https://dantri.com.vn/giao-duc/dai-hoc-y-duoc-tphcm-cong-bo-2-phuong-thuc-tuyen-sinh-nam-2027-20261231151333282.htm",
+      "title": "Thêm 2 trường đại học ở TPHCM công bố tuyển sinh 2027, mở nhiều ngành mới",
+      "titleEn": "Thêm 2 trường đại học ở TPHCM công bố tuyển sinh 2027, mở nhiều ngành mới",
+      "summary": "(Dân trí) - Thực hiện theo quy định mới của Bộ GD&ĐT, các trường đại học đều giới hạn phương thức xét tuyển, xét điểm thi tốt nghiệp THPT năm 2027 từ mức 15 điểm theo tổ hợp 3 môn",
+      "summaryEn": "(Dân trí) - Thực hiện theo quy định mới của Bộ GD&ĐT, các trường đại học đều giới hạn phương thức xét tuyển, xét điểm thi tốt nghiệp THPT năm 2027 từ mức 15 điểm theo tổ hợp 3 môn",
+      "href": "https://dantri.com.vn/giao-duc/them-2-truong-dai-hoc-o-tphcm-cong-bo-tuyen-sinh-2027-mo-nhieu-nganh-moi-20261231183959213.htm",
       "publishedAt": "2026-12-31"
     },
     {
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Tuyển sinh ĐH 2027: Trường ĐH Công nghệ thông tin cộng tối đa 1,66/100 điểm",
-      "titleEn": "Tuyển sinh ĐH 2027: Trường ĐH Công nghệ thông tin cộng tối đa 1,66/100 điểm",
-      "summary": "Sáng 31.12, Trường ĐH Công nghệ thông tin (ĐH Quốc gia TP.HCM) công bố thông tin tuyển sinh đại học chính quy năm 2027. Trong đó, trường chủ yếu sử dụng 2 phương thức, gồm tuyển",
-      "summaryEn": "Sáng 31.12, Trường ĐH Công nghệ thông tin (ĐH Quốc gia TP.HCM) công bố thông tin tuyển sinh đại học chính quy năm 2027. Trong đó, trường chủ yếu sử dụng 2 phương thức, gồm tuyển",
-      "href": "https://thanhnien.vn/tuyen-sinh-dh-2027-truong-dh-cong-nghe-thong-tin-cong-toi-da-166-100-diem-18526123110454912.htm",
+      "title": "Robot diệt cỏ bằng laser của sinh viên Đà Nẵng",
+      "titleEn": "Robot diệt cỏ bằng laser của sinh viên Đà Nẵng",
+      "summary": "Robot diệt cỏ bằng tia laser và hệ thống AI chuyển tiếng nói thành ngôn ngữ ký hiệu 3D là hai sản phẩm công nghệ nổi bật do sinh viên Đà Nẵng phát triển, giành nhiều giải thưởng",
+      "summaryEn": "Robot diệt cỏ bằng tia laser và hệ thống AI chuyển tiếng nói thành ngôn ngữ ký hiệu 3D là hai sản phẩm công nghệ nổi bật do sinh viên Đà Nẵng phát triển, giành nhiều giải thưởng",
+      "href": "https://thanhnien.vn/robot-diet-co-bang-laser-cua-sinh-vien-da-nang-185261231175226485.htm",
       "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "titleEn": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
-      "summaryEn": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist",
-      "href": "http://go.ted.com/sandramatz",
-      "publishedAt": "2026-12-28"
     },
     {
       "id": "ext-ted-blog-3",
