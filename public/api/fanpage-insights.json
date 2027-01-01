@@ -3,9 +3,9 @@
     "pageUrl": "https://www.facebook.com/tedxneu",
     "pageId": "100091908103987",
     "pageName": "TEDx NEU",
-    "followersText": "15.042 người theo dõi · 859 người đang nói về điều này",
-    "followersCount": 15042,
-    "scrapedAtUtc": "2026-12-31T14:48:27Z",
+    "followersText": "15.041 người theo dõi · 921 người đang nói về điều này",
+    "followersCount": 15041,
+    "scrapedAtUtc": "2027-01-01T02:58:47Z",
     "dateRange": {
       "earliestDate": "2022-10-24",
       "latestDate": "2026-12-31",
@@ -27,18 +27,18 @@
   },
   "overviewStats": {
     "totalPosts": 387,
-    "totalReactions": 77094,
+    "totalReactions": 77105,
     "totalComments": 22434,
-    "totalShares": 7681,
-    "totalEngagement": 107209,
-    "avgEngagementPerPost": 277.03,
+    "totalShares": 7682,
+    "totalEngagement": 107221,
+    "avgEngagementPerPost": 277.06,
     "medianEngagement": 210.0,
     "videoPostCount": 51,
     "totalVideoViews": 206197,
     "totalPlayCount": 568097,
     "reactionBreakdown": {
-      "love": 39570,
-      "like": 32691,
+      "love": 39580,
+      "like": 32692,
       "wow": 2219,
       "care": 2168,
       "sad": 346,
@@ -84,11 +84,11 @@
       {
         "year": 2026,
         "posts": 88,
-        "reactions": 10458,
+        "reactions": 10469,
         "comments": 4619,
-        "shares": 1113,
-        "engagement": 16190,
-        "avgEngagement": 183.98
+        "shares": 1114,
+        "engagement": 16202,
+        "avgEngagement": 184.11
       }
     ],
     "byEventYear": [
@@ -171,11 +171,11 @@
           "en": "05/26–Now"
         },
         "posts": 82,
-        "reactions": 10070,
+        "reactions": 10081,
         "comments": 4587,
-        "shares": 1099,
-        "engagement": 15756,
-        "avgEngagement": 192.15
+        "shares": 1100,
+        "engagement": 15768,
+        "avgEngagement": 192.29
       }
     ],
     "byPhase": [
@@ -238,11 +238,11 @@
           "en": "26 Jul 2026 – Present (Main Identity: APORIA & RẠN)"
         },
         "posts": 65,
-        "reactions": 8076,
+        "reactions": 8087,
         "comments": 3890,
-        "shares": 834,
-        "engagement": 12800,
-        "avgEngagement": 196.92
+        "shares": 835,
+        "engagement": 12812,
+        "avgEngagement": 197.11
       }
     ],
     "byMediaType": [
@@ -258,8 +258,8 @@
         "mediaType": "Album",
         "posts": 162,
         "sharePct": 41.9,
-        "engagement": 32649,
-        "avgEngagement": 201.54,
+        "engagement": 32661,
+        "avgEngagement": 201.61,
         "videoViews": null
       },
       {
@@ -345,8 +345,8 @@
       {
         "month": "2026-12",
         "posts": 38,
-        "engagement": 4175,
-        "avgEngagement": 109.87
+        "engagement": 4187,
+        "avgEngagement": 110.18
       }
     ],
     "monthlySeason5": [
@@ -395,8 +395,8 @@
       {
         "month": "2026-12",
         "posts": 38,
-        "engagement": 4175,
-        "avgEngagement": 109.87
+        "engagement": 4187,
+        "avgEngagement": 110.18
       }
     ],
     "recruitmentCombined2026": {
@@ -431,18 +431,18 @@
       },
       "overviewStats": {
         "totalPosts": 387,
-        "totalReactions": 77094,
+        "totalReactions": 77105,
         "totalComments": 22434,
-        "totalShares": 7681,
-        "totalEngagement": 107209,
-        "avgEngagementPerPost": 277.03,
+        "totalShares": 7682,
+        "totalEngagement": 107221,
+        "avgEngagementPerPost": 277.06,
         "medianEngagement": 210.0,
         "videoPostCount": 51,
         "totalVideoViews": 206197,
         "totalPlayCount": 568097,
         "reactionBreakdown": {
-          "love": 39570,
-          "like": 32691,
+          "love": 39580,
+          "like": 32692,
           "wow": 2219,
           "care": 2168,
           "sad": 346,
@@ -488,11 +488,11 @@
           {
             "year": 2026,
             "posts": 88,
-            "reactions": 10458,
+            "reactions": 10469,
             "comments": 4619,
-            "shares": 1113,
-            "engagement": 16190,
-            "avgEngagement": 183.98
+            "shares": 1114,
+            "engagement": 16202,
+            "avgEngagement": 184.11
           }
         ],
         "byEventYear": [
@@ -575,11 +575,11 @@
               "en": "05/26–Now"
             },
             "posts": 82,
-            "reactions": 10070,
+            "reactions": 10081,
             "comments": 4587,
-            "shares": 1099,
-            "engagement": 15756,
-            "avgEngagement": 192.15
+            "shares": 1100,
+            "engagement": 15768,
+            "avgEngagement": 192.29
           }
         ],
         "byPhase": [
@@ -642,11 +642,11 @@
               "en": "26 Jul 2026 – Present (Main Identity: APORIA & RẠN)"
             },
             "posts": 65,
-            "reactions": 8076,
+            "reactions": 8087,
             "comments": 3890,
-            "shares": 834,
-            "engagement": 12800,
-            "avgEngagement": 196.92
+            "shares": 835,
+            "engagement": 12812,
+            "avgEngagement": 197.11
           }
         ],
         "byMediaType": [
@@ -662,8 +662,8 @@
             "mediaType": "Album",
             "posts": 162,
             "sharePct": 41.9,
-            "engagement": 32649,
-            "avgEngagement": 201.54,
+            "engagement": 32661,
+            "avgEngagement": 201.61,
             "videoViews": null
           },
           {
@@ -749,8 +749,8 @@
           {
             "month": "2026-12",
             "posts": 38,
-            "engagement": 4175,
-            "avgEngagement": 109.87
+            "engagement": 4187,
+            "avgEngagement": 110.18
           }
         ],
         "monthlySeason5": [
@@ -799,8 +799,8 @@
           {
             "month": "2026-12",
             "posts": 38,
-            "engagement": 4175,
-            "avgEngagement": 109.87
+            "engagement": 4187,
+            "avgEngagement": 110.18
           }
         ],
         "recruitmentCombined2026": {
@@ -849,18 +849,18 @@
       },
       "overviewStats": {
         "totalPosts": 406,
-        "totalReactions": 85234,
+        "totalReactions": 85245,
         "totalComments": 22758,
-        "totalShares": 7921,
-        "totalEngagement": 115913,
-        "avgEngagementPerPost": 285.5,
+        "totalShares": 7922,
+        "totalEngagement": 115925,
+        "avgEngagementPerPost": 285.53,
         "medianEngagement": 201.5,
         "videoPostCount": 51,
         "totalVideoViews": 206197,
         "totalPlayCount": 568097,
         "reactionBreakdown": {
-          "love": 40566,
-          "like": 36213,
+          "love": 40576,
+          "like": 36214,
           "sad": 2413,
           "wow": 2257,
           "care": 2256,
@@ -907,11 +907,11 @@
           {
             "year": 2026,
             "posts": 90,
-            "reactions": 10532,
+            "reactions": 10543,
             "comments": 4641,
-            "shares": 1117,
-            "engagement": 16290,
-            "avgEngagement": 181.0
+            "shares": 1118,
+            "engagement": 16302,
+            "avgEngagement": 181.13
           }
         ],
         "byEventYear": [
@@ -994,11 +994,11 @@
               "en": "05/26–Now"
             },
             "posts": 82,
-            "reactions": 10070,
+            "reactions": 10081,
             "comments": 4587,
-            "shares": 1099,
-            "engagement": 15756,
-            "avgEngagement": 192.15
+            "shares": 1100,
+            "engagement": 15768,
+            "avgEngagement": 192.29
           }
         ],
         "byPhase": [
@@ -1061,11 +1061,11 @@
               "en": "26 Jul 2026 – Present (Main Identity: APORIA & RẠN)"
             },
             "posts": 65,
-            "reactions": 8076,
+            "reactions": 8087,
             "comments": 3890,
-            "shares": 834,
-            "engagement": 12800,
-            "avgEngagement": 196.92
+            "shares": 835,
+            "engagement": 12812,
+            "avgEngagement": 197.11
           }
         ],
         "byMediaType": [
@@ -1081,8 +1081,8 @@
             "mediaType": "Album",
             "posts": 163,
             "sharePct": 40.1,
-            "engagement": 32689,
-            "avgEngagement": 200.55,
+            "engagement": 32701,
+            "avgEngagement": 200.62,
             "videoViews": null
           },
           {
@@ -1168,8 +1168,8 @@
           {
             "month": "2026-12",
             "posts": 38,
-            "engagement": 4175,
-            "avgEngagement": 109.87
+            "engagement": 4187,
+            "avgEngagement": 110.18
           }
         ],
         "monthlySeason5": [
@@ -1218,8 +1218,8 @@
           {
             "month": "2026-12",
             "posts": 38,
-            "engagement": 4175,
-            "avgEngagement": 109.87
+            "engagement": 4187,
+            "avgEngagement": 110.18
           }
         ],
         "recruitmentCombined2026": {
@@ -1400,16 +1400,16 @@
         "en": "2026 Main Identity Phase: From APORIA – Grace Amidst Rift to \"RẠN\" Exhibition"
       },
       "summary": {
-        "vi": "Sau khoảng lặng 1 tháng (26/06–25/07 có 0 bài), 65 bài từ 26/07 đến 31/12 đạt 12.800 tương tác nội dung sáng tạo (TB 196,9/bài — cao nhất toàn mùa 2026), dẫn dắt qua công bố Theme APORIA (21/08), Ariadne Thread, Ideabox và Triển lãm \"RẠN\" (23–26/11).",
-        "en": "Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 65 posts from Jul 26 to Dec 31 generated 12,800 creative engagements (averaging 196.9/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and \"RẠN\" Exhibition (Nov 23–26)."
+        "vi": "Sau khoảng lặng 1 tháng (26/06–25/07 có 0 bài), 65 bài từ 26/07 đến 31/12 đạt 12.812 tương tác nội dung sáng tạo (TB 197,1/bài — cao nhất toàn mùa 2026), dẫn dắt qua công bố Theme APORIA (21/08), Ariadne Thread, Ideabox và Triển lãm \"RẠN\" (23–26/11).",
+        "en": "Following a 1-month summer pause (Jun 26–Jul 25, 0 posts), 65 posts from Jul 26 to Dec 31 generated 12,812 creative engagements (averaging 197.1/post — 2026's highest rate), spanning APORIA Theme (Aug 21), Ariadne Thread, Ideabox, and \"RẠN\" Exhibition (Nov 23–26)."
       },
       "stats": {
         "posts": 65,
-        "reactions": 8076,
+        "reactions": 8087,
         "comments": 3890,
-        "shares": 834,
-        "engagement": 12800,
-        "avgEngagement": 196.92
+        "shares": 835,
+        "engagement": 12812,
+        "avgEngagement": 197.11
       },
       "anchorPost": {
         "postId": "1012398475167080",
@@ -1466,7 +1466,7 @@
       "date": "2026-08-29",
       "mediaType": "Album",
       "spotlight": false,
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid02r6EqHnaKDV2YV9R8DZmaV1FBrm8sfDLdEz65RS14hvMY6Kept75ZHZnpZ2uP3n9Yl",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid0nYbeNcwxNESL5ruMtUaw4ZJq6chTEjocLZSc4bictBLpE71rMSAibtJYuwmuai3gl",
       "category": {
         "vi": "Album sáng tạo • 26/7–nay",
         "en": "Creative Album • Official Phase"
@@ -1498,7 +1498,7 @@
       "date": "2026-08-08",
       "mediaType": "Photo",
       "spotlight": false,
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid04CMSHBZiZzS4Zx2exyvbpZEBokfHGFjFswfoVotQSM9Ynm3VVrbMtubvTPVCUUpYl",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid0283o9TrVYRMFDiodZmxWTiSEgQeF3REYMH9EsvqpEGBnAN1x5M4VBwEdSpz47v7GKl",
       "category": {
         "vi": "Chuỗi giải mã • Card Reveal #1",
         "en": "Editorial Series • Card Reveal #1"
@@ -1530,7 +1530,7 @@
       "date": "2026-09-09",
       "mediaType": "Photo",
       "spotlight": false,
-      "url": "https://www.facebook.com/tedxneu/posts/pfbid0VGNnwW76t5vmbTUxL52Ci2Tr5SL5WsgpbGtCB8msnADYePvQqShSUcovMsJjHQSul",
+      "url": "https://www.facebook.com/tedxneu/posts/pfbid02Z7pW8B2vjTiVqhS58Myj8s9M4NFCSxgd3Ce7s8hXAfyyd7WwX4fEWA9dipA8vdzDl",
       "category": {
         "vi": "Chuyên mục TEDx Ideabox #4",
         "en": "Editorial • TEDx Ideabox #4"
