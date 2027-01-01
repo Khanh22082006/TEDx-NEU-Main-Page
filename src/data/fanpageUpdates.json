@@ -1,7 +1,7 @@
 {
   "source": "fanpage-auto-sync",
   "pageUrl": "https://www.facebook.com/tedxneu",
-  "updatedAt": "2027-01-01T21:40:28+07:00",
+  "updatedAt": "2027-01-02T04:37:48+07:00",
   "ticketStatus": {
     "phase": "awaiting-general",
     "tier": "general",
@@ -10,7 +10,7 @@
     "closesAt": "",
     "postUrl": "",
     "publishedAt": "",
-    "detectedAt": "2027-01-01T21:40:28+07:00"
+    "detectedAt": "2027-01-02T04:37:48+07:00"
   },
   "ticker": [
     {
@@ -25,13 +25,24 @@
       "live": true
     },
     {
+      "id": "ext-vnexpress-edu-1",
+      "sourceId": "vnexpress-edu",
+      "kind": "extended",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "text": "VNEXPRESS || 6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "textEn": "VNEXPRESS || 6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "href": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "publishedAt": "2027-01-02"
+    },
+    {
       "id": "eco-hsv-neu",
       "sourceId": "hsv-neu",
       "tag": "HSV NEU",
       "tagEn": "HSV NEU",
       "text": "HSV NEU || 🌷PHỐ VANG RỘN RÀNG - SẴN SÀNG ĐÓN TẾT🌷 — 01/01 • Mọi thắc mắc vui lòng liên hệ",
       "textEn": "HSV NEU || 🌷PHỐ VANG RỘN RÀNG - SẴN SÀNG ĐÓN TẾT🌷 — 01/01 • Mọi thắc mắc vui lòng liên hệ",
-      "href": "https://www.facebook.com/HoiSinhVienNeu/posts/pfbid0tLJw7d1ABAjuEDx43fL5vnegVc724msXWR3fuMdZFW1b2seKBqosz8uhP1gNkbWpl",
+      "href": "https://www.facebook.com/HoiSinhVienNeu/posts/pfbid02xBkeJHvz2Xup9MmqF2r2LSU7eTEQcLTg1eCQejA6ocFQtMeZc1YKaV9txBDYSCLhl",
       "publishedAt": "2027-01-01",
       "live": true
     },
@@ -44,17 +55,6 @@
       "text": "TED TALKS || Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
       "textEn": "TED TALKS || Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
       "href": "http://go.ted.com/manoushzomorodi26",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-vnexpress-edu-1",
-      "sourceId": "vnexpress-edu",
-      "kind": "extended",
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "text": "VNEXPRESS || Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-      "textEn": "VNEXPRESS || Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-      "href": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html",
       "publishedAt": "2027-01-01"
     },
     {
@@ -93,6 +93,24 @@
   "posts": [],
   "extendedPosts": [
     {
+      "id": "ext-vnexpress-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "vnexpress-edu",
+      "sourceName": {
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
+      },
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "title": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "titleEn": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "summary": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
+      "summaryEn": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
+      "url": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "publishedAt": "2027-01-02"
+    },
+    {
       "id": "ext-ted-talks-1",
       "postId": "",
       "kind": "extended",
@@ -111,24 +129,6 @@
       "publishedAt": "2027-01-01"
     },
     {
-      "id": "ext-vnexpress-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "vnexpress-edu",
-      "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
-      },
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-      "titleEn": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-      "summary": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
-      "summaryEn": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
-      "url": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html",
-      "publishedAt": "2027-01-01"
-    },
-    {
       "id": "ext-dantri-edu-1",
       "postId": "",
       "kind": "extended",
@@ -139,8 +139,8 @@
       },
       "tag": "DÂN TRÍ",
       "tagEn": "DÂN TRÍ",
-      "title": "Trường đại học có 3 gương mặt đăc biệt được vinh danh ngày đầu năm",
-      "titleEn": "Trường đại học có 3 gương mặt đăc biệt được vinh danh ngày đầu năm",
+      "title": "Trường đại học có 3 gương mặt đặc biệt được vinh danh ngày đầu năm",
+      "titleEn": "Trường đại học có 3 gương mặt đặc biệt được vinh danh ngày đầu năm",
       "summary": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
       "summaryEn": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
       "url": "https://dantri.com.vn/giao-duc/truong-dai-hoc-co-3-guong-mat-dac-biet-duoc-vinh-danh-ngay-dau-nam-20261231230558818.htm",
@@ -183,21 +183,21 @@
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "ext-ted-talks-2",
+      "id": "ext-vnexpress-edu-2",
       "postId": "",
       "kind": "extended",
-      "sourceId": "ted-talks",
+      "sourceId": "vnexpress-edu",
       "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
+        "vi": "VnExpress Giáo dục",
+        "en": "VnExpress Education"
       },
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "title": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
-      "titleEn": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
-      "summary": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
-      "summaryEn": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
-      "url": "https://www.ted.com/podcasts",
+      "tag": "VNEXPRESS",
+      "tagEn": "VNEXPRESS",
+      "title": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
+      "titleEn": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
+      "summary": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
+      "summaryEn": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
+      "url": "https://vnexpress.net/giao-vien-ep-hoc-sinh-hoc-them-bi-phat-25-30-trieu-dong-5162697.html",
       "publishedAt": "2027-01-01"
     }
   ],
