@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2027-01-01T12:46:56+07:00",
+  "updatedAt": "2027-01-01T21:40:04+07:00",
   "items": [
+    {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
+      "titleEn": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
+      "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
+      "summaryEn": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
+      "href": "http://go.ted.com/manoushzomorodi26",
+      "publishedAt": "2027-01-01"
+    },
     {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
@@ -11,11 +28,11 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
-      "titleEn": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
-      "summary": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
-      "summaryEn": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
-      "href": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
+      "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+      "titleEn": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+      "summary": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
+      "summaryEn": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
+      "href": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html",
       "publishedAt": "2027-01-01"
     },
     {
@@ -28,11 +45,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Những nhà giáo được tuyên dương Công dân trẻ tiêu biểu TPHCM 2026",
-      "titleEn": "Những nhà giáo được tuyên dương Công dân trẻ tiêu biểu TPHCM 2026",
-      "summary": "(Dân trí) - Trong 22 cá nhân được tuyên dương Công dân trẻ tiêu biểu TPHCM năm 2026 có những giảng viên, nhà khoa học, chiến sĩ công an, quân đội, bác sĩ, nghệ sĩ, sinh viên và cả",
-      "summaryEn": "(Dân trí) - Trong 22 cá nhân được tuyên dương Công dân trẻ tiêu biểu TPHCM năm 2026 có những giảng viên, nhà khoa học, chiến sĩ công an, quân đội, bác sĩ, nghệ sĩ, sinh viên và cả",
-      "href": "https://dantri.com.vn/giao-duc/nhung-nha-giao-duoc-tuyen-duong-cong-dan-tre-tieu-bieu-tphcm-2026-20261231215905663.htm",
+      "title": "Trường đại học có 3 gương mặt đăc biệt được vinh danh ngày đầu năm",
+      "titleEn": "Trường đại học có 3 gương mặt đăc biệt được vinh danh ngày đầu năm",
+      "summary": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
+      "summaryEn": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
+      "href": "https://dantri.com.vn/giao-duc/truong-dai-hoc-co-3-guong-mat-dac-biet-duoc-vinh-danh-ngay-dau-nam-20261231230558818.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -45,29 +62,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
-      "titleEn": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
-      "summary": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
-      "summaryEn": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
-      "href": "https://thanhnien.vn/bang-quy-doi-ielts-cua-30-truong-dh-cac-truong-chenh-lech-ra-sao-18526123123035805.htm",
+      "title": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
+      "titleEn": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
+      "summary": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
+      "summaryEn": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
+      "href": "https://thanhnien.vn/tu-152-truong-khong-duoc-thu-ho-chi-ho-tien-an-ban-tru-neu-mua-suat-an-185270101161719087.htm",
       "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "How I set myself free | Keke Palmer (re-release)",
-      "titleEn": "How I set myself free | Keke Palmer (re-release)",
-      "summary": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
-      "summaryEn": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
-      "href": "http://go.ted.com/kekepalmer",
-      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-ted-blog-1",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "ext-ted-talks-2",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
+      "titleEn": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
+      "summary": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
+      "summaryEn": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
+      "href": "https://www.ted.com/podcasts",
+      "publishedAt": "2027-01-01"
+    },
+    {
       "id": "ext-vnexpress-edu-2",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -96,12 +113,12 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "href": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
-      "publishedAt": "2026-12-31"
+      "title": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "titleEn": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
+      "summary": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
+      "summaryEn": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
+      "href": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
+      "publishedAt": "2027-01-01"
     },
     {
       "id": "ext-dantri-edu-2",
@@ -113,11 +130,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Loạt quy định giáo dục tháng 1/2027: Sinh viên nào được học thẳng tiến sĩ?",
-      "titleEn": "Loạt quy định giáo dục tháng 1/2027: Sinh viên nào được học thẳng tiến sĩ?",
-      "summary": "(Dân trí) - Ngay trong tháng 1/2027, hàng loạt chính sách giáo dục quan trọng có hiệu lực, từ quy chế đào tạo tiến sĩ, tuyển sinh đại học, kiểm định chất lượng đến vay vốn sinh",
-      "summaryEn": "(Dân trí) - Ngay trong tháng 1/2027, hàng loạt chính sách giáo dục quan trọng có hiệu lực, từ quy chế đào tạo tiến sĩ, tuyển sinh đại học, kiểm định chất lượng đến vay vốn sinh",
-      "href": "https://dantri.com.vn/giao-duc/loat-quy-dinh-giao-duc-thang-12027-sinh-vien-nao-duoc-hoc-thang-tien-si-20261231091248142.htm",
+      "title": "Bằng đại học, chứng chỉ sẽ được số hóa và xác thực như thế nào?",
+      "titleEn": "Bằng đại học, chứng chỉ sẽ được số hóa và xác thực như thế nào?",
+      "summary": "(Dân trí) - Bằng đại học, chứng chỉ số phải trải qua các bước khởi tạo, đối soát thông tin người học, ký số và đồng bộ lên Cơ sở dữ liệu quốc gia về giáo dục và đào tạo trước khi",
+      "summaryEn": "(Dân trí) - Bằng đại học, chứng chỉ số phải trải qua các bước khởi tạo, đối soát thông tin người học, ký số và đồng bộ lên Cơ sở dữ liệu quốc gia về giáo dục và đào tạo trước khi",
+      "href": "https://dantri.com.vn/giao-duc/bang-dai-hoc-chung-chi-se-duoc-so-hoa-va-xac-thuc-nhu-the-nao-20261231091953742.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -130,29 +147,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Sinh viên nên sử dụng AI như một 'chiếc thang' thay vì là 'cái ghế', vì sao?",
-      "titleEn": "Sinh viên nên sử dụng AI như một 'chiếc thang' thay vì là 'cái ghế', vì sao?",
-      "summary": "Một kỹ sư AI cho biết nhiều sinh viên còn ngại việc chia sẻ bản thân có sử dụng trí tuệ nhân tạo (AI) trong học tập. Tuy nhiên theo ông, quan trọng là sử dụng AI một cách thông",
-      "summaryEn": "Một kỹ sư AI cho biết nhiều sinh viên còn ngại việc chia sẻ bản thân có sử dụng trí tuệ nhân tạo (AI) trong học tập. Tuy nhiên theo ông, quan trọng là sử dụng AI một cách thông",
-      "href": "https://thanhnien.vn/sinh-vien-nen-su-dung-ai-nhu-mot-chiec-thang-thay-vi-la-cai-ghe-vi-sao-185261231165129076.htm",
+      "title": "Trường ĐH Ngân hàng TP.HCM công bố điều kiện xét tuyển học bạ năm 2027",
+      "titleEn": "Trường ĐH Ngân hàng TP.HCM công bố điều kiện xét tuyển học bạ năm 2027",
+      "summary": "Trường ĐH Ngân hàng TP.HCM vừa công bố thông tin tuyển sinh đại học chính quy năm 2027 với 4 phương thức",
+      "summaryEn": "Trường ĐH Ngân hàng TP.HCM vừa công bố thông tin tuyển sinh đại học chính quy năm 2027 với 4 phương thức",
+      "href": "https://thanhnien.vn/truong-dh-ngan-hang-tphcm-cong-bo-dieu-kien-xet-tuyen-hoc-ba-nam-2027-185270101125641943.htm",
       "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-ted-talks-2",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
-      "titleEn": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
-      "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
-      "summaryEn": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and",
-      "href": "http://go.ted.com/alexrosenthal26",
-      "publishedAt": "2026-12-30"
     },
     {
       "id": "ext-ted-blog-2",
@@ -172,6 +172,23 @@
       "publishedAt": "2026-12-11"
     },
     {
+      "id": "ext-ted-talks-3",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "title": "I taught rats to drive. They taught me to enjoy the ride | Kelly Lambert (re-release)",
+      "titleEn": "I taught rats to drive. They taught me to enjoy the ride | Kelly Lambert (re-release)",
+      "summary": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something",
+      "summaryEn": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something",
+      "href": "http://go.ted.com/kellylambert",
+      "publishedAt": "2027-01-01"
+    },
+    {
       "id": "ext-vnexpress-edu-3",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
@@ -181,12 +198,12 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
-      "titleEn": "Đại học Công nghệ Kỹ thuật TP HCM tính IELTS 6.5 bằng 10 điểm Tiếng Anh",
-      "summary": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
-      "summaryEn": "Thí sinh có chứng chỉ IELTS 6.5 được quy đổi thành 10 điểm môn tiếng Anh khi xét tuyển vào trường Đại học Công nghệ Kỹ thuật TP HCM năm 2027",
-      "href": "https://vnexpress.net/bang-quy-doi-ielts-dai-hoc-cong-nghe-ky-thuat-tp-hcm-2027-chi-tiet-5162449.html",
-      "publishedAt": "2026-12-31"
+      "title": "Rà soát, chặn 'giảng viên ảo' ở đại học",
+      "titleEn": "Rà soát, chặn 'giảng viên ảo' ở đại học",
+      "summary": "Các đại học phải khớp dữ liệu bảo hiểm xã hội với từng giảng viên - động thái siết chặt của Bộ Giáo dục và Đào tạo nhằm chặn kê khống để tính chỉ tiêu tuyển sinh",
+      "summaryEn": "Các đại học phải khớp dữ liệu bảo hiểm xã hội với từng giảng viên - động thái siết chặt của Bộ Giáo dục và Đào tạo nhằm chặn kê khống để tính chỉ tiêu tuyển sinh",
+      "href": "https://vnexpress.net/ra-soat-chan-giang-vien-ao-o-dai-hoc-5162595.html",
+      "publishedAt": "2027-01-01"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -198,11 +215,11 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Những đổi mới về giáo dục đáng chú ý năm 2027",
-      "titleEn": "Những đổi mới về giáo dục đáng chú ý năm 2027",
-      "summary": "(Dân trí) - Hàng loạt quy định mới về tuyển sinh đầu cấp, đại học, nghiên cứu khoa học... trong năm 2027, mở ra năm bản lề cho những chuyển dịch lớn của giáo dục Việt Nam",
-      "summaryEn": "(Dân trí) - Hàng loạt quy định mới về tuyển sinh đầu cấp, đại học, nghiên cứu khoa học... trong năm 2027, mở ra năm bản lề cho những chuyển dịch lớn của giáo dục Việt Nam",
-      "href": "https://dantri.com.vn/giao-duc/nhung-doi-moi-ve-giao-duc-dang-chu-y-nam-2027-20261231011705307.htm",
+      "title": "Chân dung các thầy cô bậc đại học được phong danh hiệu Nhà giáo nhân dân",
+      "titleEn": "Chân dung các thầy cô bậc đại học được phong danh hiệu Nhà giáo nhân dân",
+      "summary": "(Dân trí) - Nhiều giáo sư, phó giáo sư đang công tác tại các trường đại học trên cả nước có tên trong danh sách 27 cá nhân được phong tặng danh hiệu Nhà giáo nhân dân năm 2026",
+      "summaryEn": "(Dân trí) - Nhiều giáo sư, phó giáo sư đang công tác tại các trường đại học trên cả nước có tên trong danh sách 27 cá nhân được phong tặng danh hiệu Nhà giáo nhân dân năm 2026",
+      "href": "https://dantri.com.vn/giao-duc/chan-dung-cac-thay-co-bac-dai-hoc-duoc-phong-danh-hieu-nha-giao-nhan-dan-20261231091006229.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -215,29 +232,12 @@
         "vi": "Thanh Niên Giáo dục",
         "en": "Thanh Nien Education"
       },
-      "title": "Khi AI thông minh hơn con người: Học gì, học thế nào từ năm 2027?",
-      "titleEn": "Khi AI thông minh hơn con người: Học gì, học thế nào từ năm 2027?",
-      "summary": "Năm 2026 vừa qua, chúng ta chứng kiến sự phát triển ngoạn mục của trí tuệ nhân tạo (AI) từ mọi lĩnh vực của đời sống đến các tuyên bố đã giải được những bài toán khó nhất thế",
-      "summaryEn": "Năm 2026 vừa qua, chúng ta chứng kiến sự phát triển ngoạn mục của trí tuệ nhân tạo (AI) từ mọi lĩnh vực của đời sống đến các tuyên bố đã giải được những bài toán khó nhất thế",
-      "href": "https://thanhnien.vn/khi-ai-thong-minh-hon-con-nguoi-hoc-gi-hoc-the-nao-tu-nam-2027-185261225114514365.htm",
+      "title": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
+      "titleEn": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
+      "summary": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
+      "summaryEn": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
+      "href": "https://thanhnien.vn/bang-quy-doi-ielts-cua-30-truong-dh-cac-truong-chenh-lech-ra-sao-18526123123035805.htm",
       "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-ted-talks-3",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
-      "titleEn": "The rising cost of dissent in America | Miles Taylor (re-release)",
-      "summary": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
-      "summaryEn": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life",
-      "href": "http://go.ted.com/milestaylor",
-      "publishedAt": "2026-12-29"
     },
     {
       "id": "ext-ted-blog-3",

@@ -1,7 +1,7 @@
 {
   "source": "fanpage-auto-sync",
   "pageUrl": "https://www.facebook.com/tedxneu",
-  "updatedAt": "2027-01-01T12:47:37+07:00",
+  "updatedAt": "2027-01-01T21:40:28+07:00",
   "ticketStatus": {
     "phase": "awaiting-general",
     "tier": "general",
@@ -10,7 +10,7 @@
     "closesAt": "",
     "postUrl": "",
     "publishedAt": "",
-    "detectedAt": "2027-01-01T12:47:37+07:00"
+    "detectedAt": "2027-01-01T21:40:28+07:00"
   },
   "ticker": [
     {
@@ -36,25 +36,25 @@
       "live": true
     },
     {
+      "id": "ext-ted-talks-1",
+      "sourceId": "ted-talks",
+      "kind": "extended",
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "text": "TED TALKS || Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
+      "textEn": "TED TALKS || Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
+      "href": "http://go.ted.com/manoushzomorodi26",
+      "publishedAt": "2027-01-01"
+    },
+    {
       "id": "ext-vnexpress-edu-1",
       "sourceId": "vnexpress-edu",
       "kind": "extended",
       "tag": "VNEXPRESS",
       "tagEn": "VNEXPRESS",
-      "text": "VNEXPRESS || Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
-      "textEn": "VNEXPRESS || Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
-      "href": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "text": "DÂN TRÍ || Những nhà giáo được tuyên dương Công dân trẻ tiêu biểu TPHCM 2026",
-      "textEn": "DÂN TRÍ || Những nhà giáo được tuyên dương Công dân trẻ tiêu biểu TPHCM 2026",
-      "href": "https://dantri.com.vn/giao-duc/nhung-nha-giao-duoc-tuyen-duong-cong-dan-tre-tieu-bieu-tphcm-2026-20261231215905663.htm",
+      "text": "VNEXPRESS || Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+      "textEn": "VNEXPRESS || Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+      "href": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html",
       "publishedAt": "2027-01-01"
     },
     {
@@ -93,6 +93,24 @@
   "posts": [],
   "extendedPosts": [
     {
+      "id": "ext-ted-talks-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "ted-talks",
+      "sourceName": {
+        "vi": "TED Talks",
+        "en": "TED Talks"
+      },
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "title": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
+      "titleEn": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
+      "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
+      "summaryEn": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
+      "url": "http://go.ted.com/manoushzomorodi26",
+      "publishedAt": "2027-01-01"
+    },
+    {
       "id": "ext-vnexpress-edu-1",
       "postId": "",
       "kind": "extended",
@@ -103,11 +121,11 @@
       },
       "tag": "VNEXPRESS",
       "tagEn": "VNEXPRESS",
-      "title": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
-      "titleEn": "Từ cậu học trò 'bập bẹ' tiếng Anh đến nhà sáng lập startup ở Mỹ",
-      "summary": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
-      "summaryEn": "Là con công nhân, tiếng Anh còn bập bẹ, Thành Nam không ngờ suất học bổng toàn phần của UNIS Hanoi trở thành bước ngoặt đưa mình đến Mỹ, vào Microsoft rồi lập startup ở New",
-      "url": "https://vnexpress.net/tu-cau-hoc-tro-bap-be-tieng-anh-den-nha-sang-lap-startup-o-my-5161714.html",
+      "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+      "titleEn": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
+      "summary": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
+      "summaryEn": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
+      "url": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html",
       "publishedAt": "2027-01-01"
     },
     {
@@ -121,11 +139,11 @@
       },
       "tag": "DÂN TRÍ",
       "tagEn": "DÂN TRÍ",
-      "title": "Những nhà giáo được tuyên dương Công dân trẻ tiêu biểu TPHCM 2026",
-      "titleEn": "Những nhà giáo được tuyên dương Công dân trẻ tiêu biểu TPHCM 2026",
-      "summary": "(Dân trí) - Trong 22 cá nhân được tuyên dương Công dân trẻ tiêu biểu TPHCM năm 2026 có những giảng viên, nhà khoa học, chiến sĩ công an, quân đội, bác sĩ, nghệ sĩ, sinh viên và cả",
-      "summaryEn": "(Dân trí) - Trong 22 cá nhân được tuyên dương Công dân trẻ tiêu biểu TPHCM năm 2026 có những giảng viên, nhà khoa học, chiến sĩ công an, quân đội, bác sĩ, nghệ sĩ, sinh viên và cả",
-      "url": "https://dantri.com.vn/giao-duc/nhung-nha-giao-duoc-tuyen-duong-cong-dan-tre-tieu-bieu-tphcm-2026-20261231215905663.htm",
+      "title": "Trường đại học có 3 gương mặt đăc biệt được vinh danh ngày đầu năm",
+      "titleEn": "Trường đại học có 3 gương mặt đăc biệt được vinh danh ngày đầu năm",
+      "summary": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
+      "summaryEn": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
+      "url": "https://dantri.com.vn/giao-duc/truong-dai-hoc-co-3-guong-mat-dac-biet-duoc-vinh-danh-ngay-dau-nam-20261231230558818.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -139,30 +157,12 @@
       },
       "tag": "THANH NIÊN",
       "tagEn": "THANH NIÊN",
-      "title": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
-      "titleEn": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
-      "summary": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
-      "summaryEn": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
-      "url": "https://thanhnien.vn/bang-quy-doi-ielts-cua-30-truong-dh-cac-truong-chenh-lech-ra-sao-18526123123035805.htm",
+      "title": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
+      "titleEn": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
+      "summary": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
+      "summaryEn": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
+      "url": "https://thanhnien.vn/tu-152-truong-khong-duoc-thu-ho-chi-ho-tien-an-ban-tru-neu-mua-suat-an-185270101161719087.htm",
       "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-ted-talks-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "ted-talks",
-      "sourceName": {
-        "vi": "TED Talks",
-        "en": "TED Talks"
-      },
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "title": "How I set myself free | Keke Palmer (re-release)",
-      "titleEn": "How I set myself free | Keke Palmer (re-release)",
-      "summary": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
-      "summaryEn": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very",
-      "url": "http://go.ted.com/kekepalmer",
-      "publishedAt": "2026-12-31"
     },
     {
       "id": "ext-ted-blog-1",
@@ -183,22 +183,22 @@
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "ext-vnexpress-edu-2",
+      "id": "ext-ted-talks-2",
       "postId": "",
       "kind": "extended",
-      "sourceId": "vnexpress-edu",
+      "sourceId": "ted-talks",
       "sourceName": {
-        "vi": "VnExpress Giáo dục",
-        "en": "VnExpress Education"
+        "vi": "TED Talks",
+        "en": "TED Talks"
       },
-      "tag": "VNEXPRESS",
-      "tagEn": "VNEXPRESS",
-      "title": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "titleEn": "Lời giải đề thi học sinh giỏi quốc gia môn Vật lý",
-      "summary": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "summaryEn": "Đề thi học sinh giỏi quốc gia môn Vật lý được đánh giá thoát khỏi lối mòn của các bài thuần tính hàn lâm sang bài toán kỹ thuật, công nghệ và thực tiễn, điểm xét giải nhiều khả",
-      "url": "https://vnexpress.net/loi-giai-de-thi-hoc-sinh-gioi-quoc-gia-mon-vat-ly-ngay-1-2-nam-hoc-2026-2027-5162387.html",
-      "publishedAt": "2026-12-31"
+      "tag": "TED TALKS",
+      "tagEn": "TED TALKS",
+      "title": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
+      "titleEn": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
+      "summary": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
+      "summaryEn": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
+      "url": "https://www.ted.com/podcasts",
+      "publishedAt": "2027-01-01"
     }
   ],
   "ecosystemLinks": [
