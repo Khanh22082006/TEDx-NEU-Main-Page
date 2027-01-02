@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:30:00+07:00",
+  "updatedAt": "2027-01-02T16:32:02+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -28,11 +28,28 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
-      "titleEn": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
-      "summary": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
-      "summaryEn": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
-      "href": "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm",
+      "title": "Nhiều sinh viên tốt nghiệp trễ hạn, trường đề xuất dùng dữ liệu cảnh báo",
+      "titleEn": "Nhiều sinh viên tốt nghiệp trễ hạn, trường đề xuất dùng dữ liệu cảnh báo",
+      "summary": "(Dân trí) - Thay vì đợi sinh viên nợ môn, thiếu tín chỉ đến cuối khóa mới phát hiện, một trường đại học đề xuất dùng dữ liệu cảnh báo sớm, nhận diện nguy cơ chậm tốt nghiệp và can",
+      "summaryEn": "(Dân trí) - Thay vì đợi sinh viên nợ môn, thiếu tín chỉ đến cuối khóa mới phát hiện, một trường đại học đề xuất dùng dữ liệu cảnh báo sớm, nhận diện nguy cơ chậm tốt nghiệp và can",
+      "href": "https://dantri.com.vn/giao-duc/nhieu-sinh-vien-tot-nghiep-tre-han-truong-de-xuat-dung-du-lieu-canh-bao-20261229150446867.htm",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Tuyển sinh 2027: Chỉ một số trường đại học được dùng điểm cộng khi xét tuyển",
+      "titleEn": "Tuyển sinh 2027: Chỉ một số trường đại học được dùng điểm cộng khi xét tuyển",
+      "summary": "Mặc dù quy chế tuyển sinh của Bộ GD-ĐT cho phép kỳ tuyển sinh đại học năm 2027 các trường vẫn được cộng điểm ưu tiên với mức tối đa 0,5/30 điểm, nhưng không phải trường nào cũng",
+      "summaryEn": "Mặc dù quy chế tuyển sinh của Bộ GD-ĐT cho phép kỳ tuyển sinh đại học năm 2027 các trường vẫn được cộng điểm ưu tiên với mức tối đa 0,5/30 điểm, nhưng không phải trường nào cũng",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-chi-mot-so-truong-dai-hoc-duoc-dung-diem-cong-khi-xet-tuyen-185270102132838982.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -50,23 +67,6 @@
       "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "summaryEn": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "href": "http://go.ted.com/manoushzomorodi26",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
-      "titleEn": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
-      "summary": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
-      "summaryEn": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
-      "href": "https://thanhnien.vn/tu-152-truong-khong-duoc-thu-ho-chi-ho-tien-an-ban-tru-neu-mua-suat-an-185270101161719087.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -113,11 +113,28 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Phó giáo sư duy nhất ở TPHCM được vinh danh công dân tiêu biểu 2026 là ai?",
-      "titleEn": "Phó giáo sư duy nhất ở TPHCM được vinh danh công dân tiêu biểu 2026 là ai?",
-      "summary": "(Dân trí) - Tốt nghiệp Trường Đại học Bách khoa (Đại học Quốc gia TPHCM), ông tiếp tục học thạc sĩ, tiến sĩ và thực hiện nghiên cứu tại Nhật Bản trước khi trở về Việt Nam năm 2019",
-      "summaryEn": "(Dân trí) - Tốt nghiệp Trường Đại học Bách khoa (Đại học Quốc gia TPHCM), ông tiếp tục học thạc sĩ, tiến sĩ và thực hiện nghiên cứu tại Nhật Bản trước khi trở về Việt Nam năm 2019",
-      "href": "https://dantri.com.vn/giao-duc/pho-giao-su-duy-nhat-o-tphcm-duoc-vinh-danh-cong-dan-tieu-bieu-2026-la-ai-20270101000051943.htm",
+      "title": "Tuyển sinh 2027: Ngành mới tuyển 30%, trường không đạt bị hạn chế chỉ tiêu",
+      "titleEn": "Tuyển sinh 2027: Ngành mới tuyển 30%, trường không đạt bị hạn chế chỉ tiêu",
+      "summary": "(Dân trí) - Các trường đại học không được tuyển vượt năng lực đào tạo thực tế; ngành mới mở chỉ được tuyển năm đầu tối đa 30% năng lực đào tạo. Một số trường hợp còn bị hạn chế",
+      "summaryEn": "(Dân trí) - Các trường đại học không được tuyển vượt năng lực đào tạo thực tế; ngành mới mở chỉ được tuyển năm đầu tối đa 30% năng lực đào tạo. Một số trường hợp còn bị hạn chế",
+      "href": "https://dantri.com.vn/giao-duc/tuyen-sinh-2027-nganh-moi-tuyen-30-truong-khong-dat-bi-han-che-chi-tieu-20270101175223666.htm",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-thanhnien-edu-2",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Tuyển sinh 2027: Yêu cầu thí sinh có VNeID mức 2 để đăng ký nguyện vọng",
+      "titleEn": "Tuyển sinh 2027: Yêu cầu thí sinh có VNeID mức 2 để đăng ký nguyện vọng",
+      "summary": "Thí sinh chưa kích hoạt VNeID mức độ 2 không thể tự đăng ký trực tuyến kỳ xét tuyển đại học năm 2027. Năm nay, Bộ GD-ĐT cũng cho phép mỗi thí sinh đăng ký tối đa 15 nguyện vọng",
+      "summaryEn": "Thí sinh chưa kích hoạt VNeID mức độ 2 không thể tự đăng ký trực tuyến kỳ xét tuyển đại học năm 2027. Năm nay, Bộ GD-ĐT cũng cho phép mỗi thí sinh đăng ký tối đa 15 nguyện vọng",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-yeu-cau-thi-sinh-co-vneid-muc-2-de-dang-ky-nguyen-vong-185270102113753038.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -135,23 +152,6 @@
       "summary": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
       "summaryEn": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
       "href": "https://www.ted.com/podcasts",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-thanhnien-edu-2",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Trường ĐH Ngân hàng TP.HCM công bố điều kiện xét tuyển học bạ năm 2027",
-      "titleEn": "Trường ĐH Ngân hàng TP.HCM công bố điều kiện xét tuyển học bạ năm 2027",
-      "summary": "Trường ĐH Ngân hàng TP.HCM vừa công bố thông tin tuyển sinh đại học chính quy năm 2027 với 4 phương thức",
-      "summaryEn": "Trường ĐH Ngân hàng TP.HCM vừa công bố thông tin tuyển sinh đại học chính quy năm 2027 với 4 phương thức",
-      "href": "https://thanhnien.vn/truong-dh-ngan-hang-tphcm-cong-bo-dieu-kien-xet-tuyen-hoc-ba-nam-2027-185270101125641943.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -181,12 +181,12 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
-      "titleEn": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
-      "summary": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
-      "summaryEn": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
-      "href": "https://vnexpress.net/giao-vien-ep-hoc-sinh-hoc-them-bi-phat-25-30-trieu-dong-5162697.html",
-      "publishedAt": "2027-01-01"
+      "title": "Đại học Kinh tế - Luật quy đổi IELTS từ 5.0",
+      "titleEn": "Đại học Kinh tế - Luật quy đổi IELTS từ 5.0",
+      "summary": "Năm 2027, Trường Đại học Kinh tế - Luật (UEL) không còn cộng điểm khuyến khích với chứng chỉ ngoại ngữ như IELTS mà chỉ quy đổi sang điểm thi môn Tiếng Anh",
+      "summaryEn": "Năm 2027, Trường Đại học Kinh tế - Luật (UEL) không còn cộng điểm khuyến khích với chứng chỉ ngoại ngữ như IELTS mà chỉ quy đổi sang điểm thi môn Tiếng Anh",
+      "href": "https://vnexpress.net/dai-hoc-kinh-te-luat-quy-doi-ielts-tu-5-0-5162453.html",
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "ext-dantri-edu-3",
@@ -198,11 +198,28 @@
         "vi": "Dân Trí Giáo dục",
         "en": "Dan Tri Education"
       },
-      "title": "Kỷ nguyên AI: Học đại học không còn là “thuộc và nhớ kiến thức”",
-      "titleEn": "Kỷ nguyên AI: Học đại học không còn là “thuộc và nhớ kiến thức”",
-      "summary": "(Dân trí) - Khi công nghệ có thể cung cấp kiến thức tức thì, GS.TS Trần Thọ Đạt cho rằng giá trị của việc học đại học nằm ở tư duy phản biện, đặt câu hỏi đúng và năng lực thích ứng",
-      "summaryEn": "(Dân trí) - Khi công nghệ có thể cung cấp kiến thức tức thì, GS.TS Trần Thọ Đạt cho rằng giá trị của việc học đại học nằm ở tư duy phản biện, đặt câu hỏi đúng và năng lực thích ứng",
-      "href": "https://dantri.com.vn/giao-duc/ky-nguyen-ai-hoc-dai-hoc-khong-con-la-thuoc-va-nho-kien-thuc-20261230211050086.htm",
+      "title": "Nam sinh 21 tuổi sở hữu 4 công bố khoa học, “càn quét” loạt giải nhất",
+      "titleEn": "Nam sinh 21 tuổi sở hữu 4 công bố khoa học, “càn quét” loạt giải nhất",
+      "summary": "(Dân trí) - Ở tuổi 21, Nguyễn Đình Vũ Hoàng sở hữu thành tích nổi bật với 4 công bố khoa học, loạt giải nhất toàn quốc và danh hiệu Sinh viên 5 tốt tiêu biểu cấp Trung ương",
+      "summaryEn": "(Dân trí) - Ở tuổi 21, Nguyễn Đình Vũ Hoàng sở hữu thành tích nổi bật với 4 công bố khoa học, loạt giải nhất toàn quốc và danh hiệu Sinh viên 5 tốt tiêu biểu cấp Trung ương",
+      "href": "https://dantri.com.vn/giao-duc/nam-sinh-21-tuoi-so-huu-4-cong-bo-khoa-hoc-can-quet-loat-giai-nhat-20270101221934576.htm",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-thanhnien-edu-3",
+      "sourceId": "thanhnien-edu",
+      "kind": "extended",
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "title": "Tuyển sinh 2027: Một trường đại học công lập bắt đầu nhận hồ sơ từ 4.1",
+      "titleEn": "Tuyển sinh 2027: Một trường đại học công lập bắt đầu nhận hồ sơ từ 4.1",
+      "summary": "Trường đại học Khoa học và Công nghệ Hà Nội (USTH) thông báo mở cổng nhận hồ sơ dự tuyển đại học đợt 1 năm 2027 ngay từ ngày 4.1 với 1.368 chỉ tiêu. Năm nay nhà trường cũng sẽ áp",
+      "summaryEn": "Trường đại học Khoa học và Công nghệ Hà Nội (USTH) thông báo mở cổng nhận hồ sơ dự tuyển đại học đợt 1 năm 2027 ngay từ ngày 4.1 với 1.368 chỉ tiêu. Năm nay nhà trường cũng sẽ áp",
+      "href": "https://thanhnien.vn/tuyen-sinh-2027-mot-truong-dai-hoc-cong-lap-bat-dau-nhan-ho-so-tu-41-185270102085352977.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -220,23 +237,6 @@
       "summary": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something",
       "summaryEn": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something",
       "href": "http://go.ted.com/kellylambert",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-thanhnien-edu-3",
-      "sourceId": "thanhnien-edu",
-      "kind": "extended",
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "title": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
-      "titleEn": "Bảng quy đổi IELTS của 30 trường ĐH: Các trường chênh lệch ra sao?",
-      "summary": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
-      "summaryEn": "Đến sáng 1.1.2027, nhiều trường đại học đã công bố quy đổi chứng chỉ IELTS sang thang điểm 10 môn tiếng Anh trong tuyển sinh năm 2027",
-      "href": "https://thanhnien.vn/bang-quy-doi-ielts-cua-30-truong-dh-cac-truong-chenh-lech-ra-sao-18526123123035805.htm",
       "publishedAt": "2027-01-01"
     },
     {

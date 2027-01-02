@@ -1,7 +1,7 @@
 {
   "source": "fanpage-auto-sync",
   "pageUrl": "https://www.facebook.com/tedxneu",
-  "updatedAt": "2027-01-02T09:30:24+07:00",
+  "updatedAt": "2027-01-02T16:32:27+07:00",
   "ticketStatus": {
     "phase": "awaiting-general",
     "tier": "general",
@@ -10,18 +10,18 @@
     "closesAt": "",
     "postUrl": "",
     "publishedAt": "",
-    "detectedAt": "2027-01-02T09:30:24+07:00"
+    "detectedAt": "2027-01-02T16:32:27+07:00"
   },
   "ticker": [
     {
-      "id": "eco-eec-neu",
-      "sourceId": "eec-neu",
-      "tag": "EEC-NEU",
-      "tagEn": "EEC-NEU",
-      "text": "EEC-NEU || HAPPY NEW YEAR 2027 — 01/01 • 🎊 Chúc mừng năm mới!",
-      "textEn": "EEC-NEU || HAPPY NEW YEAR 2027 — 01/01 • 🎊 Chúc mừng năm mới!",
-      "href": "https://www.facebook.com/NEU.EEC/posts/pfbid02mcyVwtUT7CQR9CNgGpPP2YiFXqY9oy64cKWdXYLD18XYW2ggVw1rQpBT3Nebd5NHl",
-      "publishedAt": "2027-01-01",
+      "id": "eco-hsv-neu",
+      "sourceId": "hsv-neu",
+      "tag": "HSV NEU",
+      "tagEn": "HSV NEU",
+      "text": "HSV NEU || 💌 THÔNG BÁO CHECK MAIL KẾT QUẢ CHÍNH THỨC DANH HIỆU SINH VIÊN 5 TỐT CẤP ĐẠI HỌC NĂM HỌC 2025 - 2026 💌 — 9/1",
+      "textEn": "HSV NEU || 💌 THÔNG BÁO CHECK MAIL KẾT QUẢ CHÍNH THỨC DANH HIỆU SINH VIÊN 5 TỐT CẤP ĐẠI HỌC NĂM HỌC 2025 - 2026 💌 — 9/1",
+      "href": "https://www.facebook.com/HoiSinhVienNeu/posts/pfbid0mhLxATChWnHdtCvLTst6tk5c63G5TAibV6KopqMPeqxG6vKxknbADNADUH1nin3ul",
+      "publishedAt": "2027-01-02",
       "live": true
     },
     {
@@ -41,19 +41,19 @@
       "kind": "extended",
       "tag": "DÂN TRÍ",
       "tagEn": "DÂN TRÍ",
-      "text": "DÂN TRÍ || Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
-      "textEn": "DÂN TRÍ || Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
-      "href": "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm",
+      "text": "DÂN TRÍ || Nhiều sinh viên tốt nghiệp trễ hạn, trường đề xuất dùng dữ liệu cảnh báo",
+      "textEn": "DÂN TRÍ || Nhiều sinh viên tốt nghiệp trễ hạn, trường đề xuất dùng dữ liệu cảnh báo",
+      "href": "https://dantri.com.vn/giao-duc/nhieu-sinh-vien-tot-nghiep-tre-han-truong-de-xuat-dung-du-lieu-canh-bao-20261229150446867.htm",
       "publishedAt": "2027-01-02"
     },
     {
-      "id": "eco-hsv-neu",
-      "sourceId": "hsv-neu",
-      "tag": "HSV NEU",
-      "tagEn": "HSV NEU",
-      "text": "HSV NEU || 🌷PHỐ VANG RỘN RÀNG - SẴN SÀNG ĐÓN TẾT🌷 — 01/01 • Mọi thắc mắc vui lòng liên hệ",
-      "textEn": "HSV NEU || 🌷PHỐ VANG RỘN RÀNG - SẴN SÀNG ĐÓN TẾT🌷 — 01/01 • Mọi thắc mắc vui lòng liên hệ",
-      "href": "https://www.facebook.com/HoiSinhVienNeu/posts/pfbid02xBkeJHvz2Xup9MmqF2r2LSU7eTEQcLTg1eCQejA6ocFQtMeZc1YKaV9txBDYSCLhl",
+      "id": "eco-eec-neu",
+      "sourceId": "eec-neu",
+      "tag": "EEC-NEU",
+      "tagEn": "EEC-NEU",
+      "text": "EEC-NEU || HAPPY NEW YEAR 2027 — 01/01 • 🎊 Chúc mừng năm mới!",
+      "textEn": "EEC-NEU || HAPPY NEW YEAR 2027 — 01/01 • 🎊 Chúc mừng năm mới!",
+      "href": "https://www.facebook.com/NEU.EEC/posts/pfbid0hbNnU5GtSH6BvCF3GvBqrAkLkec4znsdmXVuvF66Y7U2aAedyVzD7H4cniqyfPjUl",
       "publishedAt": "2027-01-01",
       "live": true
     },
@@ -75,7 +75,7 @@
       "tagEn": "TEDx FTU",
       "text": "TEDx FTU || [TEDx FTUHanoi 2026] ANH SIXTYUPTOWN — 24/10",
       "textEn": "TEDx FTU || [TEDx FTUHanoi 2026] ANH SIXTYUPTOWN — 24/10",
-      "href": "https://www.facebook.com/tedxftuhanoi/posts/pfbid0QF1EVFkbfsyvGfX7jf2yX3QGQUW2FyL51UXQJHb2vHrNFhbpHeUZww6KkA9Phsmtl",
+      "href": "https://www.facebook.com/tedxftuhanoi/posts/pfbid02U6SwfvgRXBcC4d5QesYnRjHnsLwvSvMSf5mXC1A7YbkbuZMaDmfQoP11ugkuggu8l",
       "publishedAt": "2026-10-24",
       "live": true
     },
@@ -121,11 +121,29 @@
       },
       "tag": "DÂN TRÍ",
       "tagEn": "DÂN TRÍ",
-      "title": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
-      "titleEn": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
-      "summary": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
-      "summaryEn": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
-      "url": "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm",
+      "title": "Nhiều sinh viên tốt nghiệp trễ hạn, trường đề xuất dùng dữ liệu cảnh báo",
+      "titleEn": "Nhiều sinh viên tốt nghiệp trễ hạn, trường đề xuất dùng dữ liệu cảnh báo",
+      "summary": "(Dân trí) - Thay vì đợi sinh viên nợ môn, thiếu tín chỉ đến cuối khóa mới phát hiện, một trường đại học đề xuất dùng dữ liệu cảnh báo sớm, nhận diện nguy cơ chậm tốt nghiệp và can",
+      "summaryEn": "(Dân trí) - Thay vì đợi sinh viên nợ môn, thiếu tín chỉ đến cuối khóa mới phát hiện, một trường đại học đề xuất dùng dữ liệu cảnh báo sớm, nhận diện nguy cơ chậm tốt nghiệp và can",
+      "url": "https://dantri.com.vn/giao-duc/nhieu-sinh-vien-tot-nghiep-tre-han-truong-de-xuat-dung-du-lieu-canh-bao-20261229150446867.htm",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-thanhnien-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "thanhnien-edu",
+      "sourceName": {
+        "vi": "Thanh Niên Giáo dục",
+        "en": "Thanh Nien Education"
+      },
+      "tag": "THANH NIÊN",
+      "tagEn": "THANH NIÊN",
+      "title": "Tuyển sinh 2027: Chỉ một số trường đại học được dùng điểm cộng khi xét tuyển",
+      "titleEn": "Tuyển sinh 2027: Chỉ một số trường đại học được dùng điểm cộng khi xét tuyển",
+      "summary": "Mặc dù quy chế tuyển sinh của Bộ GD-ĐT cho phép kỳ tuyển sinh đại học năm 2027 các trường vẫn được cộng điểm ưu tiên với mức tối đa 0,5/30 điểm, nhưng không phải trường nào cũng",
+      "summaryEn": "Mặc dù quy chế tuyển sinh của Bộ GD-ĐT cho phép kỳ tuyển sinh đại học năm 2027 các trường vẫn được cộng điểm ưu tiên với mức tối đa 0,5/30 điểm, nhưng không phải trường nào cũng",
+      "url": "https://thanhnien.vn/tuyen-sinh-2027-chi-mot-so-truong-dai-hoc-duoc-dung-diem-cong-khi-xet-tuyen-185270102132838982.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -144,24 +162,6 @@
       "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "summaryEn": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "url": "http://go.ted.com/manoushzomorodi26",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-thanhnien-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "thanhnien-edu",
-      "sourceName": {
-        "vi": "Thanh Niên Giáo dục",
-        "en": "Thanh Nien Education"
-      },
-      "tag": "THANH NIÊN",
-      "tagEn": "THANH NIÊN",
-      "title": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
-      "titleEn": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
-      "summary": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
-      "summaryEn": "Nếu trường công lập chọn dịch vụ nấu ăn hoặc cung cấp suất ăn thì ký văn bản thỏa thuận với cơ sở cung cấp dịch vụ; không thu hộ, chi hộ tiền ăn bán trú; cha mẹ học sinh đăng ký",
-      "url": "https://thanhnien.vn/tu-152-truong-khong-duoc-thu-ho-chi-ho-tien-an-ban-tru-neu-mua-suat-an-185270101161719087.htm",
       "publishedAt": "2027-01-01"
     },
     {
