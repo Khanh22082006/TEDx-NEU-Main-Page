@@ -1,7 +1,7 @@
 # Báo cáo Phân tích Chuyên sâu Fanpage TEDx NEU (Tiếng Việt)
 
 - **Nguồn dữ liệu**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Chỉ số trang tại thời điểm cào (`2027-01-01T15:14:54Z`)**: `15.042 người theo dõi · 902 người đang nói về điều này`
+- **Chỉ số trang tại thời điểm cào (`2027-01-02T02:49:57Z`)**: `15.042 người theo dõi · 908 người đang nói về điều này`
 - **Phạm vi thời gian công khai thu thập được**: `2023-04-20 19:59:55` → `2026-12-31 20:20:12` (`UTC+7`)
 - **Tổng số bài đưa vào thống kê**: **387** bài viết (từ 411 bài công khai thu thập từ `116` lô GraphQL, `0` trùng lặp; loại trừ `2` bài ngoại lệ tương tác đột biến)
 - **Phương thức & giới hạn truy cập**: Tổng hợp 387 bài viết theo 5 năm sự kiện (25 bài Năm 1 trên Hội Sinh viên NEU và 362 bài trên Fanpage TEDx NEU), loại trừ 22 bài hỗ trợ truyền thông (HTTT) & 2 bài ngoại lệ tương tác đột biến. Mốc bắt đầu toàn trang từ 24/10/2022 (riêng Fanpage TEDx NEU từ 20/04/2023).
@@ -69,17 +69,17 @@
 - **Lý do nổi bật**: Đạt 923 tương tác (486 cảm xúc, 291 bình luận, 146 chia sẻ) — bài viết định hình toàn bộ thế giới quan APORIA và Triển lãm "RẠN".
 
 ### 2. Creative Album: Ariadne Thread (TEDx NEU 2026) (`2026-08-29`)
-- **Phân loại**: Album sáng tạo • 26/7–nay | **ID**: `1019255874481340` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0nYbeNcwxNESL5ruMtUaw4ZJq6chTEjocLZSc4bictBLpE71rMSAibtJYuwmuai3gl)
+- **Phân loại**: Album sáng tạo • 26/7–nay | **ID**: `1019255874481340` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid02rQ3MZHsnDpXdqGhW5hjsfgMVYSTM99zvnAwaSaCiXw2aGYCZsf5BYqVeghgag3Sal)
 - **Chỉ số thực tế**: **596** tổng tương tác (`338` reactions, `211` bình luận, `47` chia sẻ)
 - **Lý do nổi bật**: Đạt 596 tương tác (338 cảm xúc, 211 bình luận), kết nối mạch kể chuyện thị giác dẫn lối vào mê cung nhận thức của APORIA.
 
 ### 3. [Card Reveal #1] THE EGO — Khởi đầu từ bản thể cá nhân (`2026-08-08`)
-- **Phân loại**: Chuỗi giải mã • Card Reveal #1 | **ID**: `1001242356282692` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0283o9TrVYRMFDiodZmxWTiSEgQeF3REYMH9EsvqpEGBnAN1x5M4VBwEdSpz47v7GKl)
+- **Phân loại**: Chuỗi giải mã • Card Reveal #1 | **ID**: `1001242356282692` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid042CRz3HykUezqopaTtVWXSvAs9xCDwsSKFYH88AV7foDCfBCoC5iieBTZnREbpBBl)
 - **Chỉ số thực tế**: **479** tổng tương tác (`227` reactions, `209` bình luận, `43` chia sẻ)
 - **Lý do nổi bật**: Thu hút 479 tương tác (209 bình luận thảo luận sâu), mở màn bộ ba lá bài ý niệm THE EGO – THE RIFT – THE GRACE.
 
 ### 4. [TEDx Ideabox #4] Conflicting Opinions — Từ chia rẽ đến kết nối (`2026-09-09`)
-- **Phân loại**: Chuyên mục TEDx Ideabox #4 | **ID**: `1028633386876922` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid02Z7pW8B2vjTiVqhS58Myj8s9M4NFCSxgd3Ce7s8hXAfyyd7WwX4fEWA9dipA8vdzDl)
+- **Phân loại**: Chuyên mục TEDx Ideabox #4 | **ID**: `1028633386876922` | **Liên kết**: [Xem bài viết](https://www.facebook.com/tedxneu/posts/pfbid0V6DneMqN4dwbSEo5y8Rk6BDeYbVGnV5BgoWqV9y3x96PT82CwD67e9HfntCECfb2l)
 - **Chỉ số thực tế**: **468** tổng tương tác (`364` reactions, `101` bình luận, `3` chia sẻ)
 - **Lý do nổi bật**: Ghi nhận 468 tương tác (364 cảm xúc, 101 bình luận), bóc tách góc nhìn đa chiều về xung đột quan điểm và sự thấu cảm.
 

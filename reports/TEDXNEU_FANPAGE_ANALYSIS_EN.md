@@ -1,7 +1,7 @@
 # TEDx NEU Facebook Fanpage Deep Analysis Report (English)
 
 - **Source**: [https://www.facebook.com/tedxneu](https://www.facebook.com/tedxneu) (`page_id`: `100091908103987`)
-- **Observed Page Metric at Scrape Time (`2027-01-01T15:14:54Z`)**: `15.042 người theo dõi · 902 người đang nói về điều này` (~`15,042` followers)
+- **Observed Page Metric at Scrape Time (`2027-01-02T02:49:57Z`)**: `15.042 người theo dõi · 908 người đang nói về điều này` (~`15,042` followers)
 - **Public Timeline Coverage (`UTC+7`)**: `2023-04-20 19:59:55` → `2026-12-31 20:20:12`
 - **Analyzed Posts**: **387** posts (out of 411 public posts across `116` GraphQL batches, `0` duplicates; excluded `2` disproportionate high-engagement outlier posts)
 - **Access Mechanism & Limitations**: Aggregated 387 posts across 5 event seasons (25 Season 1 posts on Hoi Sinh Vien NEU and 362 on TEDx NEU Fanpage), excluding 22 media-support (HTTT) & 2 disproportionate outlier posts. Dataset spans from Oct 24, 2022 (TEDx NEU page from Apr 20, 2023).
@@ -69,17 +69,17 @@
 - **Why It Stands Out**: Ranked #1 in the official phase with 923 engagements (486 reactions, 291 comments, 146 shares), anchoring the visual and conceptual world of APORIA and "RẠN" Exhibition.
 
 ### 2. Creative Album: Ariadne Thread (TEDx NEU 2026) (`2026-08-29`)
-- **Category**: Creative Album • Official Phase | **ID**: `1019255874481340` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0nYbeNcwxNESL5ruMtUaw4ZJq6chTEjocLZSc4bictBLpE71rMSAibtJYuwmuai3gl)
+- **Category**: Creative Album • Official Phase | **ID**: `1019255874481340` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid02rQ3MZHsnDpXdqGhW5hjsfgMVYSTM99zvnAwaSaCiXw2aGYCZsf5BYqVeghgag3Sal)
 - **Verified Metrics**: **596** total engagement (`338` reactions, `211` comments, `47` shares)
 - **Why It Stands Out**: Reached 596 engagements (338 reactions, 211 comments), deepening APORIA visual storytelling through mythic thread symbolism.
 
 ### 3. [Card Reveal #1] THE EGO — Beginning from Self-Identity (`2026-08-08`)
-- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0283o9TrVYRMFDiodZmxWTiSEgQeF3REYMH9EsvqpEGBnAN1x5M4VBwEdSpz47v7GKl)
+- **Category**: Editorial Series • Card Reveal #1 | **ID**: `1001242356282692` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid042CRz3HykUezqopaTtVWXSvAs9xCDwsSKFYH88AV7foDCfBCoC5iieBTZnREbpBBl)
 - **Verified Metrics**: **479** total engagement (`227` reactions, `209` comments, `43` shares)
 - **Why It Stands Out**: Sparked 479 engagements (209 comments), opening the conceptual trilogy THE EGO – THE RIFT – THE GRACE.
 
 ### 4. [TEDx Ideabox #4] Conflicting Opinions — From Rift to Connection (`2026-09-09`)
-- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid02Z7pW8B2vjTiVqhS58Myj8s9M4NFCSxgd3Ce7s8hXAfyyd7WwX4fEWA9dipA8vdzDl)
+- **Category**: Editorial • TEDx Ideabox #4 | **ID**: `1028633386876922` | **Link**: [View Post](https://www.facebook.com/tedxneu/posts/pfbid0V6DneMqN4dwbSEo5y8Rk6BDeYbVGnV5BgoWqV9y3x96PT82CwD67e9HfntCECfb2l)
 - **Verified Metrics**: **468** total engagement (`364` reactions, `101` comments, `3` shares)
 - **Why It Stands Out**: Generated 468 engagements (364 reactions, 101 comments), unpacking contrasting viewpoints and empathy.
 
