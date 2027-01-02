@@ -1,7 +1,7 @@
 {
   "source": "fanpage-auto-sync",
   "pageUrl": "https://www.facebook.com/tedxneu",
-  "updatedAt": "2027-01-02T04:37:48+07:00",
+  "updatedAt": "2027-01-02T09:30:24+07:00",
   "ticketStatus": {
     "phase": "awaiting-general",
     "tier": "general",
@@ -10,7 +10,7 @@
     "closesAt": "",
     "postUrl": "",
     "publishedAt": "",
-    "detectedAt": "2027-01-02T04:37:48+07:00"
+    "detectedAt": "2027-01-02T09:30:24+07:00"
   },
   "ticker": [
     {
@@ -30,9 +30,20 @@
       "kind": "extended",
       "tag": "VNEXPRESS",
       "tagEn": "VNEXPRESS",
-      "text": "VNEXPRESS || 6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
-      "textEn": "VNEXPRESS || 6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
-      "href": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "text": "VNEXPRESS || Từng 'săn' 9 học bổng, TS Việt rời Google lập hai startup AI",
+      "textEn": "VNEXPRESS || Từng 'săn' 9 học bổng, TS Việt rời Google lập hai startup AI",
+      "href": "https://vnexpress.net/bryan-vuong-hanh-trinh-tu-cau-be-me-game-den-nha-sang-lap-hai-startup-o-my-5144330.html",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "text": "DÂN TRÍ || Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
+      "textEn": "DÂN TRÍ || Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
+      "href": "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -47,24 +58,13 @@
       "live": true
     },
     {
-      "id": "ext-ted-talks-1",
-      "sourceId": "ted-talks",
-      "kind": "extended",
-      "tag": "TED TALKS",
-      "tagEn": "TED TALKS",
-      "text": "TED TALKS || Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
-      "textEn": "TED TALKS || Sitting all day is killing you — here's what to do about it | Manoush Zomorodi",
-      "href": "http://go.ted.com/manoushzomorodi26",
-      "publishedAt": "2027-01-01"
-    },
-    {
       "id": "eco-tedx-hanoi",
       "sourceId": "tedx-hanoi",
       "tag": "TEDx Hanoi",
       "tagEn": "TEDx Hanoi",
       "text": "TEDx Hanoi || 🎉 CONGRATULATIONS TO OUR TEDx HANOI COUNTDOWN 2025 SPEAKER ĐẶNG THẾ LÂM & VIETNAM AND FRIENDS! 🏆 — 30/12 • Photos: Human Act Prize 2026",
       "textEn": "TEDx Hanoi || 🎉 CONGRATULATIONS TO OUR TEDx HANOI COUNTDOWN 2025 SPEAKER ĐẶNG THẾ LÂM & VIETNAM AND FRIENDS! 🏆 — 30/12 • Photos: Human Act Prize 2026",
-      "href": "https://www.facebook.com/tedxhanoi/posts/pfbid0aGYmvTiVEhig4tnSc19gGnh8Hz6vv7ravJtYYxB1nfUNvb1kDQYhbmw7r248j6ytl",
+      "href": "https://www.facebook.com/tedxhanoi/posts/pfbid02e7zV78eK6CPZbk4Qiwt2w6qeirtWUw8CdSKzqiW8BmNaEvbQRSCxreAGg9E1aVQ4l",
       "publishedAt": "2026-12-30",
       "live": true
     },
@@ -103,11 +103,29 @@
       },
       "tag": "VNEXPRESS",
       "tagEn": "VNEXPRESS",
-      "title": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
-      "titleEn": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
-      "summary": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
-      "summaryEn": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
-      "url": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "title": "Từng 'săn' 9 học bổng, TS Việt rời Google lập hai startup AI",
+      "titleEn": "Từng 'săn' 9 học bổng, TS Việt rời Google lập hai startup AI",
+      "summary": "Sau khi giành 9 học bổng sau đại học, Vương Bá Quý có chuyến \"phiêu lưu\" qua những tập đoàn hàng đầu ở Thung lũng Silicon trước khi bước ra ngoài để theo đuổi hai startup riêng",
+      "summaryEn": "Sau khi giành 9 học bổng sau đại học, Vương Bá Quý có chuyến \"phiêu lưu\" qua những tập đoàn hàng đầu ở Thung lũng Silicon trước khi bước ra ngoài để theo đuổi hai startup riêng",
+      "url": "https://vnexpress.net/bryan-vuong-hanh-trinh-tu-cau-be-me-game-den-nha-sang-lap-hai-startup-o-my-5144330.html",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "postId": "",
+      "kind": "extended",
+      "sourceId": "dantri-edu",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "title": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
+      "titleEn": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
+      "summary": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
+      "summaryEn": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
+      "url": "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -126,24 +144,6 @@
       "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "summaryEn": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "url": "http://go.ted.com/manoushzomorodi26",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "postId": "",
-      "kind": "extended",
-      "sourceId": "dantri-edu",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "title": "Trường đại học có 3 gương mặt đặc biệt được vinh danh ngày đầu năm",
-      "titleEn": "Trường đại học có 3 gương mặt đặc biệt được vinh danh ngày đầu năm",
-      "summary": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
-      "summaryEn": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
-      "url": "https://dantri.com.vn/giao-duc/truong-dai-hoc-co-3-guong-mat-dac-biet-duoc-vinh-danh-ngay-dau-nam-20261231230558818.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -193,12 +193,12 @@
       },
       "tag": "VNEXPRESS",
       "tagEn": "VNEXPRESS",
-      "title": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
-      "titleEn": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
-      "summary": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
-      "summaryEn": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
-      "url": "https://vnexpress.net/giao-vien-ep-hoc-sinh-hoc-them-bi-phat-25-30-trieu-dong-5162697.html",
-      "publishedAt": "2027-01-01"
+      "title": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "titleEn": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "summary": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
+      "summaryEn": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
+      "url": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "publishedAt": "2027-01-02"
     }
   ],
   "ecosystemLinks": [

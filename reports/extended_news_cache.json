@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:37:22+07:00",
+  "updatedAt": "2027-01-02T09:30:00+07:00",
   "items": [
     {
       "id": "ext-vnexpress-edu-1",
@@ -11,11 +11,28 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
-      "titleEn": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
-      "summary": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
-      "summaryEn": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
-      "href": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "title": "Từng 'săn' 9 học bổng, TS Việt rời Google lập hai startup AI",
+      "titleEn": "Từng 'săn' 9 học bổng, TS Việt rời Google lập hai startup AI",
+      "summary": "Sau khi giành 9 học bổng sau đại học, Vương Bá Quý có chuyến \"phiêu lưu\" qua những tập đoàn hàng đầu ở Thung lũng Silicon trước khi bước ra ngoài để theo đuổi hai startup riêng",
+      "summaryEn": "Sau khi giành 9 học bổng sau đại học, Vương Bá Quý có chuyến \"phiêu lưu\" qua những tập đoàn hàng đầu ở Thung lũng Silicon trước khi bước ra ngoài để theo đuổi hai startup riêng",
+      "href": "https://vnexpress.net/bryan-vuong-hanh-trinh-tu-cau-be-me-game-den-nha-sang-lap-hai-startup-o-my-5144330.html",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-dantri-edu-1",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
+      "titleEn": "Từ tháng 1, những sinh viên khó khăn nào được vay đến 8 triệu/tháng?",
+      "summary": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
+      "summaryEn": "(Dân trí) - So với quy định trước đó, học sinh, sinh viên thuộc diện khó khăn được vay vốn tín dụng tăng gấp đôi, nhằm phù hợp với chi phí sinh hoạt và mức tăng học phí hiện nay",
+      "href": "https://dantri.com.vn/giao-duc/tu-thang-1-nhung-sinh-vien-kho-khan-nao-duoc-vay-den-8-trieuthang-20270101165114693.htm",
       "publishedAt": "2027-01-02"
     },
     {
@@ -33,23 +50,6 @@
       "summary": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "summaryEn": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains",
       "href": "http://go.ted.com/manoushzomorodi26",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-dantri-edu-1",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Trường đại học có 3 gương mặt đặc biệt được vinh danh ngày đầu năm",
-      "titleEn": "Trường đại học có 3 gương mặt đặc biệt được vinh danh ngày đầu năm",
-      "summary": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
-      "summaryEn": "(Dân trí) - Hai tiến sĩ theo hai hướng nghiên cứu đặc biệt và một sinh viên giành Huy chương vàng Olympic Toán châu Á của một trường đại học được vinh danh Công dân trẻ tiêu biểu",
-      "href": "https://dantri.com.vn/giao-duc/truong-dai-hoc-co-3-guong-mat-dac-biet-duoc-vinh-danh-ngay-dau-nam-20261231230558818.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -96,12 +96,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
-      "titleEn": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
-      "summary": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
-      "summaryEn": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
-      "href": "https://vnexpress.net/giao-vien-ep-hoc-sinh-hoc-them-bi-phat-25-30-trieu-dong-5162697.html",
-      "publishedAt": "2027-01-01"
+      "title": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "titleEn": "6 nhà khoa học hàng đầu rời Mỹ, đầu quân cho đại học Trung Quốc",
+      "summary": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
+      "summaryEn": "Loạt gương mặt gốc Hoa đình đám, từ giáo sư kỳ cựu đến ngôi sao đang lên lần lượt rời ghế ở Mỹ, trở về gây dựng cơ sở nghiên cứu ở các đại học hàng đầu Trung",
+      "href": "https://vnexpress.net/6-nha-khoa-hoc-hang-dau-roi-my-dau-quan-cho-dai-hoc-trung-quoc-5160228.html",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "ext-dantri-edu-2",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Phó giáo sư duy nhất ở TPHCM được vinh danh công dân tiêu biểu 2026 là ai?",
+      "titleEn": "Phó giáo sư duy nhất ở TPHCM được vinh danh công dân tiêu biểu 2026 là ai?",
+      "summary": "(Dân trí) - Tốt nghiệp Trường Đại học Bách khoa (Đại học Quốc gia TPHCM), ông tiếp tục học thạc sĩ, tiến sĩ và thực hiện nghiên cứu tại Nhật Bản trước khi trở về Việt Nam năm 2019",
+      "summaryEn": "(Dân trí) - Tốt nghiệp Trường Đại học Bách khoa (Đại học Quốc gia TPHCM), ông tiếp tục học thạc sĩ, tiến sĩ và thực hiện nghiên cứu tại Nhật Bản trước khi trở về Việt Nam năm 2019",
+      "href": "https://dantri.com.vn/giao-duc/pho-giao-su-duy-nhat-o-tphcm-duoc-vinh-danh-cong-dan-tieu-bieu-2026-la-ai-20270101000051943.htm",
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "ext-ted-talks-2",
@@ -118,23 +135,6 @@
       "summary": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
       "summaryEn": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can",
       "href": "https://www.ted.com/podcasts",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-dantri-edu-2",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Bằng đại học, chứng chỉ sẽ được số hóa và xác thực như thế nào?",
-      "titleEn": "Bằng đại học, chứng chỉ sẽ được số hóa và xác thực như thế nào?",
-      "summary": "(Dân trí) - Bằng đại học, chứng chỉ số phải trải qua các bước khởi tạo, đối soát thông tin người học, ký số và đồng bộ lên Cơ sở dữ liệu quốc gia về giáo dục và đào tạo trước khi",
-      "summaryEn": "(Dân trí) - Bằng đại học, chứng chỉ số phải trải qua các bước khởi tạo, đối soát thông tin người học, ký số và đồng bộ lên Cơ sở dữ liệu quốc gia về giáo dục và đào tạo trước khi",
-      "href": "https://dantri.com.vn/giao-duc/bang-dai-hoc-chung-chi-se-duoc-so-hoa-va-xac-thuc-nhu-the-nao-20261231091953742.htm",
       "publishedAt": "2027-01-01"
     },
     {
@@ -181,12 +181,29 @@
         "vi": "VnExpress Giáo dục",
         "en": "VnExpress Education"
       },
-      "title": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-      "titleEn": "Phụ huynh trả thẳng tiền ăn bán trú, không qua trường",
-      "summary": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
-      "summaryEn": "Trường công không thu tiền ăn bán trú nếu thuê nấu hoặc đặt suất ăn từ tiền của phụ huynh, thay vào đó các gia đình thanh toán trực tiếp với bên cung cấp, từ 15/2",
-      "href": "https://vnexpress.net/phu-huynh-tra-thang-tien-an-ban-tru-khong-qua-truong-5162578.html",
+      "title": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
+      "titleEn": "Giáo viên ép học sinh học thêm bị phạt 25-30 triệu đồng",
+      "summary": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
+      "summaryEn": "Thầy cô bị phạt tiền 25-30 triệu đồng nếu ép học sinh học thêm dưới bất kỳ hình thức nào, giảm so với đề xuất trước đó là 30-50 triệu",
+      "href": "https://vnexpress.net/giao-vien-ep-hoc-sinh-hoc-them-bi-phat-25-30-trieu-dong-5162697.html",
       "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ext-dantri-edu-3",
+      "sourceId": "dantri-edu",
+      "kind": "extended",
+      "tag": "DÂN TRÍ",
+      "tagEn": "DÂN TRÍ",
+      "sourceName": {
+        "vi": "Dân Trí Giáo dục",
+        "en": "Dan Tri Education"
+      },
+      "title": "Kỷ nguyên AI: Học đại học không còn là “thuộc và nhớ kiến thức”",
+      "titleEn": "Kỷ nguyên AI: Học đại học không còn là “thuộc và nhớ kiến thức”",
+      "summary": "(Dân trí) - Khi công nghệ có thể cung cấp kiến thức tức thì, GS.TS Trần Thọ Đạt cho rằng giá trị của việc học đại học nằm ở tư duy phản biện, đặt câu hỏi đúng và năng lực thích ứng",
+      "summaryEn": "(Dân trí) - Khi công nghệ có thể cung cấp kiến thức tức thì, GS.TS Trần Thọ Đạt cho rằng giá trị của việc học đại học nằm ở tư duy phản biện, đặt câu hỏi đúng và năng lực thích ứng",
+      "href": "https://dantri.com.vn/giao-duc/ky-nguyen-ai-hoc-dai-hoc-khong-con-la-thuoc-va-nho-kien-thuc-20261230211050086.htm",
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "ext-ted-talks-3",
@@ -203,23 +220,6 @@
       "summary": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something",
       "summaryEn": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something",
       "href": "http://go.ted.com/kellylambert",
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "ext-dantri-edu-3",
-      "sourceId": "dantri-edu",
-      "kind": "extended",
-      "tag": "DÂN TRÍ",
-      "tagEn": "DÂN TRÍ",
-      "sourceName": {
-        "vi": "Dân Trí Giáo dục",
-        "en": "Dan Tri Education"
-      },
-      "title": "Chân dung các thầy cô bậc đại học được phong danh hiệu Nhà giáo nhân dân",
-      "titleEn": "Chân dung các thầy cô bậc đại học được phong danh hiệu Nhà giáo nhân dân",
-      "summary": "(Dân trí) - Nhiều giáo sư, phó giáo sư đang công tác tại các trường đại học trên cả nước có tên trong danh sách 27 cá nhân được phong tặng danh hiệu Nhà giáo nhân dân năm 2026",
-      "summaryEn": "(Dân trí) - Nhiều giáo sư, phó giáo sư đang công tác tại các trường đại học trên cả nước có tên trong danh sách 27 cá nhân được phong tặng danh hiệu Nhà giáo nhân dân năm 2026",
-      "href": "https://dantri.com.vn/giao-duc/chan-dung-cac-thay-co-bac-dai-hoc-duoc-phong-danh-hieu-nha-giao-nhan-dan-20261231091006229.htm",
       "publishedAt": "2027-01-01"
     },
     {
